@@ -92,6 +92,10 @@ def get(url, headers=None, data=None, timeout=25, limit=8_000_000):
                     return body
     except urllib.error.HTTPError as e:
         problem = f"HTTP {e.code} from {site}"
+        try:
+            e.close()   # an error reply left open makes newer Pythons print a warning about it
+        except Exception:
+            pass
     except urllib.error.URLError as e:
         problem = f"could not reach {site}: {type(e.reason).__name__}"
     except (socket.timeout, TimeoutError):
