@@ -3,7 +3,7 @@ name: Update data
 # Keeps data.json fresh from official feeds. It only ever changes rows it added itself.
 on:
   schedule:
-    - cron: "4-59/15 * * * *"          # live checks (trains, trams, road closures): every 15 minutes
+    - cron: "7,22,37,52 * * * *"       # live checks (trains, trams, road closures): every 15 minutes
     - cron: "26 1,5,9,13,17,21 * * *"  # fixtures and planned closures too: six times a day (times are UTC)
     - cron: "41 4 * * *"               # everything, including venue listings: once a day
   workflow_dispatch:
