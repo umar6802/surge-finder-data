@@ -55,6 +55,12 @@ def run(data, state, group="all", only=None, samples=False, now=None, env=None, 
             log(f"- {sid}: no longer used, {cleared} rows cleared")
             if cleared:
                 summary.append(f"{sid} (no longer used): {cleared} rows cleared")
+    if not only:
+        # Live alerts that the cloud check has not confirmed again in time: it may have stopped running.
+        stale = core.drop_stale_live(data, now)
+        if stale:
+            log(f"- live check: {stale} live alerts not confirmed for {core.LIVE_STALE_HOURS} hours, cleared")
+            summary.append(f"live check: {stale} old live alerts cleared")
     # Dozens of our rows missing at once means an older copy of the file was saved over a newer one.
     lost = core.missing_rows(data, state, now)
     rolled_back = lost > ROLLED_BACK

@@ -8,6 +8,7 @@ Nothing here needs anyone's computer to be on.
 
 1. **They only change rows they added themselves.** `auto/state.json` remembers which rows those are.
    Every other row, including everything the daily check adds, is left exactly as it is.
+   The one exception is a live alert from the cloud check that has gone 8 hours without being confirmed (see below).
 2. **Every new row is checked** with the same limits the daily script uses, and the whole file is checked
    again before saving. If anything looks wrong, nothing is saved.
 3. **If a feed fails or looks odd, its last good rows stay** until they run out by date. Live train and tram
@@ -44,6 +45,20 @@ cancel the run that shows as waiting. Cancelling alone only pauses it until the 
 
 A run started by hand with **Look only** ticked, or with only the live or slow checks chosen, is a one-off:
 it does its job and does not start another run.
+
+## Live alerts from the cloud check
+
+A separate cloud task (not in this repo) looks every three hours for train trouble and motorway closures
+that are going on right now, and keeps a few "live alert" rows in the train and road lists. Each one ends
+with the day and time it was last confirmed, for example `(checked Tue 15:10)`. It saves them with
+`auto/live_alerts.py`, which starts its list again at every run: an alert it could not confirm again is gone.
+
+- The scripts here never reword a live alert. A road feed does not step aside for one, and does not read
+  its going as a row taken out by hand, so a crash and planned works on the same stretch can both show.
+- A live train alert still stands in for a feed's row about the same trouble, so nothing is counted twice.
+- A live alert that has not been confirmed again for 8 hours is cleared, in case the cloud task has stopped.
+- Never end a row of your own with `(checked Day HH:MM)`. That ending marks a row the cloud check owns,
+  and it will be removed.
 
 ## Keys
 

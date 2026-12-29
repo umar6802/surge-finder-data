@@ -74,10 +74,24 @@ OUR_GAMES = ("2027-03-13|Burnley FC", "2027-03-20|Burnley FC", "2027-03-13|Liver
 
 def real_file():
     """The real data.json, with the parts the stories lean on as they stood on 29 December 2026:
-    the train, road and cup rows, and the two days of shows named above. Everything else is as it is today."""
+    the train, road and cup rows, and the two days of shows named above, and without the updaters' own rows.
+    data.json and auto/state.json must come from the same commit, or those rows cannot be told apart."""
     with open(os.path.join(ROOT, "data.json"), encoding="utf-8") as f:
         data = json.load(f)
     data["TR"], data["ROADS"], data["CUPS"] = copy.deepcopy(TR_29_DEC), [list(M57_SLIPS)], copy.deepcopy(CUPS_29_DEC)
+    # The real file now holds the updaters' own rows as well. The stories begin before any updater has run,
+    # so those are taken out again (auto/state.json records which they are).
+    try:
+        with open(os.path.join(ROOT, "auto", "state.json"), encoding="utf-8") as f:
+            state = json.load(f)
+    except (OSError, ValueError):
+        state = core.blank_state()
+    for slot in ("FOUND", "CRUISE", "RUN"):
+        ours = core.owned_keys(state, slot)
+        data[slot] = [r for r in data.get(slot, []) if core.key(r) not in ours]
+    for slot in core.DICT_SLOTS:
+        ours = core.owned_items(state, slot)
+        data[slot] = {k: v for k, v in data.get(slot, {}).items() if not (k in ours and ours[k] == v)}
     for slot in ("KO", "MOVED"):
         data[slot] = {k: v for k, v in data[slot].items() if k not in OUR_GAMES}
     pinned = [HITS, BURLESQUE]
