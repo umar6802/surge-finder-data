@@ -144,8 +144,8 @@ class WorkflowAndSaveScript(unittest.TestCase):
         self.assertIn("run: python3 -m auto.health auto/state.json", after)
         # The step holding the keys is never handed GitHub's own token; the two small jobs that are hold no keys.
         self.assertNotIn("github.token", env_block)
-        self.assertEqual(self.yml.count("GH_TOKEN: ${{ github.token }}"), 2)
-        self.assertEqual(self.yml.count("github.token"), 2)
+        self.assertEqual(self.yml.count("GH_TOKEN: ${{ github.token }}"), 3)
+        self.assertEqual(self.yml.count("github.token"), 3)
 
     def test_every_key_a_source_reads_is_handed_over_and_no_other(self):
         from .sources import SOURCES
@@ -162,7 +162,7 @@ class WorkflowAndSaveScript(unittest.TestCase):
         # Nothing is allowed by default; the only job that may write files is the update itself.
         self.assertRegex(self.yml, r"(?m)^permissions: \{\}\n\n")
         self.assertEqual(re.findall(r"(?m)^      (\w+): (read|write)$", self.yml),
-                         [("actions", "read"), ("contents", "write"), ("actions", "write")])
+                         [("actions", "read"), ("contents", "write"), ("actions", "write"), ("issues", "write")])
 
     def test_save_script_prints_no_commands_and_adds_only_the_two_files(self):
         self.assertNotRegex(self.sh, r"(?m)set -[a-z]*x|xtrace|^\s*(?:env|printenv|export -p|declare -p)\b")

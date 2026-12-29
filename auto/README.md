@@ -33,10 +33,17 @@ GitHub's own timers often never start on a new repository, so the job does not r
 of **Update data** finishes, it waits about 15 minutes and then starts the next run itself. GitHub does the
 waiting (a 14-minute wait timer on the `tick` environment, under Settings > Environments), so no machine
 sits idle. If that timer is ever removed, the job waits by itself instead, so runs can never come faster.
+The timer box is in minutes: it must say 14. Do not add required reviewers to `tick`. If a run of
+**Update data** shows as waiting for much more than 15 minutes, that setting is wrong: put it right and
+cancel the waiting run.
 
 If the chain of runs ever stops, any of these starts it again: the next save by the daily check,
 GitHub's hourly timer (when it works), or pressing **Actions > Update data > Run workflow**.
-To stop it on purpose, cancel the run that shows as waiting, or disable the workflow.
+To stop it on purpose, disable the workflow (**Actions > Update data > ... > Disable workflow**) and then
+cancel the run that shows as waiting. Cancelling alone only pauses it until the daily check next saves.
+
+A run started by hand with **Look only** ticked, or with only the live or slow checks chosen, is a one-off:
+it does its job and does not start another run.
 
 ## Keys
 
@@ -57,8 +64,10 @@ that key. Its terms do not clearly allow keeping event names in a public file.
 
 ## If something goes wrong
 
-- A feed that fails keeps its last good rows and the others carry on. Once a day the workflow goes red,
-  and GitHub emails the owner, if a feed has been failing for over a day.
+- A feed that fails keeps its last good rows and the others carry on. Once a day the job checks whether
+  any feed has been failing for over a day. If so, or if a run fails outright, it opens an issue in this
+  repository called **Update data needs a look** (GitHub then notifies the owner). Only one is open at a
+  time; close it once things are right.
 - `auto/state.json` records which rows are automatic. **Never delete or empty it.** If it is damaged, restore
   the last good copy: `git checkout <an earlier commit> -- auto/state.json`.
 - A row that is exactly the same as an automatic row is treated as automatic. To pin a row by hand, word it
