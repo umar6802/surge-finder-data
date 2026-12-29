@@ -355,9 +355,7 @@
    }
   },
   "bods_trams": {
-   "error": "OSError: data.bus-data.dft.gov.uk took too long to answer",
-   "failing_since": "2026-12-29T10:47Z",
-   "health": "failing",
+   "health": "ok",
    "hidden": {},
    "rows": {
     "TR": []
