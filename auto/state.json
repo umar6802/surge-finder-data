@@ -1,4 +1,1821 @@
 {
- "sources": {},
+ "notes": [
+  "football_fixtures: No FOOTBALL_DATA_KEY set, so no kick-offs for Blackburn Rovers, Bolton Wanderers, Burnley, Preston North End",
+  "nh_planned: left out, not on the same road as its works scheme: A666 Southbound Jct 3 entry slip road closure"
+ ],
+ "sources": {
+  "albert_hall": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "FOUND": [
+     [
+      "The Milk Carton Kids, Albert Hall",
+      "deansgate",
+      "2027-01-16",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "FLEETWOOD MAC'S 'RUMOURS' with the Transatlantic Ensemble, Albert Hall",
+      "deansgate",
+      "2027-01-22",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "Naïka Presents The Grand Tropical Tour, Albert Hall",
+      "deansgate",
+      "2027-01-27",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "The Fratellis: Celebrating 20 Years of Costello Music, Albert Hall",
+      "deansgate",
+      "2027-01-29",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "The Fratellis: Celebrating 20 Years of Costello Music, Albert Hall",
+      "deansgate",
+      "2027-01-30",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "Ecco2k, Albert Hall",
+      "deansgate",
+      "2027-02-01",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "The View: Hats Off To The Buskers 20th Anniversary, Albert Hall",
+      "deansgate",
+      "2027-03-04",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "RY X, Albert Hall",
+      "deansgate",
+      "2027-04-02",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "R&B Orchestra, Albert Hall",
+      "deansgate",
+      "2027-04-09",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "Café del Mar Classical, Albert Hall",
+      "deansgate",
+      "2027-04-11",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "Alexandra Kay, Albert Hall",
+      "deansgate",
+      "2027-04-15",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "Jordan Rakei, Albert Hall",
+      "deansgate",
+      "2027-04-17",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "One Night In Nashville, Albert Hall",
+      "deansgate",
+      "2027-04-23",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "The Brian Jonestown Massacre, Albert Hall",
+      "deansgate",
+      "2027-04-24",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "Sammy Rae & The Friends, Albert Hall",
+      "deansgate",
+      "2027-04-25",
+      "23:00",
+      0.4,
+      0
+     ],
+     [
+      "Deryck Whibley, Albert Hall",
+      "deansgate",
+      "2027-04-27",
+      "23:00",
+      0.4,
+      0
+     ]
+    ]
+   },
+   "shadow": {
+    "FOUND": [
+     {
+      "row": [
+       "Sylvan Esso, Albert Hall",
+       "deansgate",
+       "2027-01-28",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Sylvan Esso, Albert Hall",
+       "deansgate",
+       "2027-01-28",
+       "23:00",
+       0.4,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Tangerine Dream, Albert Hall",
+       "deansgate",
+       "2027-02-03",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Tangerine Dream, Albert Hall",
+       "deansgate",
+       "2027-02-03",
+       "23:00",
+       0.4,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Jake Bugg, Albert Hall",
+       "deansgate",
+       "2027-02-06",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Jake Bugg, Albert Hall",
+       "deansgate",
+       "2027-02-06",
+       "23:00",
+       0.4,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Jake Bugg, Albert Hall",
+       "deansgate",
+       "2027-02-07",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Jake Bugg, Albert Hall",
+       "deansgate",
+       "2027-02-07",
+       "23:00",
+       0.4,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Julia Jacklin, Albert Hall",
+       "deansgate",
+       "2027-02-14",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Julia Jacklin, Albert Hall",
+       "deansgate",
+       "2027-02-14",
+       "23:00",
+       0.4,
+       0
+      ]
+     },
+     {
+      "row": [
+       "RIDE, Albert Hall",
+       "deansgate",
+       "2027-02-18",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Ride, Albert Hall",
+       "deansgate",
+       "2027-02-18",
+       "23:00",
+       0.4,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Corella, Albert Hall",
+       "deansgate",
+       "2027-02-25",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Corella, Albert Hall",
+       "deansgate",
+       "2027-02-25",
+       "23:00",
+       0.4,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Hot Chip, Albert Hall",
+       "deansgate",
+       "2027-03-09",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Hot Chip, Albert Hall",
+       "deansgate",
+       "2027-03-09",
+       "23:00",
+       0.4,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Kula Shaker, Albert Hall",
+       "deansgate",
+       "2027-03-12",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Kula Shaker, Albert Hall",
+       "deansgate",
+       "2027-03-12",
+       "23:00",
+       0.4,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Rodrigo Y Gabriela, Albert Hall",
+       "deansgate",
+       "2027-03-19",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Rodrigo y Gabriela, Albert Hall",
+       "deansgate",
+       "2027-03-19",
+       "23:00",
+       0.4,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Seasick Steve, Albert Hall",
+       "deansgate",
+       "2027-03-21",
+       "23:00",
+       0.4,
+       0
+      ],
+      "twin": [
+       "Seasick Steve, Albert Hall",
+       "deansgate",
+       "2027-03-21",
+       "23:00",
+       0.4,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "bank_holidays": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "HOL0": {
+     "2028-01-03": "New Year's Day",
+     "2028-04-14": "Good Friday",
+     "2028-04-17": "Easter Monday",
+     "2028-05-01": "Early May bank holiday"
+    }
+   }
+  },
+  "bods_trams": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "TR": []
+   }
+  },
+  "bridgewater_hall": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "FOUND": [
+     [
+      "Hallé Orchestra - The Name's Bond, James Bond!, Bridgewater Hall",
+      "deansgate",
+      "2026-12-29",
+      "21:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "New Year's Eve 2026: Simply The Best, Bridgewater Hall",
+      "deansgate",
+      "2026-12-31",
+      "22:15",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "Snow White, Bridgewater Hall",
+      "deansgate",
+      "2027-01-02",
+      "16:15",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "The Nutcracker, Bridgewater Hall",
+      "deansgate",
+      "2027-01-02",
+      "19:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "Snow White, Bridgewater Hall",
+      "deansgate",
+      "2027-01-03",
+      "16:15",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "Swan Lake, Bridgewater Hall",
+      "deansgate",
+      "2027-01-03",
+      "19:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "The National Youth Orchestra, Bridgewater Hall",
+      "deansgate",
+      "2027-01-05",
+      "21:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "Hallé Orchestra - Viennese New Year, Bridgewater Hall",
+      "deansgate",
+      "2027-01-09",
+      "17:15",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "Hallé Orchestra - The Four Seasons, Bridgewater Hall",
+      "deansgate",
+      "2027-01-14",
+      "21:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "BBC Philharmonic - Age of Anxiety, Bridgewater Hall",
+      "deansgate",
+      "2027-01-16",
+      "21:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "Hallé Orchestra - Sibelius's Four Legends, Bridgewater Hall",
+      "deansgate",
+      "2027-01-21",
+      "21:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "Ben Portsmouth: This is Elvis, Bridgewater Hall",
+      "deansgate",
+      "2027-01-22",
+      "21:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "Hallé Orchestra - Sibelius's Four Legends, Bridgewater Hall",
+      "deansgate",
+      "2027-01-24",
+      "18:15",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "Hallé Orchestra - John Williams: Music and Movies, Bridgewater Hall",
+      "deansgate",
+      "2027-01-29",
+      "21:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "The Drifters, Bridgewater Hall",
+      "deansgate",
+      "2027-01-31",
+      "21:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ]
+    ]
+   }
+  },
+  "football_fixtures": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "CUPS": [],
+    "KO": {},
+    "MOVED": {}
+   },
+   "shadow": {
+    "CUPS": [
+     {
+      "row": [
+       "Manchester United FC",
+       "Bayern Munich",
+       "2027-01-20",
+       "20:00",
+       "Champions League"
+      ],
+      "twin": [
+       "Manchester United FC",
+       "Bayern Munich",
+       "2027-01-20",
+       "20:00",
+       "Champions League"
+      ]
+     },
+     {
+      "row": [
+       "Liverpool FC",
+       "Lens",
+       "2027-01-27",
+       "20:00",
+       "Champions League"
+      ],
+      "twin": [
+       "Liverpool FC",
+       "Lens",
+       "2027-01-27",
+       "20:00",
+       "Champions League"
+      ]
+     },
+     {
+      "row": [
+       "Manchester City FC",
+       "Sporting CP",
+       "2027-01-27",
+       "20:00",
+       "Champions League"
+      ],
+      "twin": [
+       "Manchester City FC",
+       "Sporting CP",
+       "2027-01-27",
+       "20:00",
+       "Champions League"
+      ]
+     }
+    ]
+   }
+  },
+  "king_georges_hall": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "FOUND": [
+     [
+      "An Evening of Burlesque Cabaret, King George's Hall",
+      "bburn",
+      "2027-01-23",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Strange But True, King George's Hall",
+      "bburn",
+      "2027-02-04",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Jane Eyre, King George's Hall",
+      "bburn",
+      "2027-02-11",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Tap Factory, King George's Hall",
+      "bburn",
+      "2027-02-17",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Hometown Glory Candlelight Concert, King George's Hall",
+      "bburn",
+      "2027-02-19",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "80s Live, King George's Hall",
+      "bburn",
+      "2027-02-20",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "An Orchestral tribute to John Williams vs Hans Zimmer, King George's Hall",
+      "bburn",
+      "2027-02-21",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Sir Steve Redgrave, King George's Hall",
+      "bburn",
+      "2027-02-23",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "King King, King George's Hall",
+      "bburn",
+      "2027-02-25",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Scott Bennett, King George's Hall",
+      "bburn",
+      "2027-02-27",
+      "22:00",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Gary Delaney, King George's Hall",
+      "bburn",
+      "2027-03-12",
+      "22:00",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Simon Brodkin, King George's Hall",
+      "bburn",
+      "2027-03-13",
+      "22:00",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Paul Smith, King George's Hall",
+      "bburn",
+      "2027-03-19",
+      "22:00",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Paul Smith, King George's Hall",
+      "bburn",
+      "2027-03-20",
+      "22:00",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Steve Cradock, King George's Hall",
+      "bburn",
+      "2027-03-25",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Del Amitri, King George's Hall",
+      "bburn",
+      "2027-03-26",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Francis Rossi, King George's Hall",
+      "bburn",
+      "2027-03-27",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "The Actress, King George's Hall",
+      "bburn",
+      "2027-03-31",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Northern Live, King George's Hall",
+      "bburn",
+      "2027-04-01",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Neville Southall and Chris Kirkland, King George's Hall",
+      "bburn",
+      "2027-04-09",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Gareth Gate's Boyband, King George's Hall",
+      "bburn",
+      "2027-04-10",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Deeper Purple, King George's Hall",
+      "bburn",
+      "2027-04-14",
+      "22:05",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ],
+     [
+      "Gabrielle, King George's Hall",
+      "bburn",
+      "2027-04-20",
+      "22:45",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
+     ]
+    ]
+   },
+   "shadow": {
+    "FOUND": [
+     {
+      "row": [
+       "An Evening with Jimmy Anderson, King George's Hall",
+       "bburn",
+       "2027-01-22",
+       "22:05",
+       0.38,
+       0,
+       "King George's Hall, Blackburn"
+      ],
+      "twin": [
+       "Jimmy Anderson evening, King George's Hall",
+       "bburn",
+       "2027-01-22",
+       "22:00",
+       0.38,
+       0,
+       "King George's Hall, Blackburn"
+      ]
+     }
+    ]
+   }
+  },
+  "manchester_central": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "FOUND": [
+     [
+      "Destinations: The Holiday & Travel Show + Caravan, Motorhome & Holiday Show, Manchester Central",
+      "deansgate",
+      "2027-01-15",
+      "16:30",
+      0.45,
+      1
+     ],
+     [
+      "Destinations: The Holiday & Travel Show + Caravan, Motorhome & Holiday Show, Manchester Central",
+      "deansgate",
+      "2027-01-16",
+      "16:30",
+      0.45,
+      1
+     ],
+     [
+      "A Place in the Sun Live Manchester, Manchester Central",
+      "deansgate",
+      "2027-02-26",
+      "16:00",
+      0.45,
+      1
+     ],
+     [
+      "A Place in the Sun Live Manchester, Manchester Central",
+      "deansgate",
+      "2027-02-27",
+      "16:00",
+      0.45,
+      1
+     ],
+     [
+      "AnimeCon Manchester, Manchester Central",
+      "deansgate",
+      "2027-02-27",
+      "18:00",
+      0.45,
+      1
+     ]
+    ]
+   },
+   "shadow": {
+    "FOUND": [
+     {
+      "row": [
+       "The Manchester Motor Show, Manchester Central",
+       "deansgate",
+       "2027-01-09",
+       "16:00",
+       0.45,
+       1
+      ],
+      "twin": [
+       "Manchester Motor Show, Manchester Central",
+       "deansgate",
+       "2027-01-09",
+       "16:00",
+       0.45,
+       1
+      ]
+     },
+     {
+      "row": [
+       "The Manchester Motor Show, Manchester Central",
+       "deansgate",
+       "2027-01-10",
+       "15:00",
+       0.45,
+       1
+      ],
+      "twin": [
+       "Manchester Motor Show, Manchester Central",
+       "deansgate",
+       "2027-01-10",
+       "15:00",
+       0.45,
+       1
+      ]
+     },
+     {
+      "row": [
+       "Destinations: The Holiday & Travel Show + Caravan, Motorhome & Holiday Show, Manchester Central",
+       "deansgate",
+       "2027-01-14",
+       "16:30",
+       0.45,
+       1
+      ],
+      "twin": [
+       "Holiday and caravan shows, Manchester Central",
+       "deansgate",
+       "2027-01-14",
+       "16:30",
+       0.45,
+       1
+      ]
+     },
+     {
+      "row": [
+       "Destinations: The Holiday & Travel Show + Caravan, Motorhome & Holiday Show, Manchester Central",
+       "deansgate",
+       "2027-01-17",
+       "16:00",
+       0.45,
+       1
+      ],
+      "twin": [
+       "Holiday and caravan shows, Manchester Central",
+       "deansgate",
+       "2027-01-17",
+       "16:00",
+       0.45,
+       1
+      ]
+     }
+    ]
+   }
+  },
+  "nh_live": {
+   "health": "needs key",
+   "hidden": {},
+   "rows": {}
+  },
+  "nh_planned": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "ROADS": [
+     [
+      "M65 westbound closed at J1 between the exit and entry slip roads overnight Mon 4 Jan, 9pm to 5am",
+      53.716,
+      -2.661,
+      5,
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     [
+      "M65 eastbound closed J7 to J8 overnight Mon 4 Jan, 9pm to 5am",
+      53.774,
+      -2.361,
+      6,
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     [
+      "M62 eastbound J20 exit slip road closed overnight Mon 4 Jan, 9pm to 6am",
+      53.586,
+      -2.162,
+      3,
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     [
+      "M602 J2 entry and exit slip roads closed eastbound and westbound overnight Mon 4 Jan, 9pm to 6am",
+      53.486,
+      -2.327,
+      3,
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     [
+      "M56 eastbound link road to A34 northbound closed overnight Mon 4 Jan, 9pm to 6am",
+      53.399,
+      -2.231,
+      3,
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     [
+      "M6 J25 northbound exit and southbound entry slip roads closed overnight Mon 4 Jan, 9pm to 6am",
+      53.508,
+      -2.66,
+      4,
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     [
+      "M65 eastbound J3 exit slip road closed overnight Mon 4 Jan, 9pm to 5am",
+      53.716,
+      -2.568,
+      5,
+      "2027-01-04",
+      "2027-01-05"
+     ]
+    ]
+   },
+   "shadow": {
+    "ROADS": [
+     {
+      "row": [
+       "M57 J1 northbound entry and southbound exit slip roads closed day and night until 31 Jan",
+       53.401,
+       -2.811,
+       6,
+       "2026-01-01",
+       "2027-01-31"
+      ],
+      "twin": [
+       "M57 junction 1 slip roads are closed until 31 January. Allow extra time",
+       53.397,
+       -2.803,
+       6,
+       "2026-09-02",
+       "2027-01-31"
+      ]
+     }
+    ]
+   }
+  },
+  "parr_hall": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "FOUND": [
+     [
+      "Luke Combs UK By Candlelight With String Orchestra, Parr Hall",
+      "warr",
+      "2027-01-29",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Queen Of The Night - A Tribute To Whitney Houston, Parr Hall",
+      "warr",
+      "2027-02-04",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Taylormania, Parr Hall",
+      "warr",
+      "2027-02-05",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Sugar Pie Honey Bunch, Parr Hall",
+      "warr",
+      "2027-02-06",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Clinton Baptiste - Spectral Intercourse, Parr Hall",
+      "warr",
+      "2027-02-11",
+      "22:00",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Adam Hills: Shoes Half Full, Parr Hall",
+      "warr",
+      "2027-02-13",
+      "22:00",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "The Amy Winehouse Band, Parr Hall",
+      "warr",
+      "2027-03-04",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "The Hitman Returns, Parr Hall",
+      "warr",
+      "2027-03-05",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "The Eternal Shame Of Sue Perkins, Parr Hall",
+      "warr",
+      "2027-03-11",
+      "22:00",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "One Night Of Billy Joel, Parr Hall",
+      "warr",
+      "2027-03-13",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Paul Smith - Happy, Parr Hall",
+      "warr",
+      "2027-03-17",
+      "22:00",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Gary Delaney - Gary On Laughing, Parr Hall",
+      "warr",
+      "2027-03-20",
+      "22:30",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Michael Palin - In The Philippines, Parr Hall",
+      "warr",
+      "2027-03-21",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Murder Trial Tonight V - Death in the Family, Parr Hall",
+      "warr",
+      "2027-04-01",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Murder Trial Tonight V - Death in the Family, Parr Hall",
+      "warr",
+      "2027-04-02",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Paul Smith - Happy (April), Parr Hall",
+      "warr",
+      "2027-04-14",
+      "22:00",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Motown - How Sweet It Is, Parr Hall",
+      "warr",
+      "2027-04-17",
+      "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ]
+    ]
+   },
+   "shadow": {
+    "FOUND": [
+     {
+      "row": [
+       "Tinderella - Two Big Balls One Happy Ending!, Parr Hall",
+       "warr",
+       "2027-01-14",
+       "22:00",
+       0.38,
+       0,
+       "Parr Hall, Warrington"
+      ],
+      "twin": [
+       "Tinderella, Parr Hall",
+       "warr",
+       "2027-01-14",
+       "22:00",
+       0.38,
+       0,
+       "Parr Hall, Warrington"
+      ]
+     }
+    ]
+   }
+  },
+  "rail_boards": {
+   "health": "needs key",
+   "hidden": {},
+   "rows": {}
+  },
+  "rail_incidents": {
+   "health": "needs key",
+   "hidden": {},
+   "rows": {}
+  },
+  "sale_sharks": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "FOUND": []
+   },
+   "shadow": {
+    "FOUND": [
+     {
+      "row": [
+       "Sale Sharks v Clermont Auvergne",
+       "salf",
+       "2027-01-10",
+       "19:15",
+       0.58,
+       0
+      ],
+      "twin": [
+       "Sale Sharks v Clermont Auvergne",
+       "salf",
+       "2027-01-10",
+       "19:15",
+       0.58,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Sale Sharks v Leicester Tigers",
+       "salf",
+       "2027-01-23",
+       "18:00",
+       0.58,
+       0
+      ],
+      "twin": [
+       "Sale Sharks v Leicester Tigers (sources disagree, 3pm or 4:15pm start)",
+       "salf",
+       "2027-01-23",
+       "18:00",
+       0.56,
+       0
+      ]
+     },
+     {
+      "row": [
+       "Sale Sharks v Gloucester Rugby",
+       "salf",
+       "2027-02-12",
+       "21:30",
+       0.58,
+       0
+      ],
+      "twin": [
+       "Sale Sharks v Gloucester",
+       "salf",
+       "2027-02-12",
+       "21:30",
+       0.5,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "stockport_plaza": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "FOUND": [
+     [
+      "The Picture of Dorian Gray, Stockport Plaza",
+      "stock",
+      "2027-01-20",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "What's Love Got To Do With It?, Stockport Plaza",
+      "stock",
+      "2027-01-21",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "The Legend Of Barry White, Stockport Plaza",
+      "stock",
+      "2027-01-22",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Genesis Connected, Stockport Plaza",
+      "stock",
+      "2027-01-23",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "THE MAKINGS OF A MURDERER: FATAL MISTAKE, Stockport Plaza",
+      "stock",
+      "2027-01-27",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Lost In Music: One Night At The Disco, Stockport Plaza",
+      "stock",
+      "2027-01-28",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Country Roads, Stockport Plaza",
+      "stock",
+      "2027-01-29",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Take That Vs Robbie, Stockport Plaza",
+      "stock",
+      "2027-01-30",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "The Katie Price Show, Stockport Plaza",
+      "stock",
+      "2027-02-02",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "QUEENZ - BATTLE of the DIVAS!, Stockport Plaza",
+      "stock",
+      "2027-02-04",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Sky Full Of Stars: A Tribute To Coldplay, Stockport Plaza",
+      "stock",
+      "2027-02-05",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Go Your Own Way: The Fleetwood Mac Legacy, Stockport Plaza",
+      "stock",
+      "2027-02-11",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Elevate, Stockport Plaza",
+      "stock",
+      "2027-02-14",
+      "21:35",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Too Much Too Young, Stockport Plaza",
+      "stock",
+      "2027-02-18",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "One And Only Adele by Katie Markham, Stockport Plaza",
+      "stock",
+      "2027-02-25",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "80s Live!, Stockport Plaza",
+      "stock",
+      "2027-02-26",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "The Ultimate Boyband Party Show, Stockport Plaza",
+      "stock",
+      "2027-02-27",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Phantoms of the Popera - starring G4, Stockport Plaza",
+      "stock",
+      "2027-03-01",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Ghost House, Stockport Plaza",
+      "stock",
+      "2027-03-03",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "The Chicago Blues Brothers - Live at the Country Bunker, Stockport Plaza",
+      "stock",
+      "2027-03-05",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Wrestling, Stockport Plaza",
+      "stock",
+      "2027-03-06",
+      "21:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "James Phelan - The Man Who Was Magic, Stockport Plaza",
+      "stock",
+      "2027-03-16",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "James Phelan - The Man Who Was Magic, Stockport Plaza",
+      "stock",
+      "2027-03-17",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "The Illegal Eagles - Their Greatest Hits Tour 2027, Stockport Plaza",
+      "stock",
+      "2027-03-22",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Michael ® Starring Ben, Stockport Plaza",
+      "stock",
+      "2027-03-25",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "The Wizard Of Oz - Easter Family Panto, Stockport Plaza",
+      "stock",
+      "2027-03-30",
+      "21:35",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Cuffe & Taylor & Paul Roberts - Queen of the Night - A Tribute to Whitney Houston, Stockport Plaza",
+      "stock",
+      "2027-04-02",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Jim Davidson… No Holds Barred, Stockport Plaza",
+      "stock",
+      "2027-04-07",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Gareth Gates' Boyband, Stockport Plaza",
+      "stock",
+      "2027-04-09",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Bye Bye Baby, Stockport Plaza",
+      "stock",
+      "2027-04-10",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Jon Culshaw: Me, Myself & Others, Stockport Plaza",
+      "stock",
+      "2027-04-15",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Rob Lamberti presents Perfectly George, Stockport Plaza",
+      "stock",
+      "2027-04-16",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Dancing Queen The Show - ABBA's Greatest Hits, Stockport Plaza",
+      "stock",
+      "2027-04-17",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "The Mersey Beatles, Stockport Plaza",
+      "stock",
+      "2027-04-22",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "THE BLOW MONKEYS plus ALTERED IMAGES, Stockport Plaza",
+      "stock",
+      "2027-04-24",
+      "22:20",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Count Arthur Strong - And It's Goodnight From Me!, Stockport Plaza",
+      "stock",
+      "2027-04-25",
+      "22:35",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Macbeth, Stockport Plaza",
+      "stock",
+      "2027-04-26",
+      "21:35",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Dr Jekyll & Mr Hyde, Stockport Plaza",
+      "stock",
+      "2027-04-27",
+      "21:35",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Romesh Ranganathan Will Change Your Life, Stockport Plaza",
+      "stock",
+      "2027-04-28",
+      "22:35",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ]
+    ]
+   },
+   "shadow": {
+    "FOUND": [
+     {
+      "row": [
+       "Hits Out of Hell: The Legend of Meat Loaf, Stockport Plaza",
+       "stock",
+       "2027-01-09",
+       "22:05",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ],
+      "twin": [
+       "Hits Out of Hell, Stockport Plaza",
+       "stock",
+       "2027-01-09",
+       "22:00",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ]
+     },
+     {
+      "row": [
+       "An Evening With The Cast Of Shameless, Stockport Plaza",
+       "stock",
+       "2027-01-10",
+       "22:05",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ],
+      "twin": [
+       "Shameless cast evening, Stockport Plaza",
+       "stock",
+       "2027-01-10",
+       "22:00",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ]
+     },
+     {
+      "row": [
+       "The Magic of the Bee Gees, Stockport Plaza",
+       "stock",
+       "2027-01-14",
+       "22:05",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ],
+      "twin": [
+       "Magic of the Bee Gees, Stockport Plaza",
+       "stock",
+       "2027-01-14",
+       "22:00",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ]
+     },
+     {
+      "row": [
+       "A Night To Remember Motown Show, Stockport Plaza",
+       "stock",
+       "2027-01-15",
+       "22:05",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ],
+      "twin": [
+       "Motown Show, Stockport Plaza",
+       "stock",
+       "2027-01-15",
+       "22:00",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ]
+     },
+     {
+      "row": [
+       "ELO Again, Stockport Plaza",
+       "stock",
+       "2027-01-16",
+       "22:05",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ],
+      "twin": [
+       "ELO Again, Stockport Plaza",
+       "stock",
+       "2027-01-16",
+       "22:00",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ]
+     },
+     {
+      "row": [
+       "Gary Delaney: Gary On Laughing, Stockport Plaza",
+       "stock",
+       "2027-01-17",
+       "22:05",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ],
+      "twin": [
+       "Gary Delaney, Stockport Plaza",
+       "stock",
+       "2027-01-17",
+       "22:00",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ]
+     },
+     {
+      "row": [
+       "UK Pink Floyd Experience, Stockport Plaza",
+       "stock",
+       "2027-01-24",
+       "22:05",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ],
+      "twin": [
+       "UK Pink Floyd Experience, Stockport Plaza",
+       "stock",
+       "2027-01-24",
+       "22:00",
+       0.4,
+       0,
+       "Mersey Square, Stockport"
+      ]
+     }
+    ]
+   }
+  },
+  "ticketmaster": {
+   "health": "needs key",
+   "hidden": {},
+   "rows": {}
+  },
+  "warehouse_project": {
+   "health": "ok",
+   "hidden": {},
+   "rows": {
+    "FOUND": []
+   },
+   "shadow": {
+    "FOUND": [
+     {
+      "row": [
+       "New Year's Eve: Defected + Glitterbox, Depot Mayfield",
+       "picc",
+       "2026-12-31",
+       "04:00",
+       0.62,
+       1
+      ],
+      "twin": [
+       "Warehouse Project New Year's Eve, Depot Mayfield",
+       "picc",
+       "2026-12-31",
+       "04:00",
+       0.62,
+       1
+      ]
+     }
+    ]
+   }
+  }
+ },
  "version": 1
 }
