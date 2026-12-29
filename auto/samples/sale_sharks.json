@@ -1,0 +1,1602 @@
+[
+ {
+  "id": 96628,
+  "modified": "2026-12-28T19:26:57",
+  "title": {
+   "rendered": "Sale Sharks v Newcastle Red Bulls 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "fixture",
+   "kickoff": "2027-06-05 15:00:00",
+   "kickoff_override": "W/O 5 June 2027",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30112
+  }
+ },
+ {
+  "id": 96618,
+  "modified": "2026-12-28T19:26:55",
+  "title": {
+   "rendered": "Sale Sharks v Northampton Saints 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "fixture",
+   "kickoff": "2027-05-15 15:00:00",
+   "kickoff_override": "W/O 15 May 2027",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30122
+  }
+ },
+ {
+  "id": 96608,
+  "modified": "2026-12-28T19:26:54",
+  "title": {
+   "rendered": "Sale Sharks v Saracens 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "fixture",
+   "kickoff": "2027-04-24 15:00:00",
+   "kickoff_override": "W/O 24 April 2027",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30119
+  }
+ },
+ {
+  "id": 96588,
+  "modified": "2026-12-28T19:26:50",
+  "title": {
+   "rendered": "Sale Sharks v Leicester Tigers 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "fixture",
+   "kickoff": "2027-01-23 16:15:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30108
+  }
+ },
+ {
+  "id": 96578,
+  "modified": "2026-12-26T20:12:52",
+  "title": {
+   "rendered": "Sale Sharks v Gloucester Rugby 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-12-26 17:30:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30103
+  }
+ },
+ {
+  "id": 96568,
+  "modified": "2026-12-06T17:03:21",
+  "title": {
+   "rendered": "Sale Sharks v Exeter Chiefs 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-12-06 15:00:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30101
+  }
+ },
+ {
+  "id": 96553,
+  "modified": "2026-10-11T17:11:52",
+  "title": {
+   "rendered": "Sale Sharks v Harlequins 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-10-11 15:00:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30105
+  }
+ },
+ {
+  "id": 96462,
+  "modified": "2026-09-26T19:35:48",
+  "title": {
+   "rendered": "Sale Sharks v Bristol Bears 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-09-26 17:30:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30099
+  }
+ },
+ {
+  "id": 96452,
+  "modified": "2026-12-28T19:26:56",
+  "title": {
+   "rendered": "Harlequins v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "fixture",
+   "kickoff": "2027-05-29 15:00:00",
+   "kickoff_override": "W/O 29 May 2027",
+   "location": "Twickenham Stoop",
+   "home_team": 30105,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 96442,
+  "modified": "2026-12-28T19:26:55",
+  "title": {
+   "rendered": "Gloucester Rugby v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "fixture",
+   "kickoff": "2027-05-08 15:00:00",
+   "kickoff_override": "W/O 8 May 2027",
+   "location": "Kingsholm Stadium",
+   "home_team": 30103,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 96432,
+  "modified": "2026-12-28T19:26:53",
+  "title": {
+   "rendered": "Exeter Chiefs v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "fixture",
+   "kickoff": "2027-04-17 15:00:00",
+   "kickoff_override": "W/O 17 April 2027",
+   "location": "Sandy Park",
+   "home_team": 30101,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 96427,
+  "modified": "2026-12-28T19:26:52",
+  "title": {
+   "rendered": "Sale Sharks v Bath Rugby 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "fixture",
+   "kickoff": "2027-03-27 15:00:00",
+   "kickoff_override": "W/O 27 March 2027",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30097
+  }
+ },
+ {
+  "id": 96422,
+  "modified": "2026-12-28T19:26:51",
+  "title": {
+   "rendered": "Bristol Bears v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "fixture",
+   "kickoff": "2027-03-20 15:00:00",
+   "kickoff_override": "W/O 20 March 2027",
+   "location": "Ashton Gate",
+   "home_team": 30099,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 96412,
+  "modified": "2026-12-28T19:26:49",
+  "title": {
+   "rendered": "Northampton Saints v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "fixture",
+   "kickoff": "2027-01-03 15:00:00",
+   "kickoff_override": "",
+   "location": "DPD Stadium at Franklin's Gardens",
+   "home_team": 30122,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 96402,
+  "modified": "2026-12-19T17:15:42",
+  "title": {
+   "rendered": "Leicester Tigers v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-12-19 15:05:00",
+   "kickoff_override": "",
+   "location": "Mattioli Woods Welford Road",
+   "home_team": 30108,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 96392,
+  "modified": "2026-10-31T17:27:47",
+  "title": {
+   "rendered": "Bath Rugby v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-10-31 15:05:00",
+   "kickoff_override": "",
+   "location": "The Rec",
+   "home_team": 30097,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 96387,
+  "modified": "2026-10-23T21:53:57",
+  "title": {
+   "rendered": "Newcastle Red Bulls v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-10-23 19:45:00",
+   "kickoff_override": "",
+   "location": "Kingston Park",
+   "home_team": 30112,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 96375,
+  "modified": "2026-10-04T17:18:14",
+  "title": {
+   "rendered": "Saracens v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-10-04 15:00:00",
+   "kickoff_override": "",
+   "location": "StoneX Stadium",
+   "home_team": 30119,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 95922,
+  "modified": "2026-12-15T10:29:01",
+  "title": {
+   "rendered": "Pau v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "fixture",
+   "kickoff": "2027-01-16 13:00:00",
+   "kickoff_override": "",
+   "location": "Stade du Hameau",
+   "home_team": 92479,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 95917,
+  "modified": "2026-12-26T20:28:18",
+  "title": {
+   "rendered": "Sale Sharks v Clermont Auvergne 2026/27"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "fixture",
+   "kickoff": "2027-01-10 17:30:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 31541
+  }
+ },
+ {
+  "id": 95911,
+  "modified": "2026-12-12T22:13:37",
+  "title": {
+   "rendered": "Leinster Rugby v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2026-12-12 17:30:00",
+   "kickoff_override": "",
+   "location": "Laya Arena",
+   "home_team": 31538,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 95906,
+  "modified": "2026-10-17T17:02:09",
+  "title": {
+   "rendered": "Sale Sharks v Glasgow Warriors 2026/27"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2026-10-17 13:00:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 31554
+  }
+ },
+ {
+  "id": 95899,
+  "modified": "2026-12-15T11:08:00",
+  "title": {
+   "rendered": "Bath Rugby v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "fixture",
+   "kickoff": "2027-02-27 15:00:00",
+   "kickoff_override": "",
+   "location": "The Rec",
+   "home_team": 30097,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 95894,
+  "modified": "2026-12-15T11:07:59",
+  "title": {
+   "rendered": "Sale Sharks v Gloucester Rugby 2026/27"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "fixture",
+   "kickoff": "2027-02-12 19:45:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30103
+  }
+ },
+ {
+  "id": 95889,
+  "modified": "2026-12-15T11:07:58",
+  "title": {
+   "rendered": "Exeter Chiefs v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "fixture",
+   "kickoff": "2027-02-06 15:00:00",
+   "kickoff_override": "",
+   "location": "Sandy Park",
+   "home_team": 30101,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 95884,
+  "modified": "2026-12-15T11:07:57",
+  "title": {
+   "rendered": "Bristol Bears v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "fixture",
+   "kickoff": "2027-01-30 15:00:00",
+   "kickoff_override": "",
+   "location": "Ashton Gate",
+   "home_team": 30099,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 95879,
+  "modified": "2026-11-14T00:57:33",
+  "title": {
+   "rendered": "Sale Sharks v Exeter Chiefs 2026/27"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2026-11-13 19:45:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30101
+  }
+ },
+ {
+  "id": 95874,
+  "modified": "2026-11-07T00:13:45",
+  "title": {
+   "rendered": "Sale Sharks v Bristol Bears 2026/27"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2026-11-06 19:45:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30099
+  }
+ },
+ {
+  "id": 95868,
+  "modified": "2026-09-13T00:49:48",
+  "title": {
+   "rendered": "Gloucester Rugby v Sale Sharks 2026/27"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2026-09-12 15:00:00",
+   "kickoff_override": "",
+   "location": "Kingsholm Stadium",
+   "home_team": 30103,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 95863,
+  "modified": "2026-09-08T11:42:46",
+  "title": {
+   "rendered": "Sale Sharks v Bath Rugby 2026/27"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2026-09-06 15:00:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30097
+  }
+ },
+ {
+  "id": 92638,
+  "modified": "2026-04-11T19:37:55",
+  "title": {
+   "rendered": "Leinster Rugby v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": "",
+   "status": "result",
+   "kickoff": "2026-04-11 17:30:00",
+   "kickoff_override": "",
+   "location": "Aviva Stadium",
+   "home_team": 31538,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 91847,
+  "modified": "2026-03-09T11:51:50",
+  "title": {
+   "rendered": "Toulouse v Sale Sharks 2024/25"
+  },
+  "acf": {
+   "competition": null,
+   "status": "result",
+   "kickoff": "2025-04-06T14:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Stadium de Toulouse",
+   "home_team": 79042,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 90835,
+  "modified": "2026-04-04T22:12:57",
+  "title": {
+   "rendered": "Harlequins v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2026-04-04T19:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Twickenham Stoop",
+   "home_team": 30105,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 88442,
+  "modified": "2026-03-01T08:06:36",
+  "title": {
+   "rendered": "Bristol Bears v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2026-02-28T15:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Ashton Gate",
+   "home_team": 30099,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 88437,
+  "modified": "2026-02-20T21:54:40",
+  "title": {
+   "rendered": "Gloucester Rugby v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2026-02-20T19:45:00.000Z",
+   "kickoff_override": "",
+   "location": "Kingsholm",
+   "home_team": 30103,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 88432,
+  "modified": "2026-02-08T23:06:56",
+  "title": {
+   "rendered": "Sale Sharks v Bath Rugby 2025/26"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2026-02-08T15:00:00.000Z",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30097
+  }
+ },
+ {
+  "id": 88427,
+  "modified": "2026-02-01T18:47:42",
+  "title": {
+   "rendered": "Exeter Chiefs v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2026-01-31T15:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Sandy Park",
+   "home_team": 30101,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 88422,
+  "modified": "2025-11-27T14:28:21",
+  "title": {
+   "rendered": "Bath Rugby v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2025-11-22T15:00:00.000Z",
+   "kickoff_override": "",
+   "location": "The Rec",
+   "home_team": 30097,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 88417,
+  "modified": "2025-11-27T14:27:56",
+  "title": {
+   "rendered": "Sale Sharks v Exeter Chiefs 2025/26"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2025-11-14T19:45:00.000Z",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30101
+  }
+ },
+ {
+  "id": 88412,
+  "modified": "2025-11-27T14:27:56",
+  "title": {
+   "rendered": "Sale Sharks v Gloucester Rugby 2025/26"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2025-11-02T15:00:00.000Z",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30103
+  }
+ },
+ {
+  "id": 88407,
+  "modified": "2026-01-27T15:39:39",
+  "title": {
+   "rendered": "Sale Sharks v Bristol Bears 2025/26"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2025-09-13 15:00:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30099
+  }
+ },
+ {
+  "id": 87022,
+  "modified": "2026-06-06T18:05:26",
+  "title": {
+   "rendered": "Sale Sharks v Bristol Bears 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-06-06 15:15:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30099
+  }
+ },
+ {
+  "id": 87013,
+  "modified": "2026-05-30T21:56:01",
+  "title": {
+   "rendered": "Newcastle Red Bulls v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-05-30 19:45:00",
+   "kickoff_override": "",
+   "location": "Kingston Park",
+   "home_team": 30112,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86998,
+  "modified": "2026-05-17T17:33:05",
+  "title": {
+   "rendered": "Sale Sharks v Leicester Tigers 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-05-17 15:00:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30108
+  }
+ },
+ {
+  "id": 86988,
+  "modified": "2026-05-08T22:03:57",
+  "title": {
+   "rendered": "Gloucester Rugby v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-05-08 19:45:00",
+   "kickoff_override": "",
+   "location": "Kingsholm",
+   "home_team": 30103,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86983,
+  "modified": "2026-04-25T18:24:10",
+  "title": {
+   "rendered": "Harlequins v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-04-25 15:00:00",
+   "kickoff_override": "",
+   "location": "Twickenham Stoop",
+   "home_team": 30105,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86968,
+  "modified": "2026-04-19T17:05:24",
+  "title": {
+   "rendered": "Sale Sharks v Saracens 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-04-19 15:00:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30119
+  }
+ },
+ {
+  "id": 86962,
+  "modified": "2026-03-29T17:07:19",
+  "title": {
+   "rendered": "Sale Sharks v Bath Rugby 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-03-29 15:00:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30097
+  }
+ },
+ {
+  "id": 86948,
+  "modified": "2026-03-21T17:38:13",
+  "title": {
+   "rendered": "Exeter Chiefs v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-03-21T15:05:00.000Z",
+   "kickoff_override": "",
+   "location": "Sandy Park",
+   "home_team": 30101,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86933,
+  "modified": "2026-01-02T21:54:21",
+  "title": {
+   "rendered": "Bristol Bears v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-01-02T19:45:00.000Z",
+   "kickoff_override": "",
+   "location": "Ashton Gate",
+   "home_team": 30099,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86938,
+  "modified": "2026-01-24T19:45:31",
+  "title": {
+   "rendered": "Sale Sharks v Northampton Saints 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2026-01-24T17:30:00.000Z",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30122
+  }
+ },
+ {
+  "id": 86923,
+  "modified": "2026-01-07T15:06:22",
+  "title": {
+   "rendered": "Sale Sharks v Harlequins 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-12-26 17:30:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30105
+  }
+ },
+ {
+  "id": 86907,
+  "modified": "2025-12-20T17:42:14",
+  "title": {
+   "rendered": "Northampton Saints v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-12-20T15:00:00.000Z",
+   "kickoff_override": "",
+   "location": "cinch Stadium @ Franklin's Gardens",
+   "home_team": 30122,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86897,
+  "modified": "2025-11-28T21:52:50",
+  "title": {
+   "rendered": "Sale Sharks v Exeter Chiefs 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-11-28T19:45:00.000Z",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30101
+  }
+ },
+ {
+  "id": 86893,
+  "modified": "2026-01-02T21:30:42",
+  "title": {
+   "rendered": "Leicester Tigers v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-10-25T16:30:00.000Z",
+   "kickoff_override": "",
+   "location": "Mattioli Woods Welford Road",
+   "home_team": 30108,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86877,
+  "modified": "2025-10-22T19:59:31",
+  "title": {
+   "rendered": "Saracens v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-10-18T16:30:00.000Z",
+   "kickoff_override": "",
+   "location": "StoneX Stadium",
+   "home_team": 30119,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86874,
+  "modified": "2025-10-14T21:52:31",
+  "title": {
+   "rendered": "Sale Sharks v Newcastle Red Bulls 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-10-10T18:45:00.000Z",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30112
+  }
+ },
+ {
+  "id": 86864,
+  "modified": "2025-10-08T14:22:54",
+  "title": {
+   "rendered": "Bath Rugby v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-10-03 18:45:00",
+   "kickoff_override": "",
+   "location": "The Rec",
+   "home_team": 30097,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86851,
+  "modified": "2025-10-08T14:29:10",
+  "title": {
+   "rendered": "Sale Sharks v Gloucester Rugby 2025/26"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-09-25 19:45:00",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 30103
+  }
+ },
+ {
+  "id": 86842,
+  "modified": "2026-09-30T10:51:48",
+  "title": {
+   "rendered": "Toulouse v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2026-01-17 17:30:00",
+   "kickoff_override": "",
+   "location": "Stade Ernest Wallon",
+   "home_team": 79042,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86837,
+  "modified": "2026-01-10T19:39:59",
+  "title": {
+   "rendered": "Sale Sharks v Hollywoodbets Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2026-01-10T17:30:00.000Z",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 79040
+  }
+ },
+ {
+  "id": 86832,
+  "modified": "2025-12-13T17:21:53",
+  "title": {
+   "rendered": "Clermont Auvergne v Sale Sharks 2025/26"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2025-12-13T15:15:00.000Z",
+   "kickoff_override": "",
+   "location": "Stade Marcel-Michelin",
+   "home_team": 31541,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 86827,
+  "modified": "2025-12-05T22:17:17",
+  "title": {
+   "rendered": "Sale Sharks v Glasgow Warriors 2025/26"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2025-12-05T20:00:00.000Z",
+   "kickoff_override": "",
+   "location": "CorpAcq Stadium",
+   "home_team": 253,
+   "away_team": 31554
+  }
+ },
+ {
+  "id": 85712,
+  "modified": "2025-09-12T10:00:29",
+  "title": {
+   "rendered": "Sale Sharks v Connacht Rugby &#8211; 2025/26"
+  },
+  "acf": {
+   "competition": 63769,
+   "status": "result",
+   "kickoff": "2025-09-05 19:30:00",
+   "kickoff_override": "",
+   "location": "Heywood Road",
+   "home_team": 253,
+   "away_team": 31547
+  }
+ },
+ {
+  "id": 84887,
+  "modified": "2025-06-07T17:35:52",
+  "title": {
+   "rendered": "Leicester Tigers v Sale Sharks 2024/25"
+  },
+  "acf": {
+   "competition": null,
+   "status": "result",
+   "kickoff": "2025-06-07T14:30:00.000Z",
+   "kickoff_override": "",
+   "location": "Mattioli Woods Welford Road",
+   "home_team": 30108,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 81837,
+  "modified": "2025-04-29T15:32:19",
+  "title": {
+   "rendered": "Exeter Chiefs v Sale Sharks 2024/25"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2025-03-01 16:00:00",
+   "kickoff_override": "",
+   "location": "Sandy Park",
+   "home_team": 30101,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 75987,
+  "modified": "2024-10-04T18:15:14",
+  "title": {
+   "rendered": "Saracens v Sale Sharks 2024/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2024-09-28 14:05:00",
+   "kickoff_override": "",
+   "location": "StoneX Stadium",
+   "home_team": 30119,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 75324,
+  "modified": "2025-03-29T00:07:57",
+  "title": {
+   "rendered": "Sale Sharks v Northampton Saints 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-03-28T19:45:00.000Z",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 30122
+  }
+ },
+ {
+  "id": 74482,
+  "modified": "2025-02-02T18:53:06",
+  "title": {
+   "rendered": "Caldy RUFC v Sale Sharks"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2025-02-01T14:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Paton Field",
+   "home_team": 55350,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 74478,
+  "modified": "2025-02-17T14:35:52",
+  "title": {
+   "rendered": "Sale Sharks v Newcastle Falcons 24/25 PRC"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2025-02-16T15:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 30112
+  }
+ },
+ {
+  "id": 74477,
+  "modified": "2025-02-08T11:21:22",
+  "title": {
+   "rendered": "Sale Sharks v Doncaster Knights 24/25 PRC"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2025-02-07T19:45:00.000Z",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 74471
+  }
+ },
+ {
+  "id": 74475,
+  "modified": "2025-01-08T14:25:20",
+  "title": {
+   "rendered": "Newcastle Falcons v Sale Sharks  24/25 PRC"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2024-11-22 19:45:00",
+   "kickoff_override": "",
+   "location": "Kingston Park",
+   "home_team": 30112,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 74474,
+  "modified": "2024-11-09T21:30:11",
+  "title": {
+   "rendered": "Sale Sharks v Caldy RUFC 24/25 PRC"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2024-11-08 19:45:00",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 55350
+  }
+ },
+ {
+  "id": 74473,
+  "modified": "2024-11-04T08:16:02",
+  "title": {
+   "rendered": "Doncaster Knights v Sale Sharks PRC 24/25"
+  },
+  "acf": {
+   "competition": 31313,
+   "status": "result",
+   "kickoff": "2024-11-01 19:30:00",
+   "kickoff_override": "",
+   "location": "Castle Park",
+   "home_team": 74471,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 74254,
+  "modified": "2024-09-03T11:17:26",
+  "title": {
+   "rendered": "Connacht Rugby v Sale Sharks"
+  },
+  "acf": {
+   "competition": 63769,
+   "status": "result",
+   "kickoff": "2024-08-31 13:30:00",
+   "kickoff_override": "",
+   "location": "Dexcom Stadium",
+   "home_team": 31547,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 74253,
+  "modified": "2024-09-09T10:35:40",
+  "title": {
+   "rendered": "Caldy RUFC v Sale Sharks"
+  },
+  "acf": {
+   "competition": 63769,
+   "status": "result",
+   "kickoff": "2024-08-23 18:45:00",
+   "kickoff_override": "",
+   "location": "Paton Field",
+   "home_team": 55350,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 74242,
+  "modified": "2024-09-09T10:35:20",
+  "title": {
+   "rendered": "Sale Sharks v Newcastle Falcons"
+  },
+  "acf": {
+   "competition": 63769,
+   "status": "result",
+   "kickoff": "2024-09-07 19:00:00",
+   "kickoff_override": "",
+   "location": "Heywood Road",
+   "home_team": 253,
+   "away_team": 30112
+  }
+ },
+ {
+  "id": 73485,
+  "modified": "2025-05-31T17:27:12",
+  "title": {
+   "rendered": "Exeter Chiefs v Sale Sharks 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-05-31T14:05:00.000Z",
+   "kickoff_override": "",
+   "location": "Sandy Park",
+   "home_team": 30101,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 73484,
+  "modified": "2025-05-16T23:36:37",
+  "title": {
+   "rendered": "Sale Sharks v Bristol Bears 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-05-16T18:45:00.000Z",
+   "kickoff_override": "Friday 16th May 2025 7:45pm",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 30099
+  }
+ },
+ {
+  "id": 73483,
+  "modified": "2025-05-12T11:06:23",
+  "title": {
+   "rendered": "Leicester Tigers v Sale Sharks 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-05-09 19:45:00",
+   "kickoff_override": "",
+   "location": "Mattioli Woods Welford Road",
+   "home_team": 30108,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 73482,
+  "modified": "2025-05-07T10:14:36",
+  "title": {
+   "rendered": "Sale Sharks v Saracens 24/25"
+  },
+  "acf": {
+   "competition": 82059,
+   "status": "result",
+   "kickoff": "2025-04-25 18:45:00",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 30119
+  }
+ },
+ {
+  "id": 73481,
+  "modified": "2025-04-25T15:11:39",
+  "title": {
+   "rendered": "Harlequins v Sale Sharks 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-04-19 15:05:00",
+   "kickoff_override": "",
+   "location": "Twickenham Stoop",
+   "home_team": 30105,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 73479,
+  "modified": "2025-03-21T21:46:31",
+  "title": {
+   "rendered": "Newcastle Falcons v Sale Sharks 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-03-21T19:45:00.000Z",
+   "kickoff_override": "",
+   "location": "Kingston Park",
+   "home_team": 30112,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 73478,
+  "modified": "2025-01-26T19:11:11",
+  "title": {
+   "rendered": "Sale Sharks v Bath Rugby 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-01-26T15:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 30097
+  }
+ },
+ {
+  "id": 73477,
+  "modified": "2025-01-19T19:50:29",
+  "title": {
+   "rendered": "Sale Sharks v RC Toulon 24/25"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2025-01-19T17:30:00.000Z",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 41707
+  }
+ },
+ {
+  "id": 73476,
+  "modified": "2025-01-11T15:29:57",
+  "title": {
+   "rendered": "DHL Stormers v Sale Sharks 24/25"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2025-01-11T13:00:00.000Z",
+   "kickoff_override": "",
+   "location": "DHL Stadium",
+   "home_team": 48685,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 73472,
+  "modified": "2025-01-04T22:08:42",
+  "title": {
+   "rendered": "Gloucester Rugby v Sale Sharks 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2025-01-04T15:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Kingsholm",
+   "home_team": 30103,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 73467,
+  "modified": "2024-12-27T21:52:48",
+  "title": {
+   "rendered": "Bristol Bears v Sale Sharks 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2024-12-27T19:45:00.000Z",
+   "kickoff_override": "",
+   "location": "Ashton Gate",
+   "home_team": 30099,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 73466,
+  "modified": "2024-12-21T19:41:04",
+  "title": {
+   "rendered": "Sale Sharks v Exeter Chiefs 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2024-12-21T17:30:00.000Z",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 30101
+  }
+ },
+ {
+  "id": 73465,
+  "modified": "2024-12-13T23:31:43",
+  "title": {
+   "rendered": "Sale Sharks v Racing 92 24/25"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2024-12-13T20:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 31533
+  }
+ },
+ {
+  "id": 73464,
+  "modified": "2024-12-12T11:03:03",
+  "title": {
+   "rendered": "Glasgow Warriors v Sale Sharks"
+  },
+  "acf": {
+   "competition": 257,
+   "status": "result",
+   "kickoff": "2024-12-07T20:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Scotstoun Stadium",
+   "home_team": 31554,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 73463,
+  "modified": "2024-12-01T17:38:10",
+  "title": {
+   "rendered": "Sale Sharks v Leicester Tigers 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2024-12-01T15:15:00.000Z",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 30108
+  }
+ },
+ {
+  "id": 73462,
+  "modified": "2024-10-27T01:02:59",
+  "title": {
+   "rendered": "Bath Rugby v Sale Sharks 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2024-10-26 15:05:00",
+   "kickoff_override": "",
+   "location": "The Rec",
+   "home_team": 30097,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 73461,
+  "modified": "2024-10-19T00:01:52",
+  "title": {
+   "rendered": "Northampton Saints v Sale Sharks 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2024-10-18T18:45:00.000Z",
+   "kickoff_override": "",
+   "location": "cinch Stadium @ Franklin's Gardens",
+   "home_team": 30122,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 73460,
+  "modified": "2024-10-16T13:44:34",
+  "title": {
+   "rendered": "Sale Sharks v Newcastle Falcons 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2024-10-11 19:45:00",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 30112
+  }
+ },
+ {
+  "id": 73459,
+  "modified": "2024-10-08T23:48:03",
+  "title": {
+   "rendered": "Sale Sharks v Gloucester Rugby 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2024-10-04T18:45:00.000Z",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 30103
+  }
+ },
+ {
+  "id": 73407,
+  "modified": "2024-10-04T16:53:03",
+  "title": {
+   "rendered": "Sale Sharks v Harlequins 24/25"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2024-09-22T14:00:00.000Z",
+   "kickoff_override": "",
+   "location": "Salford Community Stadium",
+   "home_team": 253,
+   "away_team": 30105
+  }
+ },
+ {
+  "id": 71077,
+  "modified": "2024-06-01T17:31:28",
+  "title": {
+   "rendered": "Bath Rugby vs Sale Sharks 23/24"
+  },
+  "acf": {
+   "competition": 31314,
+   "status": "result",
+   "kickoff": "2024-06-01 15:30:00",
+   "kickoff_override": "",
+   "location": "Recreation Ground",
+   "home_team": 30097,
+   "away_team": 253
+  }
+ },
+ {
+  "id": 67933,
+  "modified": "2024-03-11T08:07:17",
+  "title": {
+   "rendered": "Sale Sharks v Newcastle Falcons"
+  },
+  "acf": {
+   "competition": 63769,
+   "status": "result",
+   "kickoff": "2024-03-08 19:45:00",
+   "kickoff_override": "",
+   "location": "Salford Stadium",
+   "home_team": 253,
+   "away_team": 30112
+  }
+ },
+ {
+  "id": 67932,
+  "modified": "2024-01-29T15:38:40",
+  "title": {
+   "rendered": "Ospreys v Sale Sharks"
+  },
+  "acf": {
+   "competition": 60513,
+   "status": "fixture",
+   "kickoff": "2024-04-06 20:00:00",
+   "kickoff_override": "",
+   "location": "Bridgend RUFC",
+   "home_team": 254,
+   "away_team": 253
+  }
+ }
+]

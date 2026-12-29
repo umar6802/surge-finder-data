@@ -1,0 +1,40 @@
+name: Test
+
+# Runs on any branch except main. It checks the code, then does a real run
+# against a copy of the live data. It never saves anything to main and is given no keys.
+on:
+  push:
+    branches-ignore: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Unit tests (saved sample data, no network)
+        shell: bash
+        run: |
+          python3 --version
+          python3 -m unittest discover -s auto -t . -p "test_*.py"
+      - name: Real run on a copy of the live data
+        shell: bash
+        run: |
+          set -o pipefail
+          git fetch --quiet --depth 1 origin main
+          git show FETCH_HEAD:data.json > /tmp/data.json
+          git show FETCH_HEAD:auto/state.json > /tmp/state.json 2>/dev/null || echo '{"version":1,"sources":{}}' > /tmp/state.json
+          cp /tmp/data.json /tmp/before.json
+          python3 -m auto.run --group all --data /tmp/data.json --state /tmp/state.json | tee /tmp/run.log
+          python3 -m auto.report /tmp/before.json /tmp/data.json /tmp/state.json /tmp/run.log >> "$GITHUB_STEP_SUMMARY"
+          # A second run straight away must leave the data exactly as the first run left it.
+          cp /tmp/data.json /tmp/after.json
+          python3 -m auto.run --group all --data /tmp/data.json --state /tmp/state.json | tee /tmp/run2.log
+          echo "### Second run" >> "$GITHUB_STEP_SUMMARY"; { grep -E "FAILED|^Auto update|^No change" /tmp/run2.log || echo "no summary line"; } >> "$GITHUB_STEP_SUMMARY"
+          cmp /tmp/after.json /tmp/data.json
+          # Go red if a feed could not be read from GitHub's servers.
+          ! grep -q "FAILED" /tmp/run.log

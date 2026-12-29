@@ -1,0 +1,1512 @@
+{
+ "_note": "INVENTED SAMPLE for tests. Not real closures. Written by hand in the JSON shape shown in the public National Highways Developer Portal definition of Road and Lane Closures API v2.0. All times are in the past.",
+ "D2Payload": {
+  "version": "2025-03-04",
+  "modelBaseVersion": "3",
+  "lang": "en",
+  "feedDescription": "Road and Lane Closures",
+  "feedType": "SituationPublication",
+  "publicationTime": "2026-12-28T12:00:00Z",
+  "publicationCreator": {
+   "country": "gb",
+   "nationalIdentifier": "NationalHighways"
+  },
+  "situation": [
+   {
+    "idG": "signs/M62-2371A",
+    "situationVersionTime": "2026-12-28T11:57:10Z",
+    "headerInformation": {
+     "confidentiality": "noRestriction",
+     "informationStatus": "real"
+    },
+    "situationRecord": [
+     {
+      "sitRoadOrCarriagewayOrLaneManagement": {
+       "idG": "7-1798454530-3f1c2a77-6f0e-4a51-9d2b-0c5e8a1b7d10-close",
+       "versionG": "1",
+       "situationRecordCreationTime": "2026-12-28T10:42:10Z",
+       "situationRecordVersionTime": "2026-12-28T11:57:10Z",
+       "probabilityOfOccurrence": "certain",
+       "complianceOption": "mandatory",
+       "roadOrCarriagewayOrLaneManagementType": {
+        "value": "laneClosures"
+       },
+       "source": {
+        "sourceIdentification": "Signs and Signals"
+       },
+       "validity": {
+        "validityStatus": "active",
+        "validityTimeSpecification": {
+         "overallStartTime": "2026-12-28T10:42:10Z",
+         "overallEndTime": "2026-12-28T12:12:10Z"
+        }
+       },
+       "cause": {
+        "causeType": "roadOrCarriagewayOrLaneManagement",
+        "detailedCauseType": {
+         "roadOrCarriagewayOrLaneManagementType": {
+          "value": "laneClosures"
+         }
+        }
+       },
+       "generalPublicComment": [
+        {
+         "comment": "laneClosures"
+        }
+       ],
+       "locationReference": {
+        "locLinearLocation": {
+         "gmlLineString": {
+          "locGmlLineString": {
+           "srsDimension": 2,
+           "srsName": "EPSG::4326",
+           "posList": "53.429012 -2.559034 53.429377 -2.552118 53.429803 -2.545096 53.430214 -2.538742 53.430655 -2.532311"
+          }
+         },
+         "supplementaryPositionalDescription": {
+          "locationDescription": "M62 eastbound between J10 and J11",
+          "carriageway": [
+           {
+            "carriageway": {
+             "value": "extendedG",
+             "extendedValueG": "dualCarriageway"
+            },
+            "lane": [
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl1"
+              },
+              "laneNumber": 1,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl2"
+              },
+              "laneNumber": 2,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl3"
+              },
+              "laneNumber": 3,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             }
+            ],
+            "carriagewayExtensionG": {
+             "impactOnCarriageway": {
+              "numberOfLanesRestricted": 3,
+              "numberOfOperationalLanes": 0
+             }
+            }
+           }
+          ]
+         }
+        },
+        "locSingleRoadLinearLocation": {
+         "linearWithinLinearElement": [
+          {
+           "directionOnLinearSection": "eastBound",
+           "directionRelativeOnLinearSection": "aligned",
+           "heightGradeOfLinearSection": {
+            "value": "extendedG",
+            "extendedValueG": "start2End1"
+           },
+           "linearElement": {
+            "locLinearElementByCode": {
+             "roadName": "M62",
+             "linearElementReferenceModel": "The Network Model",
+             "linearElementIdentifier": "{5B0E1F2A-7C11-4E0B-9A33-1D2C3B4A5E61}",
+             "linearElementByCodeExtensionG": {
+              "linearElementType": "aCarriageway"
+             }
+            }
+           },
+           "fromPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 0
+            }
+           },
+           "toPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 1200
+            }
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "idG": "signs/M62-2389A",
+    "situationVersionTime": "2026-12-28T11:59:05Z",
+    "headerInformation": {
+     "confidentiality": "noRestriction",
+     "informationStatus": "real"
+    },
+    "situationRecord": [
+     {
+      "sitRoadOrCarriagewayOrLaneManagement": {
+       "idG": "7-1798454645-8a2e9c14-2b7d-4c3f-8e61-5f4d3c2b1a09-close",
+       "versionG": "1",
+       "situationRecordCreationTime": "2026-12-28T10:44:05Z",
+       "situationRecordVersionTime": "2026-12-28T11:59:05Z",
+       "probabilityOfOccurrence": "certain",
+       "complianceOption": "mandatory",
+       "roadOrCarriagewayOrLaneManagementType": {
+        "value": "laneClosures"
+       },
+       "source": {
+        "sourceIdentification": "Signs and Signals"
+       },
+       "validity": {
+        "validityStatus": "active",
+        "validityTimeSpecification": {
+         "overallStartTime": "2026-12-28T10:44:05Z",
+         "overallEndTime": "2026-12-28T12:14:05Z"
+        }
+       },
+       "cause": {
+        "causeType": "roadOrCarriagewayOrLaneManagement",
+        "detailedCauseType": {
+         "roadOrCarriagewayOrLaneManagementType": {
+          "value": "laneClosures"
+         }
+        }
+       },
+       "generalPublicComment": [
+        {
+         "comment": "laneClosures"
+        }
+       ],
+       "locationReference": {
+        "locLinearLocation": {
+         "gmlLineString": {
+          "locGmlLineString": {
+           "srsDimension": 2,
+           "srsName": "EPSG::4326",
+           "posList": "53.430655 -2.532311 53.430902 -2.526187 53.431120 -2.519874 53.431266 -2.513722 53.431349 -2.508015"
+          }
+         },
+         "supplementaryPositionalDescription": {
+          "locationDescription": "M62 eastbound between J10 and J11",
+          "carriageway": [
+           {
+            "carriageway": {
+             "value": "extendedG",
+             "extendedValueG": "dualCarriageway"
+            },
+            "lane": [
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl1"
+              },
+              "laneNumber": 1,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl2"
+              },
+              "laneNumber": 2,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl3"
+              },
+              "laneNumber": 3,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             }
+            ],
+            "carriagewayExtensionG": {
+             "impactOnCarriageway": {
+              "numberOfLanesRestricted": 3,
+              "numberOfOperationalLanes": 0
+             }
+            }
+           }
+          ]
+         }
+        },
+        "locSingleRoadLinearLocation": {
+         "linearWithinLinearElement": [
+          {
+           "directionOnLinearSection": "eastBound",
+           "directionRelativeOnLinearSection": "aligned",
+           "heightGradeOfLinearSection": {
+            "value": "extendedG",
+            "extendedValueG": "start2End1"
+           },
+           "linearElement": {
+            "locLinearElementByCode": {
+             "roadName": "M62",
+             "linearElementReferenceModel": "The Network Model",
+             "linearElementIdentifier": "{9C4D2E6F-1A22-4B7C-8D55-2E3F4A5B6C72}",
+             "linearElementByCodeExtensionG": {
+              "linearElementType": "aCarriageway"
+             }
+            }
+           },
+           "fromPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 0
+            }
+           },
+           "toPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 1200
+            }
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "idG": "signs/M6-4821B",
+    "situationVersionTime": "2026-12-28T11:52:31Z",
+    "headerInformation": {
+     "confidentiality": "noRestriction",
+     "informationStatus": "real"
+    },
+    "situationRecord": [
+     {
+      "sitRoadOrCarriagewayOrLaneManagement": {
+       "idG": "7-1798456831-c41d7e02-9b3a-4f68-a1c5-7e6d5c4b3a28-close",
+       "versionG": "1",
+       "situationRecordCreationTime": "2026-12-28T11:20:31Z",
+       "situationRecordVersionTime": "2026-12-28T11:52:31Z",
+       "probabilityOfOccurrence": "certain",
+       "complianceOption": "mandatory",
+       "roadOrCarriagewayOrLaneManagementType": {
+        "value": "laneClosures"
+       },
+       "source": {
+        "sourceIdentification": "Signs and Signals"
+       },
+       "validity": {
+        "validityStatus": "active",
+        "validityTimeSpecification": {
+         "overallStartTime": "2026-12-28T11:20:31Z"
+        }
+       },
+       "cause": {
+        "causeType": "roadOrCarriagewayOrLaneManagement",
+        "detailedCauseType": {
+         "roadOrCarriagewayOrLaneManagementType": {
+          "value": "laneClosures"
+         }
+        }
+       },
+       "generalPublicComment": [
+        {
+         "comment": "laneClosures"
+        }
+       ],
+       "locationReference": {
+        "locLinearLocation": {
+         "gmlLineString": {
+          "locGmlLineString": {
+           "srsDimension": 2,
+           "srsName": "EPSG::4326",
+           "posList": "53.765480 -2.640912 53.769233 -2.641870 53.773105 -2.643544 53.777026 -2.645731 53.780874 -2.647629 53.784690 -2.649310"
+          }
+         },
+         "supplementaryPositionalDescription": {
+          "locationDescription": "M6 northbound between J31 and J31A",
+          "carriageway": [
+           {
+            "carriageway": {
+             "value": "extendedG",
+             "extendedValueG": "dualCarriageway"
+            },
+            "lane": [
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl1"
+              },
+              "laneNumber": 1,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl2"
+              },
+              "laneNumber": 2,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl3"
+              },
+              "laneNumber": 3,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl4"
+              },
+              "laneNumber": 4,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             }
+            ],
+            "carriagewayExtensionG": {
+             "impactOnCarriageway": {
+              "numberOfLanesRestricted": 4,
+              "numberOfOperationalLanes": 0
+             }
+            }
+           }
+          ]
+         }
+        },
+        "locSingleRoadLinearLocation": {
+         "linearWithinLinearElement": [
+          {
+           "directionOnLinearSection": "northBound",
+           "directionRelativeOnLinearSection": "aligned",
+           "heightGradeOfLinearSection": {
+            "value": "extendedG",
+            "extendedValueG": "start2End1"
+           },
+           "linearElement": {
+            "locLinearElementByCode": {
+             "roadName": "M6",
+             "linearElementReferenceModel": "The Network Model",
+             "linearElementIdentifier": "{2D7A9B3C-4E55-4F1A-B066-3F4A5B6C7D83}",
+             "linearElementByCodeExtensionG": {
+              "linearElementType": "bCarriageway"
+             }
+            }
+           },
+           "fromPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 0
+            }
+           },
+           "toPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 1200
+            }
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "idG": "signs/M56-7141A",
+    "situationVersionTime": "2026-12-28T11:50:20Z",
+    "headerInformation": {
+     "confidentiality": "noRestriction",
+     "informationStatus": "real"
+    },
+    "situationRecord": [
+     {
+      "sitRoadOrCarriagewayOrLaneManagement": {
+       "idG": "7-1798455920-1b9f6d53-7a2c-4e8b-b3d4-9a8b7c6d5e47-close",
+       "versionG": "1",
+       "situationRecordCreationTime": "2026-12-28T11:05:20Z",
+       "situationRecordVersionTime": "2026-12-28T11:50:20Z",
+       "probabilityOfOccurrence": "certain",
+       "complianceOption": "mandatory",
+       "roadOrCarriagewayOrLaneManagementType": {
+        "value": "laneClosures"
+       },
+       "source": {
+        "sourceIdentification": "Signs and Signals"
+       },
+       "validity": {
+        "validityStatus": "active",
+        "validityTimeSpecification": {
+         "overallStartTime": "2026-12-28T11:05:20Z",
+         "overallEndTime": "2026-12-28T12:20:20Z"
+        }
+       },
+       "cause": {
+        "causeType": "roadOrCarriagewayOrLaneManagement",
+        "detailedCauseType": {
+         "roadOrCarriagewayOrLaneManagementType": {
+          "value": "laneClosures"
+         }
+        }
+       },
+       "generalPublicComment": [
+        {
+         "comment": "laneClosures"
+        }
+       ],
+       "locationReference": {
+        "locLinearLocation": {
+         "gmlLineString": {
+          "locGmlLineString": {
+           "srsDimension": 2,
+           "srsName": "EPSG::4326",
+           "posList": "53.367114 -2.268450 53.366720 -2.275306 53.366251 -2.282199 53.365803 -2.289040"
+          }
+         },
+         "supplementaryPositionalDescription": {
+          "locationDescription": "M56 westbound between J5 and J6",
+          "carriageway": [
+           {
+            "carriageway": {
+             "value": "extendedG",
+             "extendedValueG": "dualCarriageway"
+            },
+            "lane": [
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl1"
+              },
+              "laneNumber": 1,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl2"
+              },
+              "laneNumber": 2,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "open",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl3"
+              },
+              "laneNumber": 3,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "open",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             }
+            ],
+            "carriagewayExtensionG": {
+             "impactOnCarriageway": {
+              "numberOfLanesRestricted": 1,
+              "numberOfOperationalLanes": 2
+             }
+            }
+           }
+          ]
+         }
+        },
+        "locSingleRoadLinearLocation": {
+         "linearWithinLinearElement": [
+          {
+           "directionOnLinearSection": "westBound",
+           "directionRelativeOnLinearSection": "aligned",
+           "heightGradeOfLinearSection": {
+            "value": "extendedG",
+            "extendedValueG": "start2End1"
+           },
+           "linearElement": {
+            "locLinearElementByCode": {
+             "roadName": "M56",
+             "linearElementReferenceModel": "The Network Model",
+             "linearElementIdentifier": "{7E1B3C5D-6F44-4A2B-C177-4A5B6C7D8E94}",
+             "linearElementByCodeExtensionG": {
+              "linearElementType": "aCarriageway"
+             }
+            }
+           },
+           "fromPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 0
+            }
+           },
+           "toPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 1200
+            }
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "idG": "signs/M61-3310B",
+    "situationVersionTime": "2026-12-28T09:00:00Z",
+    "headerInformation": {
+     "confidentiality": "noRestriction",
+     "informationStatus": "real"
+    },
+    "situationRecord": [
+     {
+      "sitRoadOrCarriagewayOrLaneManagement": {
+       "idG": "7-1798441540-5d3a8b21-4c6e-4a9f-c2e7-1b0a9f8e7d66-close",
+       "versionG": "1",
+       "situationRecordCreationTime": "2026-12-28T07:05:40Z",
+       "situationRecordVersionTime": "2026-12-28T09:00:00Z",
+       "probabilityOfOccurrence": "certain",
+       "complianceOption": "mandatory",
+       "roadOrCarriagewayOrLaneManagementType": {
+        "value": "laneClosures"
+       },
+       "source": {
+        "sourceIdentification": "Signs and Signals"
+       },
+       "validity": {
+        "validityStatus": "active",
+        "validityTimeSpecification": {
+         "overallStartTime": "2026-12-28T07:05:40Z",
+         "overallEndTime": "2026-12-28T09:00:00Z"
+        }
+       },
+       "cause": {
+        "causeType": "roadOrCarriagewayOrLaneManagement",
+        "detailedCauseType": {
+         "roadOrCarriagewayOrLaneManagementType": {
+          "value": "laneClosures"
+         }
+        }
+       },
+       "generalPublicComment": [
+        {
+         "comment": "laneClosures"
+        }
+       ],
+       "locationReference": {
+        "locLinearLocation": {
+         "gmlLineString": {
+          "locGmlLineString": {
+           "srsDimension": 2,
+           "srsName": "EPSG::4326",
+           "posList": "53.561030 -2.487221 53.565418 -2.495637 53.569772 -2.504102 53.574051 -2.512655 53.578296 -2.521040"
+          }
+         },
+         "supplementaryPositionalDescription": {
+          "locationDescription": "M61 northbound between J5 and J6",
+          "carriageway": [
+           {
+            "carriageway": {
+             "value": "extendedG",
+             "extendedValueG": "dualCarriageway"
+            },
+            "lane": [
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl1"
+              },
+              "laneNumber": 1,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl2"
+              },
+              "laneNumber": 2,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl3"
+              },
+              "laneNumber": 3,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             }
+            ],
+            "carriagewayExtensionG": {
+             "impactOnCarriageway": {
+              "numberOfLanesRestricted": 3,
+              "numberOfOperationalLanes": 0
+             }
+            }
+           }
+          ]
+         }
+        },
+        "locSingleRoadLinearLocation": {
+         "linearWithinLinearElement": [
+          {
+           "directionOnLinearSection": "northBound",
+           "directionRelativeOnLinearSection": "aligned",
+           "heightGradeOfLinearSection": {
+            "value": "extendedG",
+            "extendedValueG": "start2End1"
+           },
+           "linearElement": {
+            "locLinearElementByCode": {
+             "roadName": "M61",
+             "linearElementReferenceModel": "The Network Model",
+             "linearElementIdentifier": "{3F2C4D6E-8A66-4B3C-D288-5B6C7D8E9FA5}",
+             "linearElementByCodeExtensionG": {
+              "linearElementType": "aCarriageway"
+             }
+            }
+           },
+           "fromPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 0
+            }
+           },
+           "toPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 1200
+            }
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "idG": "signs/M1-2634A",
+    "situationVersionTime": "2026-12-28T11:55:02Z",
+    "headerInformation": {
+     "confidentiality": "noRestriction",
+     "informationStatus": "real"
+    },
+    "situationRecord": [
+     {
+      "sitRoadOrCarriagewayOrLaneManagement": {
+       "idG": "7-1798455002-e7c2b490-3d5f-4b1a-d4f8-2c1b0a9f8e85-close",
+       "versionG": "1",
+       "situationRecordCreationTime": "2026-12-28T10:50:02Z",
+       "situationRecordVersionTime": "2026-12-28T11:55:02Z",
+       "probabilityOfOccurrence": "certain",
+       "complianceOption": "mandatory",
+       "roadOrCarriagewayOrLaneManagementType": {
+        "value": "laneClosures"
+       },
+       "source": {
+        "sourceIdentification": "Signs and Signals"
+       },
+       "validity": {
+        "validityStatus": "active",
+        "validityTimeSpecification": {
+         "overallStartTime": "2026-12-28T10:50:02Z",
+         "overallEndTime": "2026-12-28T12:10:02Z"
+        }
+       },
+       "cause": {
+        "causeType": "roadOrCarriagewayOrLaneManagement",
+        "detailedCauseType": {
+         "roadOrCarriagewayOrLaneManagementType": {
+          "value": "laneClosures"
+         }
+        }
+       },
+       "generalPublicComment": [
+        {
+         "comment": "laneClosures"
+        }
+       ],
+       "locationReference": {
+        "locLinearLocation": {
+         "gmlLineString": {
+          "locGmlLineString": {
+           "srsDimension": 2,
+           "srsName": "EPSG::4326",
+           "posList": "52.865310 -1.300144 52.872695 -1.298760 52.880041 -1.297233 52.887420 -1.295918 52.894777 -1.294650"
+          }
+         },
+         "supplementaryPositionalDescription": {
+          "locationDescription": "M1 northbound between J24 and J25",
+          "carriageway": [
+           {
+            "carriageway": {
+             "value": "extendedG",
+             "extendedValueG": "dualCarriageway"
+            },
+            "lane": [
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl1"
+              },
+              "laneNumber": 1,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl2"
+              },
+              "laneNumber": 2,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl3"
+              },
+              "laneNumber": 3,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl4"
+              },
+              "laneNumber": 4,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             }
+            ],
+            "carriagewayExtensionG": {
+             "impactOnCarriageway": {
+              "numberOfLanesRestricted": 4,
+              "numberOfOperationalLanes": 0
+             }
+            }
+           }
+          ]
+         }
+        },
+        "locSingleRoadLinearLocation": {
+         "linearWithinLinearElement": [
+          {
+           "directionOnLinearSection": "northBound",
+           "directionRelativeOnLinearSection": "aligned",
+           "heightGradeOfLinearSection": {
+            "value": "extendedG",
+            "extendedValueG": "start2End1"
+           },
+           "linearElement": {
+            "locLinearElementByCode": {
+             "roadName": "M1",
+             "linearElementReferenceModel": "The Network Model",
+             "linearElementIdentifier": "{8A3D5E7F-9B77-4C4D-E399-6C7D8E9FA0B6}",
+             "linearElementByCodeExtensionG": {
+              "linearElementType": "aCarriageway"
+             }
+            }
+           },
+           "fromPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 0
+            }
+           },
+           "toPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 1200
+            }
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "idG": "signs/M602-0116A",
+    "situationVersionTime": "2026-12-28T11:55:10Z",
+    "headerInformation": {
+     "confidentiality": "noRestriction",
+     "informationStatus": "real"
+    },
+    "situationRecord": [
+     {
+      "sitRoadOrCarriagewayOrLaneManagement": {
+       "idG": "7-1798456210-a9d4c376-5e7b-4c2d-e5a9-3d2c1b0a9fa4-close",
+       "versionG": "1",
+       "situationRecordCreationTime": "2026-12-28T11:10:10Z",
+       "situationRecordVersionTime": "2026-12-28T11:55:10Z",
+       "probabilityOfOccurrence": "certain",
+       "complianceOption": "mandatory",
+       "roadOrCarriagewayOrLaneManagementType": {
+        "value": "laneClosures"
+       },
+       "source": {
+        "sourceIdentification": "Signs and Signals"
+       },
+       "validity": {
+        "validityStatus": "active",
+        "validityTimeSpecification": {
+         "overallStartTime": "2026-12-28T11:10:10Z",
+         "overallEndTime": "2026-12-28T12:10:10Z"
+        }
+       },
+       "cause": {
+        "causeType": "roadOrCarriagewayOrLaneManagement",
+        "detailedCauseType": {
+         "roadOrCarriagewayOrLaneManagementType": {
+          "value": "laneClosures"
+         }
+        }
+       },
+       "generalPublicComment": [
+        {
+         "comment": "laneClosures"
+        }
+       ],
+       "locationReference": {
+        "locLinearLocation": {
+         "gmlLineString": {
+          "locGmlLineString": {
+           "srsDimension": 2,
+           "srsName": "EPSG::4326",
+           "posList": "53.482911 -2.320057 53.482640"
+          }
+         },
+         "supplementaryPositionalDescription": {
+          "locationDescription": "M602 eastbound between J2 and J3",
+          "carriageway": [
+           {
+            "carriageway": {
+             "value": "extendedG",
+             "extendedValueG": "dualCarriageway"
+            },
+            "lane": [
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl1"
+              },
+              "laneNumber": 1,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl2"
+              },
+              "laneNumber": 2,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl3"
+              },
+              "laneNumber": 3,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             }
+            ],
+            "carriagewayExtensionG": {
+             "impactOnCarriageway": {
+              "numberOfLanesRestricted": 3,
+              "numberOfOperationalLanes": 0
+             }
+            }
+           }
+          ]
+         }
+        },
+        "locSingleRoadLinearLocation": {
+         "linearWithinLinearElement": [
+          {
+           "directionOnLinearSection": "eastBound",
+           "directionRelativeOnLinearSection": "aligned",
+           "heightGradeOfLinearSection": {
+            "value": "extendedG",
+            "extendedValueG": "start2End1"
+           },
+           "linearElement": {
+            "locLinearElementByCode": {
+             "roadName": "M602",
+             "linearElementReferenceModel": "The Network Model",
+             "linearElementIdentifier": "{4B5E6F8A-AC88-4D5E-F4AA-7D8E9FA0B1C7}",
+             "linearElementByCodeExtensionG": {
+              "linearElementType": "aCarriageway"
+             }
+            }
+           },
+           "fromPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 0
+            }
+           },
+           "toPoint": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 1200
+            }
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "idG": "signs/M62-2360B",
+    "situationVersionTime": "2026-12-28T11:58:05Z",
+    "headerInformation": {
+     "confidentiality": "noRestriction",
+     "informationStatus": "real"
+    },
+    "situationRecord": [
+     {
+      "sitRoadOrCarriagewayOrLaneManagement": {
+       "idG": "7-1798455485-b2e5d467-6f8c-4d3e-f6ba-4e3d2c1b0ab3-close",
+       "versionG": "1",
+       "situationRecordCreationTime": "2026-12-28T10:58:05Z",
+       "situationRecordVersionTime": "2026-12-28T11:58:05Z",
+       "probabilityOfOccurrence": "certain",
+       "complianceOption": "mandatory",
+       "roadOrCarriagewayOrLaneManagementType": {
+        "value": "laneClosures"
+       },
+       "source": {
+        "sourceIdentification": "Signs and Signals"
+       },
+       "validity": {
+        "validityStatus": "active",
+        "validityTimeSpecification": {
+         "overallStartTime": "2026-12-28T10:58:05Z",
+         "overallEndTime": "2026-12-28T12:13:05Z"
+        }
+       },
+       "cause": {
+        "causeType": "roadOrCarriagewayOrLaneManagement",
+        "detailedCauseType": {
+         "roadOrCarriagewayOrLaneManagementType": {
+          "value": "laneClosures"
+         }
+        }
+       },
+       "generalPublicComment": [
+        {
+         "comment": "laneClosures"
+        }
+       ],
+       "locationReference": {
+        "locLocationGroupByList": {
+         "locationContainedInGroup": [
+          {
+           "locLinearLocation": {
+            "gmlLineString": {
+             "locGmlLineString": {
+              "srsDimension": 2,
+              "srsName": "EPSG::4326",
+              "posList": "53.430410 -2.553120 53.431580 -2.556870 53.433010 -2.559930 53.434920 -2.561760"
+             }
+            },
+            "supplementaryPositionalDescription": {
+             "locationDescription": "link road from M62 J10 westbound to M6 J21A northbound",
+             "carriageway": [
+              {
+               "carriageway": {
+                "value": "slipRoads"
+               },
+               "lane": [
+                {
+                 "laneUsage": {
+                  "value": "extendedG",
+                  "extendedValueG": "cl1"
+                 },
+                 "laneNumber": 1,
+                 "laneExtensionG": {
+                  "impactOnLanes": {
+                   "impactExtensionG": {
+                    "lanesStatus": "closed",
+                    "laneImpactDirection": "aligned"
+                   }
+                  }
+                 }
+                },
+                {
+                 "laneUsage": {
+                  "value": "extendedG",
+                  "extendedValueG": "cl2"
+                 },
+                 "laneNumber": 2,
+                 "laneExtensionG": {
+                  "impactOnLanes": {
+                   "impactExtensionG": {
+                    "lanesStatus": "closed",
+                    "laneImpactDirection": "aligned"
+                   }
+                  }
+                 }
+                }
+               ],
+               "carriagewayExtensionG": {
+                "impactOnCarriageway": {
+                 "numberOfLanesRestricted": 2,
+                 "numberOfOperationalLanes": 0
+                }
+               }
+              }
+             ]
+            }
+           },
+           "locSingleRoadLinearLocation": {
+            "linearWithinLinearElement": [
+             {
+              "directionOnLinearSection": "westBound",
+              "directionRelativeOnLinearSection": "aligned",
+              "heightGradeOfLinearSection": {
+               "value": "extendedG",
+               "extendedValueG": "start2End1"
+              },
+              "linearElement": {
+               "locLinearElementByCode": {
+                "roadName": "M62",
+                "linearElementReferenceModel": "The Network Model",
+                "linearElementIdentifier": "{6D7F8A9B-BD99-4E6F-A5BB-8E9FA0B1C2D8}",
+                "linearElementByCodeExtensionG": {
+                 "linearElementType": "aCarriageway"
+                }
+               }
+              },
+              "fromPoint": {
+               "locDistanceFromLinearElementStart": {
+                "distanceAlong": 0
+               }
+              },
+              "toPoint": {
+               "locDistanceFromLinearElementStart": {
+                "distanceAlong": 1200
+               }
+              }
+             }
+            ]
+           }
+          },
+          {
+           "locLinearLocation": {
+            "gmlLineString": {
+             "locGmlLineString": {
+              "srsDimension": 2,
+              "srsName": "EPSG::4326",
+              "posList": "53.431349 -2.508015 53.431120 -2.519874 53.430655 -2.532311 53.429803 -2.545096"
+             }
+            },
+            "supplementaryPositionalDescription": {
+             "locationDescription": "M62 westbound between J11 and J10",
+             "carriageway": [
+              {
+               "carriageway": {
+                "value": "extendedG",
+                "extendedValueG": "dualCarriageway"
+               },
+               "lane": [
+                {
+                 "laneUsage": {
+                  "value": "extendedG",
+                  "extendedValueG": "cl1"
+                 },
+                 "laneNumber": 1,
+                 "laneExtensionG": {
+                  "impactOnLanes": {
+                   "impactExtensionG": {
+                    "lanesStatus": "closed",
+                    "laneImpactDirection": "aligned"
+                   }
+                  }
+                 }
+                },
+                {
+                 "laneUsage": {
+                  "value": "extendedG",
+                  "extendedValueG": "cl2"
+                 },
+                 "laneNumber": 2,
+                 "laneExtensionG": {
+                  "impactOnLanes": {
+                   "impactExtensionG": {
+                    "lanesStatus": "open",
+                    "laneImpactDirection": "aligned"
+                   }
+                  }
+                 }
+                },
+                {
+                 "laneUsage": {
+                  "value": "extendedG",
+                  "extendedValueG": "cl3"
+                 },
+                 "laneNumber": 3,
+                 "laneExtensionG": {
+                  "impactOnLanes": {
+                   "impactExtensionG": {
+                    "lanesStatus": "open",
+                    "laneImpactDirection": "aligned"
+                   }
+                  }
+                 }
+                }
+               ],
+               "carriagewayExtensionG": {
+                "impactOnCarriageway": {
+                 "numberOfLanesRestricted": 1,
+                 "numberOfOperationalLanes": 2
+                }
+               }
+              }
+             ]
+            }
+           },
+           "locSingleRoadLinearLocation": {
+            "linearWithinLinearElement": [
+             {
+              "directionOnLinearSection": "westBound",
+              "directionRelativeOnLinearSection": "aligned",
+              "heightGradeOfLinearSection": {
+               "value": "extendedG",
+               "extendedValueG": "start2End1"
+              },
+              "linearElement": {
+               "locLinearElementByCode": {
+                "roadName": "M62",
+                "linearElementReferenceModel": "The Network Model",
+                "linearElementIdentifier": "{1E8A9B0C-CEAA-4F7A-B6CC-9FA0B1C2D3E9}",
+                "linearElementByCodeExtensionG": {
+                 "linearElementType": "aCarriageway"
+                }
+               }
+              },
+              "fromPoint": {
+               "locDistanceFromLinearElementStart": {
+                "distanceAlong": 0
+               }
+              },
+              "toPoint": {
+               "locDistanceFromLinearElementStart": {
+                "distanceAlong": 1200
+               }
+              }
+             }
+            ]
+           }
+          }
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "idG": "000231-28122026 - 103358",
+    "situationVersionTime": "2026-12-28T11:46:12Z",
+    "headerInformation": {
+     "confidentiality": "noRestriction",
+     "informationStatus": "real"
+    },
+    "situationRecord": [
+     {
+      "sitRoadOrCarriagewayOrLaneManagement": {
+       "idG": "1798454038-d5f6e578-7a9d-4e4f-a7cb-5f4e3d2c1bc2",
+       "versionG": "1798458372114",
+       "situationRecordCreationTime": "2026-12-28T10:36:40Z",
+       "situationRecordVersionTime": "2026-12-28T11:46:12Z",
+       "probabilityOfOccurrence": "certain",
+       "complianceOption": "mandatory",
+       "roadOrCarriagewayOrLaneManagementType": {
+        "value": "laneClosures"
+       },
+       "source": {
+        "sourceIdentification": "Incident Management"
+       },
+       "validity": {
+        "validityStatus": "definedByValidityTimeSpec",
+        "validityTimeSpecification": {
+         "overallStartTime": "2026-12-28T10:33:58Z",
+         "overallEndTime": "2026-12-29T01:30:00Z"
+        }
+       },
+       "cause": {
+        "causeType": "accident",
+        "detailedCauseType": {
+         "accidentType": [
+          "collision"
+         ]
+        }
+       },
+       "generalPublicComment": [
+        {
+         "comment": "Collision [M60A/M62A, Worsley from 1.31 to 1.31]"
+        }
+       ],
+       "locationReference": {
+        "locPointLocation": {
+         "pointByCoordinates": {
+          "pointCoordinates": {
+           "latitude": 53.489254,
+           "longitude": -2.378473
+          }
+         },
+         "pointAlongLinearElement": [
+          {
+           "directionAtPoint": "anticlockwise",
+           "directionRelativeAtPoint": "aligned",
+           "heightGradeOfPoint": {
+            "value": "extendedG",
+            "extendedValueG": "start1End1"
+           },
+           "linearElement": {
+            "locLinearElementByCode": {
+             "roadName": "M60",
+             "linearElementReferenceModel": "The Network Model",
+             "linearElementIdentifier": "{}",
+             "linearElementByCodeExtensionG": {
+              "linearElementType": "bCarriageway"
+             }
+            }
+           },
+           "distanceAlongLinearElement": {
+            "locDistanceFromLinearElementStart": {
+             "distanceAlong": 1.31
+            }
+           }
+          }
+         ],
+         "supplementaryPositionalDescription": {
+          "locationDescription": "M60 anticlockwise between J13 and J12",
+          "carriageway": [
+           {
+            "carriageway": {
+             "value": "extendedG",
+             "extendedValueG": "dualCarriageway"
+            },
+            "lane": [
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl1"
+              },
+              "laneNumber": 1,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl2"
+              },
+              "laneNumber": 2,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             },
+             {
+              "laneUsage": {
+               "value": "extendedG",
+               "extendedValueG": "cl3"
+              },
+              "laneNumber": 3,
+              "laneExtensionG": {
+               "impactOnLanes": {
+                "impactExtensionG": {
+                 "lanesStatus": "closed",
+                 "laneImpactDirection": "aligned"
+                }
+               }
+              }
+             }
+            ],
+            "carriagewayExtensionG": {
+             "impactOnCarriageway": {
+              "numberOfLanesRestricted": 3,
+              "numberOfOperationalLanes": 0
+             }
+            }
+           }
+          ]
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

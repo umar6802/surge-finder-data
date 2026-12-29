@@ -1,0 +1,1713 @@
+{
+ "data": [
+  {
+   "ID": 25840,
+   "post_title": "Stephen Lynch",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/stephen-lynch/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 37,
+     "name": "Comedy",
+     "slug": "comedy"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-01-15T19:00:00",
+   "event_start_date": "Fri 15.01.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 24449,
+   "post_title": "The Milk Carton Kids",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/the-milk-carton-kids/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-01-16T19:00:00",
+   "event_start_date": "Sat 16.01.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 24134,
+   "post_title": "FLEETWOOD MAC'S 'RUMOURS' with the Transatlantic Ensemble",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/fleetwood-macs-rumours-with-the-transatlantic-ensemble/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-01-22T19:00:00",
+   "event_start_date": "Fri 22.01.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": true,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25838,
+   "post_title": "Naïka Presents The Grand Tropical Tour",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/naika-presents-the-grand-tropical-tour/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-01-27T19:00:00",
+   "event_start_date": "Wed 27.01.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25964,
+   "post_title": "Sylvan Esso",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/sylvan-esso/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-01-28T19:00:00",
+   "event_start_date": "Thu 28.01.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 15619,
+   "post_title": "The Fratellis: Celebrating 20 Years of Costello Music",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/the-fratellis/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-01-29T19:00:00",
+   "event_start_date": "Fri 29.01.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 15774,
+   "post_title": "The Fratellis: Celebrating 20 Years of Costello Music",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/the-fratellis-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-01-30T19:00:00",
+   "event_start_date": "Sat 30.01.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26529,
+   "post_title": "Ecco2k",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/ecco2k/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-02-01T19:00:00",
+   "event_start_date": "Mon 01.02.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": true,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25391,
+   "post_title": "Tangerine Dream",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/tangerine-dream-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-02-03T19:00:00",
+   "event_start_date": "Wed 03.02.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": true,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25637,
+   "post_title": "Jake Bugg",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/jake-bugg/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-02-06T19:00:00",
+   "event_start_date": "Sat 06.02.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25645,
+   "post_title": "Jake Bugg",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/jake-bugg-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-02-07T19:00:00",
+   "event_start_date": "Sun 07.02.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26479,
+   "post_title": "Joel Corry",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/joel-corry-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 10,
+     "name": "Club",
+     "slug": "club"
+    },
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-02-13T21:00:00",
+   "event_start_date": "Sat 13.02.27",
+   "event_start_time": "9.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 24712,
+   "post_title": "Julia Jacklin",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/julia-jacklin/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-02-14T19:00:00",
+   "event_start_date": "Sun 14.02.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Sold Out",
+   "event_availability": "sold-out",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25353,
+   "post_title": "RIDE",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/ride-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-02-18T19:00:00",
+   "event_start_date": "Thu 18.02.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": true,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25836,
+   "post_title": "Corella",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/corella/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-02-25T19:00:00",
+   "event_start_date": "Thu 25.02.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26218,
+   "post_title": "Fool's Paradise: Mark Knight, Mousse T., Michael Gray, Horse Meat Disco + More",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/fools-paradise/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 10,
+     "name": "Club",
+     "slug": "club"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-02-27T14:00:00",
+   "event_start_date": "Sat 27.02.27",
+   "event_start_time": "2.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": true,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25733,
+   "post_title": "An Evening With Dr Orna Guralnik",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/an-evening-with-dr-orna-guralnik/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 45,
+     "name": "Book Launches",
+     "slug": "book-launches"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-01T18:30:00",
+   "event_start_date": "Mon 01.03.27",
+   "event_start_time": "6.30PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 24484,
+   "post_title": "The View: Hats Off To The Buskers 20th Anniversary",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/the-view-hats-off-to-the-buskers-20th-anniversary/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-04T19:00:00",
+   "event_start_date": "Thu 04.03.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26426,
+   "post_title": "Craig Charles Funk & Soul House Party",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/craig-charles-funk-soul-house-party-the-brand-new-heavies-with-norman-jay-mbe-and-soul-boutique-collective/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 10,
+     "name": "Club",
+     "slug": "club"
+    },
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-06T19:00:00",
+   "event_start_date": "Sat 06.03.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": true,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25998,
+   "post_title": "Hot Chip",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/hot-chip-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-09T19:00:00",
+   "event_start_date": "Tue 09.03.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25956,
+   "post_title": "Kula Shaker",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/kula-shaker-3/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-12T19:00:00",
+   "event_start_date": "Fri 12.03.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26549,
+   "post_title": "La Discothèque",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/la-discotheque-7/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 10,
+     "name": "Club",
+     "slug": "club"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-13T20:00:00",
+   "event_start_date": "Sat 13.03.27",
+   "event_start_time": "8.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 24590,
+   "post_title": "Matt Mathews",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/matt-mathews/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 37,
+     "name": "Comedy",
+     "slug": "comedy"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-17T19:00:00",
+   "event_start_date": "Wed 17.03.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 24802,
+   "post_title": "Rodrigo Y Gabriela",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/rodrigo-y-gabriela-4/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-19T19:00:00",
+   "event_start_date": "Fri 19.03.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25918,
+   "post_title": "Seasick Steve",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/seasick-steve-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-21T19:00:00",
+   "event_start_date": "Sun 21.03.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25932,
+   "post_title": "Hope of the States",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/hope-of-the-states/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 39,
+     "name": "AH Presents",
+     "slug": "ah-presents"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-24T19:00:00",
+   "event_start_date": "Wed 24.03.27",
+   "event_start_time": "7.00PM",
+   "event_venue": "YES",
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 24717,
+   "post_title": "Sophie McCartney: Back in the Day Rave",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/sophie-mccartney-back-in-the-day-rave/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 37,
+     "name": "Comedy",
+     "slug": "comedy"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-03-27T12:00:00",
+   "event_start_date": "Sat 27.03.27",
+   "event_start_time": "12.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": true,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25768,
+   "post_title": "RY X",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/ry-x-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-02T19:00:00",
+   "event_start_date": "Fri 02.04.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25936,
+   "post_title": "R&B Orchestra",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/rb-orchestra-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-09T19:00:00",
+   "event_start_date": "Fri 09.04.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26266,
+   "post_title": "Ninajirachi",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/ninajirachi/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-10T18:00:00",
+   "event_start_date": "Sat 10.04.27",
+   "event_start_time": "6.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26331,
+   "post_title": "Ninajirachi",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/ninajirachi-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-10T22:30:00",
+   "event_start_date": "Sat 10.04.27",
+   "event_start_time": "10.30PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26533,
+   "post_title": "Café del Mar Classical",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/cafe-del-mar-classical/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-11T19:00:00",
+   "event_start_date": "Sun 11.04.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 24970,
+   "post_title": "Alexandra Kay",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/alexandra-kay/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-15T19:00:00",
+   "event_start_date": "Thu 15.04.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25185,
+   "post_title": "Jordan Rakei",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/jordan-rakei-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-17T19:00:00",
+   "event_start_date": "Sat 17.04.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25975,
+   "post_title": "One Night In Nashville",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/one-night-in-nashville-3/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-23T19:00:00",
+   "event_start_date": "Fri 23.04.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26407,
+   "post_title": "The Brian Jonestown Massacre",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/the-brian-jonestown-massacre-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-24T19:00:00",
+   "event_start_date": "Sat 24.04.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25785,
+   "post_title": "Sammy Rae & The Friends",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/sammy-rae-the-friends/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-25T19:00:00",
+   "event_start_date": "Sun 25.04.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26268,
+   "post_title": "Deryck Whibley",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/deryck-whibley/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-04-27T19:00:00",
+   "event_start_date": "Tue 27.04.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 25949,
+   "post_title": "Rebecca Black",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/rebecca-black/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-05-01T19:00:00",
+   "event_start_date": "Sat 01.05.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": true,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26263,
+   "post_title": "SUNN O)))",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/sunn-o-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-05-06T19:00:00",
+   "event_start_date": "Thu 06.05.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 24639,
+   "post_title": "Kings of Convenience",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/kings-of-convenience/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-05-23T19:00:00",
+   "event_start_date": "Sun 23.05.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26116,
+   "post_title": "Ben Watt and Tracey Thorn",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/ben-watt-and-tracey-thorn/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-05-26T19:00:00",
+   "event_start_date": "Wed 26.05.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Join Waiting List",
+   "event_availability": "waiting-list",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26158,
+   "post_title": "Ben Watt and Tracey Thorn",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/ben-watt-and-tracey-thorn-2/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-05-27T19:00:00",
+   "event_start_date": "Thu 27.05.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Sold Out",
+   "event_availability": "sold-out",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": true,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26349,
+   "post_title": "Spirit of Talk Talk",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/spirit-of-talk-talk/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-06-05T19:00:00",
+   "event_start_date": "Sat 05.06.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": true,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26414,
+   "post_title": "Iron & Wine",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/iron-wine/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-06-08T19:00:00",
+   "event_start_date": "Tue 08.06.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26326,
+   "post_title": "The Temper Trap",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/the-temper-trap/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-06-11T19:00:00",
+   "event_start_date": "Fri 11.06.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26114,
+   "post_title": "DIIV",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/diiv/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-06-25T19:00:00",
+   "event_start_date": "Fri 25.06.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26009,
+   "post_title": "Neurosis",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/neurosis/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-08-19T19:00:00",
+   "event_start_date": "Thu 19.08.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26083,
+   "post_title": "Spangled",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/spangled/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    },
+    {
+     "term_id": 38,
+     "name": "Students",
+     "slug": "students"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-10-01T19:00:00",
+   "event_start_date": "Fri 01.10.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26078,
+   "post_title": "Kiri Pritchard-McLean: Josgin",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/kiri-pritchard-mclean-josgin/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 37,
+     "name": "Comedy",
+     "slug": "comedy"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-10-21T18:30:00",
+   "event_start_date": "Thu 21.10.27",
+   "event_start_time": "6.30PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26088,
+   "post_title": "Lightning Seeds",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/lightning-seeds-3/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-11-13T19:00:00",
+   "event_start_date": "Sat 13.11.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26355,
+   "post_title": "Public Image Ltd",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/public-image-ltd/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-11-22T19:00:00",
+   "event_start_date": "Mon 22.11.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 24965,
+   "post_title": "Jo Whiley",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/jo-whiley/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 10,
+     "name": "Club",
+     "slug": "club"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-12-03T19:00:00",
+   "event_start_date": "Fri 03.12.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26366,
+   "post_title": "Peter Hook & The Light",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/peter-hook-the-light-performing-joy-divisions-unknown-pleasures-and-closer-live/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-12-10T19:00:00",
+   "event_start_date": "Fri 10.12.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26366,
+   "post_title": "Peter Hook & The Light",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/peter-hook-the-light-performing-joy-divisions-unknown-pleasures-and-closer-live/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2027-12-11T19:00:00",
+   "event_start_date": "Sat 11.12.27",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  },
+  {
+   "ID": 26522,
+   "post_title": "The Vintage Explosion",
+   "post_type": "event",
+   "post_excerpt": "",
+   "post_thumbnail": "",
+   "permalink": "https://alberthallmanchester.com/event/the-vintage-explosion/",
+   "event_image_sizes": {},
+   "event_type": [
+    {
+     "term_id": 9,
+     "name": "Gigs",
+     "slug": "gigs"
+    }
+   ],
+   "event_excerpt": "",
+   "event_start": "2028-01-30T19:00:00",
+   "event_start_date": "Sun 30.01.28",
+   "event_start_time": "7.00PM",
+   "event_venue": null,
+   "event_buy_link": "",
+   "event_buy_text": "Book Tickets",
+   "event_availability": "on-sale",
+   "event_is_selling_fast": false,
+   "event_is_sold_out": false,
+   "event_accessibility": []
+  }
+ ],
+ "meta": {
+  "current_page": 1,
+  "last_page": 1,
+  "per_page": 1000,
+  "total": 56
+ },
+ "filters": {
+  "event_type": [
+   {
+    "key": 39,
+    "label": "AH Presents",
+    "total": 56
+   },
+   {
+    "key": 45,
+    "label": "Book Launches",
+    "total": 56
+   },
+   {
+    "key": 10,
+    "label": "Club",
+    "total": 56
+   },
+   {
+    "key": 37,
+    "label": "Comedy",
+    "total": 56
+   },
+   {
+    "key": 9,
+    "label": "Gigs",
+    "total": 56
+   },
+   {
+    "key": 11,
+    "label": "Other",
+    "total": 56
+   },
+   {
+    "key": 41,
+    "label": "Podcast Live",
+    "total": 56
+   },
+   {
+    "key": 35,
+    "label": "Screenings",
+    "total": 56
+   },
+   {
+    "key": 38,
+    "label": "Students",
+    "total": 56
+   }
+  ],
+  "months": [
+   {
+    "key": "2026-12",
+    "label": "2026-12",
+    "total": 0
+   },
+   {
+    "key": "2027-01",
+    "label": "2027-01",
+    "total": 7
+   },
+   {
+    "key": "2027-02",
+    "label": "2027-02",
+    "total": 9
+   },
+   {
+    "key": "2027-03",
+    "label": "2027-03",
+    "total": 11
+   },
+   {
+    "key": "2027-04",
+    "label": "2027-04",
+    "total": 11
+   },
+   {
+    "key": "2027-05",
+    "label": "2027-05",
+    "total": 5
+   },
+   {
+    "key": "2027-06",
+    "label": "2027-06",
+    "total": 4
+   },
+   {
+    "key": "2027-07",
+    "label": "2027-07",
+    "total": 0
+   },
+   {
+    "key": "2027-08",
+    "label": "2027-08",
+    "total": 1
+   },
+   {
+    "key": "2027-09",
+    "label": "2027-09",
+    "total": 0
+   },
+   {
+    "key": "2027-10",
+    "label": "2027-10",
+    "total": 2
+   },
+   {
+    "key": "2027-11",
+    "label": "2027-11",
+    "total": 2
+   }
+  ]
+ }
+}
