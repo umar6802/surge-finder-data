@@ -7,6 +7,9 @@ on time however late or early a run is.
 
 Use: python3 -m auto.due "<when the last run started>" "<when this run started>"
 Both times look like 2026-12-29T07:55Z. Prints one word: live, slow or daily.
+
+     python3 -m auto.due --again "<when the last run started>" "<when this run started>"
+After a failed bigger check: prints the time to hand on so it is tried once more, or nothing.
 """
 import datetime as D
 import re
@@ -58,8 +61,25 @@ def due(since_text, now):
     return "live"
 
 
+AGAIN_WITHIN = D.timedelta(minutes=25)
+
+
+def again(since_text, now_text):
+    """The time to hand on after a failed six-a-day or once-a-day check, or "" to move on.
+
+    Handing the old time on makes the next run try the same checks once more. That run starts about
+    half an hour after the old time, which is past the limit here, so it cannot ask for a third go."""
+    since, now = parse(since_text), parse(now_text)
+    if since is None or now is None or not D.timedelta(0) <= now - since <= AGAIN_WITHIN:
+        return ""
+    return stamp(since)
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "--again":
+        print(again(argv[1] if len(argv) > 1 else "", argv[2] if len(argv) > 2 else ""))
+        return 0
     # The second word is the time this run started, written the same way. The run hands exactly that
     # text on to the next run, so the two never disagree about which minute it was.
     now = parse(argv[1]) if len(argv) > 1 else None

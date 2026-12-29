@@ -77,5 +77,41 @@ class Due(unittest.TestCase):
         self.assertEqual(out.getvalue(), "live\nlive\ndaily\nlive\nslow\n")
 
 
+class Again(unittest.TestCase):
+    """A failed six-a-day or once-a-day check is tried once more, and only once."""
+
+    def test_a_first_failure_hands_the_old_time_on(self):
+        self.assertEqual(M.again("2026-12-29T04:30Z", "2026-12-29T04:46Z"), "2026-12-29T04:30Z")
+        self.assertEqual(M.again("2026-12-29T04:21Z", "2026-12-29T04:46Z"), "2026-12-29T04:21Z")
+
+    def test_a_second_failure_in_a_row_moves_on(self):
+        # The retry run starts about half an hour after the time it was handed.
+        self.assertEqual(M.again("2026-12-29T04:30Z", "2026-12-29T05:02Z"), "")
+        self.assertEqual(M.again("2026-12-29T04:30Z", "2026-12-29T04:56Z"), "")
+
+    def test_the_whole_story(self):
+        # 04:30 run hands on 04:30. The 04:46 run finds the daily checks due and fails.
+        self.assertEqual(M.due("2026-12-29T04:30Z", at("2026-12-29 04:46")), "daily")
+        kept = M.again("2026-12-29T04:30Z", "2026-12-29T04:46Z")
+        # The 05:02 run is handed 04:30 again, so it tries the daily checks once more...
+        self.assertEqual(M.due(kept, at("2026-12-29 05:02")), "daily")
+        # ...and if that fails too, time moves on and the 05:18 run is back to the live checks.
+        self.assertEqual(M.again(kept, "2026-12-29T05:02Z"), "")
+        self.assertEqual(M.due("2026-12-29T05:02Z", at("2026-12-29 05:18")), "live")
+
+    def test_odd_or_missing_times_move_on(self):
+        for since, now in (("", "2026-12-29T04:46Z"), ("2026-12-29T04:30Z", ""), ("x", "y"),
+                           ("2026-12-29T05:00Z", "2026-12-29T04:46Z"), (None, None)):
+            self.assertEqual(M.again(since, now), "", (since, now))
+
+    def test_prints_the_time_or_an_empty_line(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(M.main(["--again", "2026-12-29T04:30Z", "2026-12-29T04:46Z"]), 0)
+            self.assertEqual(M.main(["--again", "2026-12-29T04:30Z", "2026-12-29T05:02Z"]), 0)
+            self.assertEqual(M.main(["--again"]), 0)
+        self.assertEqual(out.getvalue(), "2026-12-29T04:30Z\n\n\n")
+
+
 if __name__ == "__main__":
     unittest.main()
