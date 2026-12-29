@@ -1,44 +1,103 @@
 name: Update data
+run-name: ${{ github.event_name == 'workflow_dispatch' && inputs.look_only && 'Look only' || 'Update data' }}
 
 # Keeps data.json fresh from official feeds. It only ever changes rows it added itself.
+#
+# How it keeps time. GitHub's own timers often never start on a new repository, so this does
+# not rely on them. Each run, once it has finished, waits about 15 minutes and then starts the
+# next run itself (the "next" job at the bottom). The waiting is done by GitHub (a wait timer
+# on the "tick" environment), not by a machine left running. The run hands the next one the
+# time it started, and auto/due.py uses that to decide when the six-times-a-day and
+# once-a-day checks are due.
+#
+# If the chain of runs ever stops, three things start it again: GitHub's hourly timer below
+# (when it works), the daily check saving data.json, or anyone pressing "Run workflow".
+# To stop it on purpose: cancel the run that is waiting, or disable this workflow.
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"       # live checks (trains, trams, road closures): every 15 minutes
-    - cron: "26 1,5,9,13,17,21 * * *"  # fixtures and planned closures too: six times a day (times are UTC)
-    - cron: "41 4 * * *"               # everything, including venue listings: once a day
+    - cron: "22 * * * *"   # safety net only: does nothing while the chain of runs is alive
+  push:
+    branches: [main]
+    paths: [data.json]     # the daily check's save (this job's own saves never set this off)
   workflow_dispatch:
     inputs:
       group:
         description: "Which checks to run"
         type: choice
-        options: [all, live, slow, daily]
+        options: [all, live, slow, daily, auto]
         default: all
       look_only:
         description: "Look only: show what would change, save nothing"
         type: boolean
         default: false
+      since:
+        description: "Leave empty. Each run fills this in for the next one."
+        type: string
+        default: ""
 
-permissions:
-  contents: write
-
-# One run at a time, so two updates can never clash. Waiting runs queue up instead of replacing each other.
-concurrency:
-  group: data-json
-  cancel-in-progress: false
-  queue: max
+permissions: {}
 
 jobs:
+  guard:
+    name: Is a run needed?
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+      started: ${{ steps.check.outputs.started }}
+      stamp: ${{ steps.check.outputs.stamp }}
+    steps:
+      - name: Check whether the chain of runs is already alive
+        id: check
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          echo "started=$(date -u +%s)" >> "$GITHUB_OUTPUT"
+          echo "stamp=$(date -u +%Y-%m-%dT%H:%MZ)" >> "$GITHUB_OUTPUT"
+          go=true
+          if [ "$EVENT" != "workflow_dispatch" ]; then
+            # Started by GitHub's timer or by the daily check's save. Only needed if no other run is going.
+            # Of two such runs starting together, the earlier one carries on and the later one stands down.
+            others="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/runs?per_page=50" \
+              --jq "[.workflow_runs[] | select(.status != \"completed\" and .display_title == \"Update data\" and .id != $GITHUB_RUN_ID and (.run_number < $GITHUB_RUN_NUMBER or .event == \"workflow_dispatch\"))] | length")"
+            if [ "$others" -gt 0 ]; then
+              go=false
+              echo "Another run is already going, so this one has nothing to do."
+            else
+              echo "No other run is going: starting the chain again."
+            fi
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+
   update:
+    name: Update and save
+    needs: guard
+    if: ${{ !cancelled() && needs.guard.outputs.go != 'false' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
+    # One save at a time, so two updates can never clash. Waiting runs queue up instead of replacing each other.
+    concurrency:
+      group: data-json
+      cancel-in-progress: false
+      queue: max
+    outputs:
+      now: ${{ steps.save.outputs.now }}
     steps:
       - uses: actions/checkout@v7
         with:
           ref: main
       - name: Update and save
+        id: save
         shell: bash
         env:
-          GROUP: ${{ github.event_name == 'workflow_dispatch' && inputs.group || (github.event.schedule == '41 4 * * *' && 'daily' || (github.event.schedule == '26 1,5,9,13,17,21 * * *' && 'slow' || 'live')) }}
+          GROUP: ${{ github.event_name == 'workflow_dispatch' && inputs.group || 'all' }}
+          SINCE: ${{ github.event_name == 'workflow_dispatch' && inputs.since || '' }}
           LOOK_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.look_only || false }}
           # Keys are optional. A feed whose key is missing is skipped. Keys live only in
           # Settings > Secrets and variables > Actions, never in a file.
@@ -50,10 +109,59 @@ jobs:
           BODS_API_KEY: ${{ secrets.BODS_API_KEY }}
           RAIL_INCIDENTS_URL: ${{ vars.RAIL_INCIDENTS_URL }}
           RAIL_BOARDS_URL: ${{ vars.RAIL_BOARDS_URL }}
-        run: bash auto/save.sh "$GROUP"
+        run: |
+          NOW="$(date -u +%Y-%m-%dT%H:%MZ)"
+          case "$GROUP" in
+            auto) GROUP="$(python3 -m auto.due "$SINCE" "$NOW")" ;;
+            all|live|slow|daily) ;;
+            *) GROUP=live ;;
+          esac
+          echo "Checks this time: $GROUP"
+          echo "group=$GROUP" >> "$GITHUB_OUTPUT"
+          echo "now=$NOW" >> "$GITHUB_OUTPUT"
+          bash auto/save.sh "$GROUP"
       # Once a day, after saving: go red (GitHub then emails the owner) if a feed has been
       # failing for over a day. The data has already been saved by this point.
       - name: Say so if a feed has been failing for over a day
-        if: ${{ github.event.schedule == '41 4 * * *' }}
+        if: ${{ steps.save.outputs.group == 'daily' }}
         shell: bash
         run: python3 -m auto.health auto/state.json
+
+  next:
+    name: Wait, then start the next run
+    needs: [guard, update]
+    # Runs even if the update failed, so one bad run never stops the chain. A look-only run never starts another.
+    if: ${{ !cancelled() && needs.guard.outputs.go != 'false' && !(github.event_name == 'workflow_dispatch' && inputs.look_only) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # The "tick" environment has a 14-minute wait timer (Settings > Environments). GitHub holds this
+    # job for that long before it starts, without using a machine.
+    environment: tick
+    permissions:
+      actions: write
+    steps:
+      - name: Start the next run
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STARTED: ${{ needs.guard.outputs.started }}
+          NOW: ${{ needs.update.outputs.now || needs.guard.outputs.stamp }}
+        run: |
+          # If the wait timer is ever missing, wait here instead: runs must never follow each other faster than this.
+          case "$STARTED" in ''|*[!0-9]*) STARTED="$(date -u +%s)" ;; esac
+          left=$(( STARTED + 840 - $(date -u +%s) ))
+          if [ "$left" -gt 900 ]; then left=900; fi
+          if [ "$left" -gt 0 ]; then
+            echo "Waiting $left seconds so runs stay about 15 minutes apart."
+            sleep "$left"
+          fi
+          # If somebody started a newer run by hand in the meantime, that one carries the chain on.
+          newer="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/runs?per_page=50" \
+            --jq "[.workflow_runs[] | select(.status != \"completed\" and .event == \"workflow_dispatch\" and .display_title == \"Update data\" and .run_number > $GITHUB_RUN_NUMBER)] | length")"
+          if [ "$newer" -gt 0 ]; then
+            echo "A newer run is already going and will carry on from here."
+            exit 0
+          fi
+          # Hand on the time this run started. The next run does whatever has come due since then.
+          gh workflow run update.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f group=auto -f since="$NOW"
+          echo "Started the next run."
