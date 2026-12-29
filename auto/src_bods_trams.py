@@ -89,6 +89,9 @@ SKEW = D.timedelta(minutes=15)       # the run's clock is read before the fetch,
 MAX_NOTES = 4
 
 
+# The feed is a 3 MB download that can be slow to reach GitHub's servers: it is given a minute, twice.
+WAIT = 60
+
 class BodsTrams(Source):
     id = "bods_trams"
     label = "Metrolink trams"
@@ -101,8 +104,8 @@ class BodsTrams(Source):
         try:
             if key:
                 url = API_URL + "?api_key=" + urllib.parse.quote(key, safe="")
-                return _unpack(get(url, limit=MAX_XML, tries=2))
-            return _unpack(get(BULK_URL, limit=MAX_ZIP, tries=2))
+                return _unpack(get(url, limit=MAX_XML, timeout=WAIT, tries=2))
+            return _unpack(get(BULK_URL, limit=MAX_ZIP, timeout=WAIT, tries=2))
         except (OSError, core.Bad):
             raise  # base.get and _unpack only ever name the host, never the full address
         except Exception as e:
