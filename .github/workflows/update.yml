@@ -1,0 +1,59 @@
+name: Update data
+
+# Keeps data.json fresh from official feeds. It only ever changes rows it added itself.
+on:
+  schedule:
+    - cron: "4-59/15 * * * *"          # live checks (trains, trams, road closures): every 15 minutes
+    - cron: "26 1,5,9,13,17,21 * * *"  # fixtures and planned closures too: six times a day (times are UTC)
+    - cron: "41 4 * * *"               # everything, including venue listings: once a day
+  workflow_dispatch:
+    inputs:
+      group:
+        description: "Which checks to run"
+        type: choice
+        options: [all, live, slow, daily]
+        default: all
+      look_only:
+        description: "Look only: show what would change, save nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# One run at a time, so two updates can never clash. Waiting runs queue up instead of replacing each other.
+concurrency:
+  group: data-json
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Update and save
+        shell: bash
+        env:
+          GROUP: ${{ github.event_name == 'workflow_dispatch' && inputs.group || (github.event.schedule == '41 4 * * *' && 'daily' || (github.event.schedule == '26 1,5,9,13,17,21 * * *' && 'slow' || 'live')) }}
+          LOOK_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.look_only || false }}
+          # Keys are optional. A feed whose key is missing is skipped. Keys live only in
+          # Settings > Secrets and variables > Actions, never in a file.
+          RAIL_INCIDENTS_KEY: ${{ secrets.RAIL_INCIDENTS_KEY }}
+          RAIL_BOARDS_KEY: ${{ secrets.RAIL_BOARDS_KEY }}
+          NH_API_KEY: ${{ secrets.NH_API_KEY }}
+          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+          BODS_API_KEY: ${{ secrets.BODS_API_KEY }}
+          RAIL_INCIDENTS_URL: ${{ vars.RAIL_INCIDENTS_URL }}
+          RAIL_BOARDS_URL: ${{ vars.RAIL_BOARDS_URL }}
+        run: bash auto/save.sh "$GROUP"
+      # Once a day, after saving: go red (GitHub then emails the owner) if a feed has been
+      # failing for over a day. The data has already been saved by this point.
+      - name: Say so if a feed has been failing for over a day
+        if: ${{ github.event.schedule == '41 4 * * *' }}
+        shell: bash
+        run: python3 -m auto.health auto/state.json
