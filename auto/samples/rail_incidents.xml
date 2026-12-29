@@ -1,0 +1,2024 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Synthetic sample, written by hand for the tests in the layout of the National Rail Enquiries
+     Incidents XML feed (version 5.0). Every incident here is invented. It is not real rail information. -->
+<Incidents xmlns="http://nationalrail.co.uk/xml/incident" xmlns:com="http://nationalrail.co.uk/xml/common">
+  <PtIncident>
+    <CreationTime>2026-12-29T10:43:51.870Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-29T11:22:09.411Z</com:LastChangedDate>
+    </ChangeHistory>
+    <ParticipantRef>900101</ParticipantRef>
+    <IncidentNumber>5A17C0DE00000000000000000000A001</IncidentNumber>
+    <Version>20261229112209</Version>
+    <Source>
+      <TwitterHashtag>Stockport</TwitterHashtag>
+    </Source>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-29T10:41:00.000+00:00</com:StartTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>All lines blocked between Stockport and Manchester Piccadilly</Summary>
+    <Description>&lt;p&gt;A points failure between Stockport and Manchester Piccadilly means all lines are blocked. Trains may be cancelled, delayed or revised.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/stockport-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>VT</OperatorRef>
+          <OperatorName>Avanti West Coast</OperatorName>
+        </AffectedOperator>
+        <AffectedOperator>
+          <OperatorRef>XC</OperatorRef>
+          <OperatorName>CrossCountry</OperatorName>
+        </AffectedOperator>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+        <AffectedOperator>
+          <OperatorRef>TP</OperatorRef>
+          <OperatorName>TransPennine Express</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Avanti West Coast between Manchester Piccadilly and London Euston&lt;/p&gt;&lt;p&gt;CrossCountry between Manchester Piccadilly and Birmingham New Street / Bournemouth&lt;/p&gt;&lt;p&gt;Northern between Manchester Piccadilly and Buxton / Hazel Grove / Crewe / Stoke-on-Trent&lt;/p&gt;&lt;p&gt;TransPennine Express between Manchester Piccadilly and Sheffield / Cleethorpes&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>false</ClearedIncident>
+    <IncidentPriority>1</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-29T11:07:12.300Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-29T11:31:40.027Z</com:LastChangedDate>
+    </ChangeHistory>
+    <ParticipantRef>900102</ParticipantRef>
+    <IncidentNumber>5A17C0DE00000000000000000000A002</IncidentNumber>
+    <Version>20261229113140</Version>
+    <Source>
+      <TwitterHashtag>Hooton</TwitterHashtag>
+    </Source>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-29T11:05:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-29T13:00:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>Major disruption between Liverpool Central and Hooton expected until 13:00</Summary>
+    <Description>&lt;p&gt;A fault with the signalling system between Liverpool Central and Hooton means some lines are blocked.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/hooton-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>ME</OperatorRef>
+          <OperatorName>Merseyrail</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Between Liverpool Central and Chester / Ellesmere Port&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>false</ClearedIncident>
+    <IncidentPriority>1</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-29T08:12:44.105Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-29T10:02:18.664Z</com:LastChangedDate>
+    </ChangeHistory>
+    <ParticipantRef>900103</ParticipantRef>
+    <IncidentNumber>5A17C0DE00000000000000000000A003</IncidentNumber>
+    <Version>20261229100218</Version>
+    <Source>
+      <TwitterHashtag>Preston</TwitterHashtag>
+    </Source>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-29T08:10:00.000+00:00</com:StartTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>Disruption between Preston and Blackpool North</Summary>
+    <Description>&lt;p&gt;Disruption caused by a broken down train between Preston and Blackpool North has now ended.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/preston-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Manchester Airport / York and Blackpool North&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>true</ClearedIncident>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-29T09:33:20.918Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-29T11:40:02.730Z</com:LastChangedDate>
+    </ChangeHistory>
+    <ParticipantRef>900104</ParticipantRef>
+    <IncidentNumber>5A17C0DE00000000000000000000A004</IncidentNumber>
+    <Version>20261229114002</Version>
+    <Source>
+      <TwitterHashtag>Wigan</TwitterHashtag>
+    </Source>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-29T09:30:00.000+00:00</com:StartTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>CLEARED: Disruption between Wigan North Western and Warrington Bank Quay</Summary>
+    <Description>&lt;p&gt;Trains are now running normally between Wigan North Western and Warrington Bank Quay.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/wigan-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>VT</OperatorRef>
+          <OperatorName>Avanti West Coast</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Avanti West Coast between London Euston and Glasgow Central / Blackpool North&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>false</ClearedIncident>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-29T10:43:51.870Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-29T11:22:09.411Z</com:LastChangedDate>
+    </ChangeHistory>
+    <ParticipantRef>900101</ParticipantRef>
+    <IncidentNumber>5A17C0DE00000000000000000000A001</IncidentNumber>
+    <Version>20261229112209</Version>
+    <Source>
+      <TwitterHashtag>Stockport</TwitterHashtag>
+    </Source>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-29T10:41:00.000+00:00</com:StartTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>All lines blocked between Stockport and Manchester Piccadilly</Summary>
+    <Description>&lt;p&gt;A points failure between Stockport and Manchester Piccadilly means all lines are blocked. Trains may be cancelled, delayed or revised.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/stockport-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>VT</OperatorRef>
+          <OperatorName>Avanti West Coast</OperatorName>
+        </AffectedOperator>
+        <AffectedOperator>
+          <OperatorRef>XC</OperatorRef>
+          <OperatorName>CrossCountry</OperatorName>
+        </AffectedOperator>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+        <AffectedOperator>
+          <OperatorRef>TP</OperatorRef>
+          <OperatorName>TransPennine Express</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Avanti West Coast between Manchester Piccadilly and London Euston&lt;/p&gt;&lt;p&gt;CrossCountry between Manchester Piccadilly and Birmingham New Street / Bournemouth&lt;/p&gt;&lt;p&gt;Northern between Manchester Piccadilly and Buxton / Hazel Grove / Crewe / Stoke-on-Trent&lt;/p&gt;&lt;p&gt;TransPennine Express between Manchester Piccadilly and Sheffield / Cleethorpes&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>false</ClearedIncident>
+    <IncidentPriority>1</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-23T16:22:31.642Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-23T18:44:55.120Z</com:LastChangedDate>
+    </ChangeHistory>
+    <ParticipantRef>900105</ParticipantRef>
+    <IncidentNumber>5A17C0DE00000000000000000000A005</IncidentNumber>
+    <Version>20261223184455</Version>
+    <Source>
+      <TwitterHashtag>Rochdale</TwitterHashtag>
+    </Source>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-23T16:20:00.000+00:00</com:StartTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>Disruption between Rochdale and Manchester Victoria</Summary>
+    <Description>&lt;p&gt;Please check your journey before you travel.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/rochdale-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Manchester Victoria and Leeds / Blackburn&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>false</ClearedIncident>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-11-20T14:02:11.090Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-11T09:14:27.300Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000B001</IncidentNumber>
+    <Version>20261211091427</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-30T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-30T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>No trains between London Liverpool Street and Cambridge on Wednesday 30 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between London Liverpool Street and Cambridge, closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/cambridge-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>LE</OperatorRef>
+          <OperatorName>Greater Anglia</OperatorName>
+        </AffectedOperator>
+        <AffectedOperator>
+          <OperatorRef>XC</OperatorRef>
+          <OperatorName>CrossCountry</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;CrossCountry between Birmingham New Street and Stansted Airport&lt;/p&gt;&lt;p&gt;Greater Anglia between London Liverpool Street and Cambridge / Ely&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-11-18T10:31:05.277Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-09T15:20:44.518Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000B002</IncidentNumber>
+    <Version>20261209152044</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-30T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-30T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Hexham and Carlisle on Wednesday 30 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Hexham and Carlisle, closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/hexham-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Newcastle and Carlisle&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-11-19T09:48:22.004Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-10T11:05:39.846Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000B003</IncidentNumber>
+    <Version>20261210110539</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-30T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-30T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Crewe and Liverpool Lime Street on Wednesday 30 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Crewe and Liverpool Lime Street, closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/crewe-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>LN</OperatorRef>
+          <OperatorName>London Northwestern Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;London Northwestern Railway between Birmingham New Street and Liverpool Lime Street&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-10-12T09:34:32.010Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-10-14T16:02:10.954Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C001</IncidentNumber>
+    <Version>20261014160210</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-28T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-30T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace late night Northern trains between Wigan Wallgate and Bolton from Monday 28 to Wednesday 30 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Wigan Wallgate and Bolton, closing all lines late at night from Monday to Wednesday.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/wigan-bolton-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Southport / Kirkby and Manchester Victoria / Blackburn&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-14T10:10:10.101Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-21T13:26:48.233Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C002</IncidentNumber>
+    <Version>20261221132648</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-31T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-31T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Industrial action will affect Northern services on Thursday 31 December</Summary>
+    <Description>&lt;p&gt;Members of a trade union are taking industrial action on Thursday 31 December. A much reduced service will run and many routes will have no trains.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/strike-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Manchester Victoria and Blackpool North / Wigan Wallgate / Rochdale, and also between Liverpool Lime Street and Preston&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-09-30T12:15:03.559Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-02T08:41:17.702Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C003</IncidentNumber>
+    <Version>20261202084117</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-19T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-24T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Line closed: buses replace trains between Blackburn and Burnley Manchester Road from Saturday 19 December to Sunday 24 January</Summary>
+    <Description>&lt;p&gt;A major programme of track renewal is taking place between Blackburn and Burnley Manchester Road, closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/blackburn-burnley-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Preston / Blackburn and Colne, and also between Blackburn and Leeds&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-11-02T15:27:49.612Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-15T12:45:31.080Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C004</IncidentNumber>
+    <Version>20261215124531</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-28T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-31T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended late night Northern services between Manchester Victoria and Rochdale from Monday 28 to Thursday 31 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Manchester Victoria and Rochdale. A few late night trains will leave up to 10 minutes later than usual.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/rochdale-amended-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Manchester Victoria and Leeds&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-11-05T09:02:38.190Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-11-27T10:12:56.441Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C005</IncidentNumber>
+    <Version>20261127101256</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-10T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-10T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Preston and Blackpool North on Sunday 10 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Preston and Blackpool North, closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/blackpool-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Manchester Airport / York and Blackpool North&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-11-23T11:44:17.823Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-16T10:39:05.377Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C006</IncidentNumber>
+    <Version>20261216103905</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-01T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-01T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Warrington Central and Liverpool Lime Street until 10:15 on Friday 1 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Warrington Central and Liverpool Lime Street, closing all lines until 10:15.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/warrington-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+        <AffectedOperator>
+          <OperatorRef>EM</OperatorRef>
+          <OperatorName>East Midlands Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;East Midlands Railway between Nottingham and Liverpool Lime Street&lt;/p&gt;&lt;p&gt;Northern between Manchester Oxford Road and Liverpool Lime Street&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-11-12T13:19:40.455Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-08T14:51:22.960Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C007</IncidentNumber>
+    <Version>20261208145122</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-30T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-30T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>No trains between York and Northallerton on Wednesday 30 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between York and Northallerton, closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/york-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>TP</OperatorRef>
+          <OperatorName>TransPennine Express</OperatorName>
+        </AffectedOperator>
+        <AffectedOperator>
+          <OperatorRef>XC</OperatorRef>
+          <OperatorName>CrossCountry</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;CrossCountry between Plymouth / Reading and Newcastle / Edinburgh&lt;/p&gt;&lt;p&gt;TransPennine Express between Liverpool Lime Street / Manchester Airport and Newcastle / Edinburgh&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-11-09T16:40:27.398Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-15T12:12:08.115Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C008</IncidentNumber>
+    <Version>20261215121208</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-31T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-31T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace early morning Transport for Wales trains between Manchester Piccadilly and Stockport on Thursday 31 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Manchester Piccadilly and Stockport, closing some lines early in the morning.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/piccadilly-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>AW</OperatorRef>
+          <OperatorName>Transport for Wales</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Transport for Wales between Manchester Piccadilly and Chester / Llandudno&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-10-29T17:05:55.731Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-28T08:30:14.006Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C009</IncidentNumber>
+    <Version>20261228083014</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-11-02T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-05-15T23:59:00.000+01:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Tunnel repairs: buses replace trains between Ormskirk and Preston until further notice</Summary>
+    <Description>&lt;p&gt;Repairs to a tunnel mean the line between Ormskirk and Preston is closed. Buses replace trains until further notice.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/ormskirk-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Ormskirk and Preston&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-11-10T10:10:10.010Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-04T09:09:09.909Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000D001</IncidentNumber>
+    <Version>20261204090909</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-03T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Guildford and Havant on Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Guildford and Havant, closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/guildford-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SW</OperatorRef>
+          <OperatorName>South Western Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;South Western Railway between London Waterloo and Portsmouth Harbour&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-29T09:58:01.224Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-29T11:02:33.540Z</com:LastChangedDate>
+    </ChangeHistory>
+    <ParticipantRef>900106</ParticipantRef>
+    <IncidentNumber>5A17C0DE00000000000000000000D002</IncidentNumber>
+    <Version>20261229110233</Version>
+    <Source>
+      <TwitterHashtag>Perth</TwitterHashtag>
+    </Source>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-29T09:55:00.000+00:00</com:StartTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>Disruption between Perth and Inverness expected until 15:00</Summary>
+    <Description>&lt;p&gt;Heavy snow between Perth and Inverness means trains have to run at reduced speed.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/perth-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SR</OperatorRef>
+          <OperatorName>ScotRail</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;ScotRail between Glasgow Queen Street / Edinburgh and Inverness&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>false</ClearedIncident>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-03T09:11:28.220Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-03T10:18:40.220Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C010</IncidentNumber>
+    <Version>20261203101840</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-27T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Bolton and Blackburn on Sunday 27 December and Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Bolton and Blackburn on two Sundays, closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/bolton-sundays-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Manchester Victoria and Clitheroe&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-11-19T08:44:51.610Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-11-19T09:52:03.610Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000C011</IncidentNumber>
+    <Version>20261119095203</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-03T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-03-25T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace late night Merseyrail trains between Liverpool Central and Hooton on Thursday nights until further notice</Summary>
+    <Description>&lt;p&gt;Overnight track work is taking place between Liverpool Central and Hooton on Thursday nights.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/hooton-thursdays-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>ME</OperatorRef>
+          <OperatorName>Merseyrail</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Between Liverpool Central and Chester / Ellesmere Port&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-29T10:03:13.300Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-29T11:10:25.300Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000A006</IncidentNumber>
+    <Version>20261229111025</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-29T07:50:00.000+00:00</com:StartTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>Lifts out of order at Manchester Victoria</Summary>
+    <Description>&lt;p&gt;The lifts to platforms 3 to 6 at Manchester Victoria are out of order. Trains are running normally.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/victoria-lifts-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern at Manchester Victoria&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>false</ClearedIncident>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-07T11:56:00.480Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-07T13:03:12.480Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000D003</IncidentNumber>
+    <Version>20261207130312</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-30T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-30T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Bury St Edmunds and Ely on Wednesday 30 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Bury St Edmunds and Ely, closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/ely-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>XC</OperatorRef>
+          <OperatorName>CrossCountry</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;CrossCountry between Birmingham New Street and Stansted Airport&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-07T12:13:43.010Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-07T13:20:55.010Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000D004</IncidentNumber>
+    <Version>20261207132055</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-31T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-31T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>No trains between Nottingham and Radcliffe (Notts) on Thursday 31 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Nottingham and Radcliffe (Notts), closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/radcliffe-notts-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>EM</OperatorRef>
+          <OperatorName>East Midlands Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;East Midlands Railway between Nottingham and Skegness&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-08T07:37:07.730Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-08T08:44:19.730Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000D005</IncidentNumber>
+    <Version>20261208084419</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-30T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-30T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>No trains between Sheffield and Bolton-upon-Dearne on Wednesday 30 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Sheffield and Bolton-upon-Dearne, closing all lines.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/dearne-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>NT</OperatorRef>
+          <OperatorName>Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Northern between Sheffield and Leeds / York&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-01T14:24:35.900Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-01T15:31:47.900Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000D006</IncidentNumber>
+    <Version>20261201153147</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-28T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-01T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Machynlleth and Pwllheli from Monday 28 December to Friday 1 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Machynlleth and Pwllheli, closing the line.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/pwllheli-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>AW</OperatorRef>
+          <OperatorName>Transport for Wales</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Transport for Wales between Machynlleth and Pwllheli&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-14T10:03:59.110Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-14T11:11:11.110Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000D007</IncidentNumber>
+    <Version>20261214111111</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-31T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-31T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Reduced Avanti West Coast service between London Euston and Birmingham New Street on Thursday 31 December</Summary>
+    <Description>&lt;p&gt;A reduced timetable will run between London Euston and Birmingham New Street.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/euston-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>VT</OperatorRef>
+          <OperatorName>Avanti West Coast</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Avanti West Coast between London Euston and Birmingham New Street / Manchester Piccadilly&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-01T06:52:48.000Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-01T08:00:00.000Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E001</IncidentNumber>
+    <Version>20261201080000</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-03T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Exeter St Davids and Barnstaple on Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Exeter St Davids and Barnstaple.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-01-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>GW</OperatorRef>
+          <OperatorName>Great Western Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Great Western Railway between Exeter St Davids and Barnstaple&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-02T08:00:01.037Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-02T09:07:13.037Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E002</IncidentNumber>
+    <Version>20261202090713</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-04T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-08T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended service between Swindon and Gloucester from Monday 4 to Friday 8 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Swindon and Gloucester.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-02-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>GW</OperatorRef>
+          <OperatorName>Great Western Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Great Western Railway between Swindon and Gloucester&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-03T09:07:14.074Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-03T10:14:26.074Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E003</IncidentNumber>
+    <Version>20261203101426</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-02T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Salisbury and Yeovil Junction on Saturday 2 and Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Salisbury and Yeovil Junction.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-03-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SW</OperatorRef>
+          <OperatorName>South Western Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;South Western Railway between Salisbury and Yeovil Junction&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-04T10:14:27.111Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-04T11:21:39.111Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E004</IncidentNumber>
+    <Version>20261204112139</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-10T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-10T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>No trains between Brockenhurst and Lymington Pier on Sunday 10 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Brockenhurst and Lymington Pier.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-04-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SW</OperatorRef>
+          <OperatorName>South Western Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;South Western Railway between Brockenhurst and Lymington Pier&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-05T11:21:40.148Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-05T12:28:52.148Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E005</IncidentNumber>
+    <Version>20261205122852</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-04T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-07T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace late night trains between Ashford International and Canterbury West from Monday 4 to Thursday 7 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Ashford International and Canterbury West.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-05-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SE</OperatorRef>
+          <OperatorName>Southeastern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Southeastern between Ashford International and Canterbury West&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-06T12:27:53.185Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-06T13:35:05.185Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E006</IncidentNumber>
+    <Version>20261206133505</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-03T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended service between Tonbridge and Hastings on Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Tonbridge and Hastings.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-06-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SE</OperatorRef>
+          <OperatorName>Southeastern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Southeastern between Tonbridge and Hastings&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-07T13:35:06.222Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-07T14:42:18.222Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E007</IncidentNumber>
+    <Version>20261207144218</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-10T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-10T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Lewes and Seaford on Sunday 10 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Lewes and Seaford.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-07-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SN</OperatorRef>
+          <OperatorName>Southern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Southern between Lewes and Seaford&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-08T14:42:19.259Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-08T15:49:31.259Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E008</IncidentNumber>
+    <Version>20261208154931</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-09T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-10T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>No trains between Horsham and Arundel on Saturday 9 and Sunday 10 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Horsham and Arundel.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-08-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SN</OperatorRef>
+          <OperatorName>Southern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Southern between Horsham and Arundel&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-09T15:49:32.296Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-09T16:56:44.296Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E009</IncidentNumber>
+    <Version>20261209165644</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-04T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-07T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended late night services between Bedford and Luton from Monday 4 to Thursday 7 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Bedford and Luton.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-09-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>TL</OperatorRef>
+          <OperatorName>Thameslink</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Thameslink between Bedford and Luton&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-10T06:56:45.333Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-10T08:03:57.333Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E010</IncidentNumber>
+    <Version>20261210080357</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-03T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Ipswich and Lowestoft on Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Ipswich and Lowestoft.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-10-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>LE</OperatorRef>
+          <OperatorName>Greater Anglia</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Greater Anglia between Ipswich and Lowestoft&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-11T08:02:58.370Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-11T09:10:10.370Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E011</IncidentNumber>
+    <Version>20261211091010</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-04T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-08T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended 22:40 Norwich to Great Yarmouth service from Monday 4 to Friday 8 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Norwich and Great Yarmouth.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-11-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>LE</OperatorRef>
+          <OperatorName>Greater Anglia</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Greater Anglia between Norwich and Great Yarmouth&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-12T09:10:11.407Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-12T10:17:23.407Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E012</IncidentNumber>
+    <Version>20261212101723</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-03T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Perth and Dundee on Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Perth and Dundee.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-12-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SR</OperatorRef>
+          <OperatorName>ScotRail</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;ScotRail between Perth and Dundee&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-13T10:17:24.444Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-13T11:24:36.444Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E013</IncidentNumber>
+    <Version>20261213112436</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-09T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-09T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>No trains between Kilmarnock and Dumfries on Saturday 9 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Kilmarnock and Dumfries.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-13-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SR</OperatorRef>
+          <OperatorName>ScotRail</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;ScotRail between Kilmarnock and Dumfries&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-14T11:24:37.481Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-14T12:31:49.481Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E014</IncidentNumber>
+    <Version>20261214123149</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-04T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-08T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended early morning services between Aberdeen and Inverurie from Monday 4 to Friday 8 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Aberdeen and Inverurie.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-14-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SR</OperatorRef>
+          <OperatorName>ScotRail</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;ScotRail between Aberdeen and Inverurie&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-15T12:30:50.518Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-15T13:38:02.518Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E015</IncidentNumber>
+    <Version>20261215133802</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-02T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended service between Peterborough and Doncaster on Saturday 2 and Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Peterborough and Doncaster.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-15-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>GR</OperatorRef>
+          <OperatorName>London North Eastern Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;London North Eastern Railway between Peterborough and Doncaster&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-16T13:38:03.555Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-16T14:45:15.555Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E016</IncidentNumber>
+    <Version>20261216144515</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-10T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-10T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Newcastle and Berwick-upon-Tweed until 10:30 on Sunday 10 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Newcastle and Berwick-upon-Tweed.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-16-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>GR</OperatorRef>
+          <OperatorName>London North Eastern Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;London North Eastern Railway between Newcastle and Berwick-upon-Tweed&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-17T14:45:16.592Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-17T15:52:28.592Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E017</IncidentNumber>
+    <Version>20261217155228</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-03T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Banbury and Leamington Spa on Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Banbury and Leamington Spa.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-17-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>CH</OperatorRef>
+          <OperatorName>Chiltern Railways</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Chiltern Railways between Banbury and Leamington Spa&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-18T15:52:29.629Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-18T16:59:41.629Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E018</IncidentNumber>
+    <Version>20261218165941</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-04T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-07T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended late night services between Aylesbury and Princes Risborough from Monday 4 to Thursday 7 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Aylesbury and Princes Risborough.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-18-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>CH</OperatorRef>
+          <OperatorName>Chiltern Railways</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Chiltern Railways between Aylesbury and Princes Risborough&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-19T06:59:42.666Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-19T08:06:54.666Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E019</IncidentNumber>
+    <Version>20261219080654</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-10T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-10T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Pitsea and Shoeburyness on Sunday 10 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Pitsea and Shoeburyness.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-19-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>CC</OperatorRef>
+          <OperatorName>c2c</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;c2c between Pitsea and Shoeburyness&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-20T08:05:55.703Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-20T09:13:07.703Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E020</IncidentNumber>
+    <Version>20261220091307</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-03T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>No London Overground trains between Sydenham and West Croydon on Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Sydenham and West Croydon.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-20-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>LO</OperatorRef>
+          <OperatorName>London Overground</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;London Overground between Sydenham and West Croydon&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-01T09:13:08.740Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-01T10:20:20.740Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E021</IncidentNumber>
+    <Version>20261201102020</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-03T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended Hull Trains service between Hull and Selby on Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Hull and Selby.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-21-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>HT</OperatorRef>
+          <OperatorName>Hull Trains</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Hull Trains between Hull and Selby&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-02T10:20:21.777Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-02T11:27:33.777Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E022</IncidentNumber>
+    <Version>20261202112733</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-10T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-10T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Sunderland and Hartlepool on Sunday 10 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Sunderland and Hartlepool.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-22-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>GC</OperatorRef>
+          <OperatorName>Grand Central</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Grand Central between Sunderland and Hartlepool&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-03T11:27:34.814Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-03T12:34:46.814Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E023</IncidentNumber>
+    <Version>20261203123446</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-04T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-08T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>No Island Line trains between Ryde Pier Head and Shanklin from Monday 4 to Friday 8 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Ryde Pier Head and Shanklin.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-23-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>IL</OperatorRef>
+          <OperatorName>Island Line</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Island Line between Ryde Pier Head and Shanklin&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-04T12:34:47.851Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-04T13:41:59.851Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E024</IncidentNumber>
+    <Version>20261204134159</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-09T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-10T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Hitchin and Royston on Saturday 9 and Sunday 10 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Hitchin and Royston.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-24-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>GN</OperatorRef>
+          <OperatorName>Great Northern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Great Northern between Hitchin and Royston&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-05T13:41:00.888Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-05T14:48:12.888Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E025</IncidentNumber>
+    <Version>20261205144812</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-03T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-03T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Kidderminster and Worcester Foregate Street on Sunday 3 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Kidderminster and Worcester Foregate Street.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-25-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>WM</OperatorRef>
+          <OperatorName>West Midlands Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;West Midlands Railway between Kidderminster and Worcester Foregate Street&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-06T14:48:13.925Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-06T15:55:25.925Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E026</IncidentNumber>
+    <Version>20261206155525</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-04T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-08T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended service between Lichfield Trent Valley and Redditch from Monday 4 to Friday 8 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Lichfield Trent Valley and Redditch.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-26-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>WM</OperatorRef>
+          <OperatorName>West Midlands Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;West Midlands Railway between Lichfield Trent Valley and Redditch&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-07T14:55:26.962Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-07T16:02:38.962Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E027</IncidentNumber>
+    <Version>20261207160238</Version>
+    <ValidityPeriod>
+      <com:StartTime>2027-01-04T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-07T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Amended late night Elizabeth line services between Maidenhead and Reading from Monday 4 to Thursday 7 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Maidenhead and Reading.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-27-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>XR</OperatorRef>
+          <OperatorName>Elizabeth line</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Elizabeth line between Maidenhead and Reading&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-08T07:02:39.999Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-08T08:09:51.999Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E028</IncidentNumber>
+    <Version>20261208080951</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-28T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2027-01-01T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace trains between Par and Newquay from Monday 28 December to Friday 1 January</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Par and Newquay.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-28-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>GW</OperatorRef>
+          <OperatorName>Great Western Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Great Western Railway between Par and Newquay&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-09T08:08:52.036Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-09T09:16:04.036Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E029</IncidentNumber>
+    <Version>20261209091604</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-30T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-30T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>No trains between Sittingbourne and Sheerness-on-Sea on Wednesday 30 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Sittingbourne and Sheerness-on-Sea.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-29-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SE</OperatorRef>
+          <OperatorName>Southeastern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Southeastern between Sittingbourne and Sheerness-on-Sea&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-10T09:16:05.073Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-10T10:23:17.073Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000E030</IncidentNumber>
+    <Version>20261210102317</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-28T00:00:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-30T23:59:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>true</Planned>
+    <Summary>Buses replace late night trains between Ayr and Girvan from Monday 28 to Wednesday 30 December</Summary>
+    <Description>&lt;p&gt;Engineering work is taking place between Ayr and Girvan.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/elsewhere-30-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SR</OperatorRef>
+          <OperatorName>ScotRail</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;ScotRail between Ayr and Girvan&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-28T18:35:19.118Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-28T19:42:31.118Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000F001</IncidentNumber>
+    <Version>20261228194231</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-28T17:20:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-28T19:42:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>CLEARED: Disruption between Truro and Penzance</Summary>
+    <Description>&lt;p&gt;Disruption between Truro and Penzance has now ended.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/cleared-01-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>GW</OperatorRef>
+          <OperatorName>Great Western Railway</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Great Western Railway between Truro and Penzance&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>true</ClearedIncident>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-27T10:08:50.540Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-27T11:16:02.540Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000F002</IncidentNumber>
+    <Version>20261227111602</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-27T08:05:00.000+00:00</com:StartTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>Lines reopened: disruption between Faversham and Dover Priory</Summary>
+    <Description>&lt;p&gt;Disruption between Faversham and Dover Priory has now ended.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/cleared-02-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SE</OperatorRef>
+          <OperatorName>Southeastern</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;Southeastern between Faversham and Dover Priory&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>true</ClearedIncident>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+  <PtIncident>
+    <CreationTime>2026-12-29T06:56:32.871Z</CreationTime>
+    <ChangeHistory>
+      <com:ChangedBy>NRE CMS Editor</com:ChangedBy>
+      <com:LastChangedDate>2026-12-29T08:03:44.871Z</com:LastChangedDate>
+    </ChangeHistory>
+    <IncidentNumber>5A17C0DE00000000000000000000F003</IncidentNumber>
+    <Version>20261229080344</Version>
+    <ValidityPeriod>
+      <com:StartTime>2026-12-29T06:31:00.000+00:00</com:StartTime>
+      <com:EndTime>2026-12-29T08:03:00.000+00:00</com:EndTime>
+    </ValidityPeriod>
+    <Planned>false</Planned>
+    <Summary>CLEARED: Disruption between Stirling and Dunblane</Summary>
+    <Description>&lt;p&gt;Disruption between Stirling and Dunblane has now ended.&lt;/p&gt;</Description>
+    <InfoLinks>
+      <InfoLink>
+        <Uri>https://example.org/sample-incidents/cleared-03-sample/</Uri>
+        <Label>Incident detail page</Label>
+      </InfoLink>
+    </InfoLinks>
+    <Affects>
+      <Operators>
+        <AffectedOperator>
+          <OperatorRef>SR</OperatorRef>
+          <OperatorName>ScotRail</OperatorName>
+        </AffectedOperator>
+      </Operators>
+      <RoutesAffected>&lt;p&gt;ScotRail between Stirling and Dunblane&lt;/p&gt;</RoutesAffected>
+    </Affects>
+    <ClearedIncident>true</ClearedIncident>
+    <IncidentPriority>2</IncidentPriority>
+  </PtIncident>
+</Incidents>

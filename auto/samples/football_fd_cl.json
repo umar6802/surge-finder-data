@@ -1,0 +1,611 @@
+{
+ "_note": "Written by hand in the layout documented at https://docs.football-data.org/general/v4/ - NOT a real reply. Used only by tests and --samples runs.",
+ "filters": {
+  "season": "2026"
+ },
+ "resultSet": {
+  "count": 10,
+  "first": "2027-01-19",
+  "last": "2027-06-05",
+  "played": 0
+ },
+ "competition": {
+  "id": 2001,
+  "name": "UEFA Champions League",
+  "code": "CL",
+  "type": "CUP",
+  "emblem": "https://crests.football-data.org/CL.png"
+ },
+ "matches": [
+  {
+   "area": {
+    "id": 2077,
+    "name": "Europe",
+    "code": "EUR",
+    "flag": "https://crests.football-data.org/EUR.svg"
+   },
+   "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "type": "CUP",
+    "emblem": "https://crests.football-data.org/CL.png"
+   },
+   "season": {
+    "id": 2401,
+    "startDate": "2026-09-08",
+    "endDate": "2027-06-05",
+    "currentMatchday": 6,
+    "winner": null
+   },
+   "id": 580010,
+   "utcDate": "2027-01-19T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 7,
+   "stage": "LEAGUE_STAGE",
+   "group": null,
+   "lastUpdated": "2026-12-28T00:20:54Z",
+   "homeTeam": {
+    "id": 108,
+    "name": "FC Internazionale Milano",
+    "shortName": "Inter",
+    "tla": "INT",
+    "crest": "https://crests.football-data.org/108.png"
+   },
+   "awayTeam": {
+    "id": 64,
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "tla": "LIV",
+    "crest": "https://crests.football-data.org/64.png"
+   },
+   "score": {
+    "winner": null,
+    "duration": "REGULAR",
+    "fullTime": {
+     "home": null,
+     "away": null
+    },
+    "halfTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "odds": {
+    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+   },
+   "referees": []
+  },
+  {
+   "area": {
+    "id": 2077,
+    "name": "Europe",
+    "code": "EUR",
+    "flag": "https://crests.football-data.org/EUR.svg"
+   },
+   "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "type": "CUP",
+    "emblem": "https://crests.football-data.org/CL.png"
+   },
+   "season": {
+    "id": 2401,
+    "startDate": "2026-09-08",
+    "endDate": "2027-06-05",
+    "currentMatchday": 6,
+    "winner": null
+   },
+   "id": 580011,
+   "utcDate": "2027-01-20T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 7,
+   "stage": "LEAGUE_STAGE",
+   "group": null,
+   "lastUpdated": "2026-12-28T00:20:54Z",
+   "homeTeam": {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United",
+    "tla": "MUN",
+    "crest": "https://crests.football-data.org/66.png"
+   },
+   "awayTeam": {
+    "id": 5,
+    "name": "FC Bayern München",
+    "shortName": "Bayern",
+    "tla": "FCB",
+    "crest": "https://crests.football-data.org/5.png"
+   },
+   "score": {
+    "winner": null,
+    "duration": "REGULAR",
+    "fullTime": {
+     "home": null,
+     "away": null
+    },
+    "halfTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "odds": {
+    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+   },
+   "referees": []
+  },
+  {
+   "area": {
+    "id": 2077,
+    "name": "Europe",
+    "code": "EUR",
+    "flag": "https://crests.football-data.org/EUR.svg"
+   },
+   "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "type": "CUP",
+    "emblem": "https://crests.football-data.org/CL.png"
+   },
+   "season": {
+    "id": 2401,
+    "startDate": "2026-09-08",
+    "endDate": "2027-06-05",
+    "currentMatchday": 6,
+    "winner": null
+   },
+   "id": 580012,
+   "utcDate": "2027-01-20T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 7,
+   "stage": "LEAGUE_STAGE",
+   "group": null,
+   "lastUpdated": "2026-12-28T00:20:54Z",
+   "homeTeam": {
+    "id": 546,
+    "name": "Racing Club de Lens",
+    "shortName": "RC Lens",
+    "tla": "RCL",
+    "crest": "https://crests.football-data.org/546.png"
+   },
+   "awayTeam": {
+    "id": 65,
+    "name": "Manchester City FC",
+    "shortName": "Man City",
+    "tla": "MCI",
+    "crest": "https://crests.football-data.org/65.png"
+   },
+   "score": {
+    "winner": null,
+    "duration": "REGULAR",
+    "fullTime": {
+     "home": null,
+     "away": null
+    },
+    "halfTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "odds": {
+    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+   },
+   "referees": []
+  },
+  {
+   "area": {
+    "id": 2077,
+    "name": "Europe",
+    "code": "EUR",
+    "flag": "https://crests.football-data.org/EUR.svg"
+   },
+   "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "type": "CUP",
+    "emblem": "https://crests.football-data.org/CL.png"
+   },
+   "season": {
+    "id": 2401,
+    "startDate": "2026-09-08",
+    "endDate": "2027-06-05",
+    "currentMatchday": 6,
+    "winner": null
+   },
+   "id": 580013,
+   "utcDate": "2027-01-27T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 8,
+   "stage": "LEAGUE_STAGE",
+   "group": null,
+   "lastUpdated": "2026-12-28T00:20:54Z",
+   "homeTeam": {
+    "id": 64,
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "tla": "LIV",
+    "crest": "https://crests.football-data.org/64.png"
+   },
+   "awayTeam": {
+    "id": 546,
+    "name": "Racing Club de Lens",
+    "shortName": "RC Lens",
+    "tla": "RCL",
+    "crest": "https://crests.football-data.org/546.png"
+   },
+   "score": {
+    "winner": null,
+    "duration": "REGULAR",
+    "fullTime": {
+     "home": null,
+     "away": null
+    },
+    "halfTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "odds": {
+    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+   },
+   "referees": []
+  },
+  {
+   "area": {
+    "id": 2077,
+    "name": "Europe",
+    "code": "EUR",
+    "flag": "https://crests.football-data.org/EUR.svg"
+   },
+   "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "type": "CUP",
+    "emblem": "https://crests.football-data.org/CL.png"
+   },
+   "season": {
+    "id": 2401,
+    "startDate": "2026-09-08",
+    "endDate": "2027-06-05",
+    "currentMatchday": 6,
+    "winner": null
+   },
+   "id": 580014,
+   "utcDate": "2027-01-27T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 8,
+   "stage": "LEAGUE_STAGE",
+   "group": null,
+   "lastUpdated": "2026-12-28T00:20:54Z",
+   "homeTeam": {
+    "id": 65,
+    "name": "Manchester City FC",
+    "shortName": "Man City",
+    "tla": "MCI",
+    "crest": "https://crests.football-data.org/65.png"
+   },
+   "awayTeam": {
+    "id": 498,
+    "name": "Sporting Clube de Portugal",
+    "shortName": "Sporting CP",
+    "tla": "SCP",
+    "crest": "https://crests.football-data.org/498.png"
+   },
+   "score": {
+    "winner": null,
+    "duration": "REGULAR",
+    "fullTime": {
+     "home": null,
+     "away": null
+    },
+    "halfTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "odds": {
+    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+   },
+   "referees": []
+  },
+  {
+   "area": {
+    "id": 2077,
+    "name": "Europe",
+    "code": "EUR",
+    "flag": "https://crests.football-data.org/EUR.svg"
+   },
+   "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "type": "CUP",
+    "emblem": "https://crests.football-data.org/CL.png"
+   },
+   "season": {
+    "id": 2401,
+    "startDate": "2026-09-08",
+    "endDate": "2027-06-05",
+    "currentMatchday": 6,
+    "winner": null
+   },
+   "id": 580015,
+   "utcDate": "2027-01-27T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 8,
+   "stage": "LEAGUE_STAGE",
+   "group": null,
+   "lastUpdated": "2026-12-28T00:20:54Z",
+   "homeTeam": {
+    "id": 94,
+    "name": "Villarreal CF",
+    "shortName": "Villarreal",
+    "tla": "VIL",
+    "crest": "https://crests.football-data.org/94.png"
+   },
+   "awayTeam": {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United",
+    "tla": "MUN",
+    "crest": "https://crests.football-data.org/66.png"
+   },
+   "score": {
+    "winner": null,
+    "duration": "REGULAR",
+    "fullTime": {
+     "home": null,
+     "away": null
+    },
+    "halfTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "odds": {
+    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+   },
+   "referees": []
+  },
+  {
+   "area": {
+    "id": 2077,
+    "name": "Europe",
+    "code": "EUR",
+    "flag": "https://crests.football-data.org/EUR.svg"
+   },
+   "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "type": "CUP",
+    "emblem": "https://crests.football-data.org/CL.png"
+   },
+   "season": {
+    "id": 2401,
+    "startDate": "2026-09-08",
+    "endDate": "2027-06-05",
+    "currentMatchday": 6,
+    "winner": null
+   },
+   "id": 580016,
+   "utcDate": "2027-02-16T20:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": null,
+   "stage": "PLAYOFFS",
+   "group": null,
+   "lastUpdated": "2026-12-28T00:20:54Z",
+   "homeTeam": {
+    "id": null,
+    "name": null,
+    "shortName": null,
+    "tla": null,
+    "crest": null
+   },
+   "awayTeam": {
+    "id": null,
+    "name": null,
+    "shortName": null,
+    "tla": null,
+    "crest": null
+   },
+   "score": {
+    "winner": null,
+    "duration": "REGULAR",
+    "fullTime": {
+     "home": null,
+     "away": null
+    },
+    "halfTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "odds": {
+    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+   },
+   "referees": []
+  },
+  {
+   "area": {
+    "id": 2077,
+    "name": "Europe",
+    "code": "EUR",
+    "flag": "https://crests.football-data.org/EUR.svg"
+   },
+   "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "type": "CUP",
+    "emblem": "https://crests.football-data.org/CL.png"
+   },
+   "season": {
+    "id": 2401,
+    "startDate": "2026-09-08",
+    "endDate": "2027-06-05",
+    "currentMatchday": 6,
+    "winner": null
+   },
+   "id": 580017,
+   "utcDate": "2027-02-23T20:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": null,
+   "stage": "PLAYOFFS",
+   "group": null,
+   "lastUpdated": "2026-12-28T00:20:54Z",
+   "homeTeam": {
+    "id": null,
+    "name": null,
+    "shortName": null,
+    "tla": null,
+    "crest": null
+   },
+   "awayTeam": {
+    "id": null,
+    "name": null,
+    "shortName": null,
+    "tla": null,
+    "crest": null
+   },
+   "score": {
+    "winner": null,
+    "duration": "REGULAR",
+    "fullTime": {
+     "home": null,
+     "away": null
+    },
+    "halfTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "odds": {
+    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+   },
+   "referees": []
+  },
+  {
+   "area": {
+    "id": 2077,
+    "name": "Europe",
+    "code": "EUR",
+    "flag": "https://crests.football-data.org/EUR.svg"
+   },
+   "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "type": "CUP",
+    "emblem": "https://crests.football-data.org/CL.png"
+   },
+   "season": {
+    "id": 2401,
+    "startDate": "2026-09-08",
+    "endDate": "2027-06-05",
+    "currentMatchday": 6,
+    "winner": null
+   },
+   "id": 580018,
+   "utcDate": "2027-03-09T20:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": null,
+   "stage": "LAST_16",
+   "group": null,
+   "lastUpdated": "2026-12-28T00:20:54Z",
+   "homeTeam": {
+    "id": null,
+    "name": null,
+    "shortName": null,
+    "tla": null,
+    "crest": null
+   },
+   "awayTeam": {
+    "id": null,
+    "name": null,
+    "shortName": null,
+    "tla": null,
+    "crest": null
+   },
+   "score": {
+    "winner": null,
+    "duration": "REGULAR",
+    "fullTime": {
+     "home": null,
+     "away": null
+    },
+    "halfTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "odds": {
+    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+   },
+   "referees": []
+  },
+  {
+   "area": {
+    "id": 2077,
+    "name": "Europe",
+    "code": "EUR",
+    "flag": "https://crests.football-data.org/EUR.svg"
+   },
+   "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "type": "CUP",
+    "emblem": "https://crests.football-data.org/CL.png"
+   },
+   "season": {
+    "id": 2401,
+    "startDate": "2026-09-08",
+    "endDate": "2027-06-05",
+    "currentMatchday": 6,
+    "winner": null
+   },
+   "id": 580019,
+   "utcDate": "2027-06-05T19:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": null,
+   "stage": "FINAL",
+   "group": null,
+   "lastUpdated": "2026-12-28T00:20:54Z",
+   "homeTeam": {
+    "id": null,
+    "name": null,
+    "shortName": null,
+    "tla": null,
+    "crest": null
+   },
+   "awayTeam": {
+    "id": null,
+    "name": null,
+    "shortName": null,
+    "tla": null,
+    "crest": null
+   },
+   "score": {
+    "winner": null,
+    "duration": "REGULAR",
+    "fullTime": {
+     "home": null,
+     "away": null
+    },
+    "halfTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "odds": {
+    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+   },
+   "referees": []
+  }
+ ]
+}
