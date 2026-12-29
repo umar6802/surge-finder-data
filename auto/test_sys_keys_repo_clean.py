@@ -132,14 +132,20 @@ class WorkflowAndSaveScript(unittest.TestCase):
             # Each secret appears once, as "NAME: ${{ secrets.NAME }}" in the step's env block.
             self.assertEqual(len(re.findall(r"(?m)^\s+%s: \$\{\{ secrets\.%s \}\}\s*$" % (name, name), self.yml)), 1, name)
         self.assertEqual(self.yml.count("secrets."), len(used))
-        # Two steps run code, both ours: the save, and the once-a-day health check that comes after it.
-        runs = re.findall(r"(?m)^\s+run: (.*)$", self.yml)
-        self.assertEqual(runs, ['bash auto/save.sh "$GROUP"', "python3 -m auto.health auto/state.json"])
-        # The health check is given no keys: every secret sits before the save step's command.
-        save_step, after = self.yml.split('run: bash auto/save.sh "$GROUP"')
-        self.assertIn("secrets.", save_step)
-        for word in ("secrets.", "vars.", "env:"):
+        # Every key sits in the env block of the one step that runs the updater: after "Update and save"
+        # and before that step's own script. No other job or step is given one.
+        before, rest = self.yml.split("      - name: Update and save\n")
+        env_block, after = rest.split("        run: |\n", 1)
+        self.assertNotIn("secrets.", before)
+        self.assertIn("secrets.", env_block)
+        for word in ("secrets.", "vars."):
             self.assertNotIn(word, after)
+        self.assertIn('bash auto/save.sh "$GROUP"', after)
+        self.assertIn("run: python3 -m auto.health auto/state.json", after)
+        # The step holding the keys is never handed GitHub's own token; the two small jobs that are hold no keys.
+        self.assertNotIn("github.token", env_block)
+        self.assertEqual(self.yml.count("GH_TOKEN: ${{ github.token }}"), 2)
+        self.assertEqual(self.yml.count("github.token"), 2)
 
     def test_every_key_a_source_reads_is_handed_over_and_no_other(self):
         from .sources import SOURCES
@@ -149,8 +155,14 @@ class WorkflowAndSaveScript(unittest.TestCase):
         self.assertEqual(set(re.findall(r"secrets\.([A-Za-z0-9_]+)", self.yml)), wanted)
 
     def test_outsiders_cannot_start_it_and_it_can_only_write_files(self):
-        self.assertNotRegex(self.yml, r"pull_request|issue_comment|workflow_run|repository_dispatch")
-        self.assertRegex(self.yml, r"(?m)^permissions:\n  contents: write\n\n")
+        triggers = self.yml.split("\njobs:\n")[0]
+        self.assertNotRegex(triggers, r"pull_request|issue_comment|workflow_run|workflow_call|repository_dispatch")
+        # A save of data.json on main (which only someone with write access can make) may start it; no other push can.
+        self.assertRegex(triggers, r"(?m)^  push:\n    branches: \[main\]\n    paths: \[data\.json\]")
+        # Nothing is allowed by default; the only job that may write files is the update itself.
+        self.assertRegex(self.yml, r"(?m)^permissions: \{\}\n\n")
+        self.assertEqual(re.findall(r"(?m)^      (\w+): (read|write)$", self.yml),
+                         [("actions", "read"), ("contents", "write"), ("actions", "write")])
 
     def test_save_script_prints_no_commands_and_adds_only_the_two_files(self):
         self.assertNotRegex(self.sh, r"(?m)set -[a-z]*x|xtrace|^\s*(?:env|printenv|export -p|declare -p)\b")

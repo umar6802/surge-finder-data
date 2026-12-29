@@ -1,6 +1,7 @@
 # Automatic updates
 
-These scripts keep parts of `data.json` fresh from official feeds, using GitHub Actions on a timer.
+These scripts keep parts of `data.json` fresh from official feeds, using GitHub Actions. Each run starts
+the next one about 15 minutes later.
 Nothing here needs anyone's computer to be on.
 
 ## The rules they follow
@@ -18,14 +19,24 @@ Nothing here needs anyone's computer to be on.
 
 ## What runs when
 
-| Timer | What it checks |
+| How often | What it checks |
 |---|---|
 | Every 15 minutes | Metrolink tram closures. With keys: train disruption, cancelled trains, live motorway closures |
 | Six times a day | Planned motorway closures for the next 7 days. With a key: arena and concert listings |
 | Once a day | Bank holidays, football kick-off changes, and shows at Manchester Central, Depot Mayfield (Warehouse Project), Albert Hall, Bridgewater Hall, Stockport Plaza, Parr Hall, King George's Hall, and Sale Sharks home games |
 
-GitHub can start timed jobs a few minutes late. `data.json` is only saved, and its `STAMP` only changes,
-when something really changed.
+`data.json` is only saved, and its `STAMP` only changes, when something really changed.
+
+### How it keeps time
+
+GitHub's own timers often never start on a new repository, so the job does not rely on them. When a run
+of **Update data** finishes, it waits about 15 minutes and then starts the next run itself. GitHub does the
+waiting (a 14-minute wait timer on the `tick` environment, under Settings > Environments), so no machine
+sits idle. If that timer is ever removed, the job waits by itself instead, so runs can never come faster.
+
+If the chain of runs ever stops, any of these starts it again: the next save by the daily check,
+GitHub's hourly timer (when it works), or pressing **Actions > Update data > Run workflow**.
+To stop it on purpose, cancel the run that shows as waiting, or disable the workflow.
 
 ## Keys
 
@@ -55,7 +66,9 @@ that key. Its terms do not clearly allow keeping event names in a public file.
 - To take an automatic row out, remove it from `data.json` in the usual way. The updater notices and keeps
   it out for as long as the feed keeps saying the same thing.
 - To see what a run would do without saving, use **Actions > Update data > Run workflow** and tick
-  **Look only**.
+  **Look only**. Leave the "since" box empty.
+- If **Actions** shows no run of **Update data** in the last hour, press **Run workflow** once (leave every
+  box as it is). That starts the chain again.
 
 ## Trying things by hand
 
