@@ -1,5 +1,7 @@
 name: Update data
-run-name: ${{ github.event_name == 'workflow_dispatch' && inputs.look_only && 'Look only' || 'Update data' }}
+# A run started by hand that only looks, or only does the smaller checks, is a one-off: it is named
+# differently so the chain of runs neither waits for it nor hands over to it.
+run-name: ${{ github.event_name == 'workflow_dispatch' && (inputs.look_only && 'Look only' || ((inputs.group == 'live' || inputs.group == 'slow') && 'One-off' || 'Update data')) || 'Update data' }}
 
 # Keeps data.json fresh from official feeds. It only ever changes rows it added itself.
 #
@@ -12,7 +14,8 @@ run-name: ${{ github.event_name == 'workflow_dispatch' && inputs.look_only && 'L
 #
 # If the chain of runs ever stops, three things start it again: GitHub's hourly timer below
 # (when it works), the daily check saving data.json, or anyone pressing "Run workflow".
-# To stop it on purpose: cancel the run that is waiting, or disable this workflow.
+# To stop it on purpose: disable this workflow (Actions > Update data > "..." > Disable workflow),
+# then cancel the run that is waiting. Cancelling alone only pauses it until the daily check next saves.
 on:
   schedule:
     - cron: "22 * * * *"   # safety net only: does nothing while the chain of runs is alive
@@ -55,6 +58,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           EVENT: ${{ github.event_name }}
+          IS_COPY: ${{ github.event.repository.fork }}
         run: |
           echo "started=$(date -u +%s)" >> "$GITHUB_OUTPUT"
           echo "stamp=$(date -u +%Y-%m-%dT%H:%MZ)" >> "$GITHUB_OUTPUT"
@@ -70,6 +74,10 @@ jobs:
             else
               echo "No other run is going: starting the chain again."
             fi
+          fi
+          if [ "$IS_COPY" = "true" ]; then
+            go=false
+            echo "This is a copy (fork) of the repository, so nothing runs here."
           fi
           echo "go=$go" >> "$GITHUB_OUTPUT"
 
@@ -118,10 +126,19 @@ jobs:
           esac
           echo "Checks this time: $GROUP"
           echo "group=$GROUP" >> "$GITHUB_OUTPUT"
+          if ! bash auto/save.sh "$GROUP"; then
+            # A failed six-a-day or once-a-day check gets one more go: the old time is handed on again,
+            # but only once, so a second failure in a row moves time on as usual.
+            KEEP=""
+            if [ "$GROUP" = slow ] || [ "$GROUP" = daily ]; then
+              KEEP="$(python3 -m auto.due --again "$SINCE" "$NOW" || true)"
+            fi
+            echo "now=${KEEP:-$NOW}" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
           echo "now=$NOW" >> "$GITHUB_OUTPUT"
-          bash auto/save.sh "$GROUP"
-      # Once a day, after saving: go red (GitHub then emails the owner) if a feed has been
-      # failing for over a day. The data has already been saved by this point.
+      # Once a day, after saving: go red if a feed has been failing for over a day. The "next" job
+      # then opens an issue, which is how the owner hears about it. The data has already been saved.
       - name: Say so if a feed has been failing for over a day
         if: ${{ steps.save.outputs.group == 'daily' }}
         shell: bash
@@ -130,22 +147,30 @@ jobs:
   next:
     name: Wait, then start the next run
     needs: [guard, update]
-    # Runs even if the update failed, so one bad run never stops the chain. A look-only run never starts another.
-    if: ${{ !cancelled() && needs.guard.outputs.go != 'false' && !(github.event_name == 'workflow_dispatch' && inputs.look_only) }}
+    # Runs even if the update failed, so one bad run never stops the chain. A one-off run started by hand
+    # (look only, or the live or slow checks alone) never starts another.
+    if: ${{ !cancelled() && needs.guard.outputs.go != 'false' && !(github.event_name == 'workflow_dispatch' && (inputs.look_only || inputs.group == 'live' || inputs.group == 'slow')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     # The "tick" environment has a 14-minute wait timer (Settings > Environments). GitHub holds this
-    # job for that long before it starts, without using a machine.
-    environment: tick
+    # job for that long before it starts, without using a machine. "deployment: false" keeps the
+    # repository's front page free of a "deployment" entry for every run.
+    environment:
+      name: tick
+      deployment: false
     permissions:
       actions: write
+      issues: write
     steps:
       - name: Start the next run
+        id: start
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
           STARTED: ${{ needs.guard.outputs.started }}
-          NOW: ${{ needs.update.outputs.now || needs.guard.outputs.stamp }}
+          # The time to hand on. If the update never got as far as choosing its checks, the time this
+          # run was given is handed on unchanged, so nothing that was due is lost.
+          NOW: ${{ needs.update.outputs.now || (github.event_name == 'workflow_dispatch' && inputs.since) || needs.guard.outputs.stamp }}
         run: |
           # If the wait timer is ever missing, wait here instead: runs must never follow each other faster than this.
           case "$STARTED" in ''|*[!0-9]*) STARTED="$(date -u +%s)" ;; esac
@@ -155,13 +180,36 @@ jobs:
             echo "Waiting $left seconds so runs stay about 15 minutes apart."
             sleep "$left"
           fi
-          # If somebody started a newer run by hand in the meantime, that one carries the chain on.
-          newer="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/runs?per_page=50" \
-            --jq "[.workflow_runs[] | select(.status != \"completed\" and .event == \"workflow_dispatch\" and .display_title == \"Update data\" and .run_number > $GITHUB_RUN_NUMBER)] | length")"
-          if [ "$newer" -gt 0 ]; then
-            echo "A newer run is already going and will carry on from here."
-            exit 0
-          fi
-          # Hand on the time this run started. The next run does whatever has come due since then.
-          gh workflow run update.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f group=auto -f since="$NOW"
-          echo "Started the next run."
+          # GitHub is asked up to five times, half a minute apart, so one bad moment never stops the chain.
+          for try in 1 2 3 4 5; do
+            # If somebody started a newer run by hand in the meantime, that one carries the chain on.
+            # If GitHub cannot say, carry on anyway: two chains become one again a cycle later.
+            newer="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/runs?per_page=50" \
+              --jq "[.workflow_runs[] | select(.status != \"completed\" and .event == \"workflow_dispatch\" and .display_title == \"Update data\" and .run_number > $GITHUB_RUN_NUMBER)] | length")" || newer=0
+            case "$newer" in ''|*[!0-9]*) newer=0 ;; esac
+            if [ "$newer" -gt 0 ]; then
+              echo "A newer run is already going and will carry on from here."
+              exit 0
+            fi
+            # Always from main, whichever branch this run was started from.
+            if gh workflow run update.yml --repo "$GITHUB_REPOSITORY" --ref main -f group=auto -f since="$NOW"; then
+              echo "Started the next run."
+              exit 0
+            fi
+            echo "Could not start the next run (try $try of 5)."
+            sleep 30
+          done
+          exit 1
+      # Runs in this chain are started by GitHub's own bot, so GitHub emails nobody when one fails.
+      # An issue does reach the owner. Only one is ever open at a time; close it once things are right.
+      - name: Open an issue if something failed, so the owner hears about it
+        if: ${{ !cancelled() && (needs.update.result == 'failure' || steps.start.outcome == 'failure') }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          open="$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" --jq '[.[] | select(.title == "Update data needs a look")] | length')"
+          if [ "$open" -gt 0 ]; then echo "An issue is already open."; exit 0; fi
+          gh issue create --repo "$GITHUB_REPOSITORY" --assignee "$GITHUB_REPOSITORY_OWNER" --title "Update data needs a look" \
+            --body "A run of Update data failed: $RUN_URL . The data on the site is unchanged: a failed run saves nothing. Close this issue once it is sorted out."
