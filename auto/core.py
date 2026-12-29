@@ -5,7 +5,9 @@ daily check. Everything here follows three rules:
 
 1. Only rows that an updater added itself are ever changed or removed.
    auto/state.json remembers which rows those are. Every other row is left
-   exactly as it is.
+   exactly as it is. The one exception: a "live alert" row kept by the separate
+   cloud check (it ends "(checked Tue 15:10)") is cleared when that check has
+   not confirmed it again for 8 hours.
 2. Nothing is written unless every new row passes the same checks the daily
    script uses, and the whole file still looks right afterwards.
 3. If a source fails or looks wrong, its last good rows stay until they
@@ -274,6 +276,7 @@ september october november december further notice station stations few those ne
 
 
 def _tr_words(msg):
+    msg = re.sub(r" \(checked [A-Z][a-z][a-z] [0-9:]{5}\)\Z", "", msg)    # a live alert's "(checked Tue 15:10)" is not about the trouble
     return {w for w in words(msg) if w not in _RAIL_WORDS and not w.isdigit()}
 
 
@@ -367,6 +370,60 @@ def _on_now(r, now):
 
 def key(r):
     return json.dumps(r, ensure_ascii=False, separators=(",", ":"))
+
+
+# ---------- live alerts from the cloud check ----------
+
+# A separate cloud task reads official pages every three hours and keeps a few "live alert" rows in TR
+# and ROADS. Each one ends with the day and UK time it was last confirmed: "... (checked Tue 15:10)".
+# That task rewrites or removes them at its next run, so they are neither a feed's rows nor a person's
+# choice: a road feed never stands aside for one, and taking one away says nothing about the feed's own row.
+_LIVE = re.compile(r" \(checked (Mon|Tue|Wed|Thu|Fri|Sat|Sun) ([01][0-9]|2[0-3]):([0-5][0-9])\)\Z")
+_LIVE_DAYS = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
+_LIVE_TEXT = {"TR": 4, "ROADS": 0}
+LIVE_STALE_HOURS = 8    # the check runs every 3 hours by day, with one 6-hour gap overnight
+
+
+def live_age(slot, r, now):
+    """Hours since a live alert was last confirmed. None if the row is not a live alert."""
+    i = _LIVE_TEXT.get(slot)
+    if i is None or not (isinstance(r, list) and len(r) > i and isinstance(r[i], str)):
+        return None
+    m = _LIVE.search(r[i])
+    if not m:
+        return None
+    # The latest moment with that weekday and UK clock time that is not in the future. A few minutes ahead is
+    # only two clocks disagreeing. Worked out in real time, so midnight and the clock changes come out right.
+    limit = now + D.timedelta(minutes=15)
+    day0 = uk(now).date()
+    for back in range(-1, 8):
+        day = day0 - D.timedelta(days=back)
+        if day.weekday() != _LIVE_DAYS.index(m.group(1)):
+            continue
+        for fold in (1, 0):
+            seen = D.datetime(day.year, day.month, day.day, int(m.group(2)), int(m.group(3)), tzinfo=UK, fold=fold).astimezone(UTC)
+            if seen <= limit:
+                return max(0.0, (now - seen).total_seconds() / 3600)
+    return None
+
+
+def stale_live(slot, r, now):
+    """A live alert that the cloud check has not confirmed again in time (it may have stopped running)."""
+    return (live_age(slot, r, now) or 0) > LIVE_STALE_HOURS
+
+
+def drop_stale_live(data, now):
+    """Take stale live alerts out of the train and road lists. Returns how many went."""
+    gone = 0
+    for slot in _LIVE_TEXT:
+        rows = data.get(slot)
+        if not isinstance(rows, list):
+            continue
+        keep = [r for r in rows if not stale_live(slot, r, now)]
+        if len(keep) != len(rows):
+            gone += len(rows) - len(keep)
+            data[slot] = keep
+    return gone
 
 
 # ---------- state ----------
@@ -481,7 +538,9 @@ def apply_list(data, state, sid, slot, wanted, now, notes, rolled_back=False, ke
         rolled_back = True
     prev_keys = {key(r) for r in prev} | back
     others = owned_keys(state, slot) - prev_keys
-    foreign = [r for r in cur if key(r) not in prev_keys]
+    # Live road alerts from the cloud check come and go by themselves: a feed neither stands aside for one
+    # nor reads its going as a row taken out by hand.
+    foreign = [r for r in cur if key(r) not in prev_keys and not (slot == "ROADS" and live_age(slot, r, now) is not None)]
     hand_keys = {key(r) for r in foreign if key(r) not in others}
 
     good = []
@@ -519,6 +578,8 @@ def apply_list(data, state, sid, slot, wanted, now, notes, rolled_back=False, ke
             mine_row, twin = sh.get("row"), sh.get("twin")
             if not (isinstance(mine_row, list) and isinstance(twin, list)):
                 continue
+            if slot == "ROADS" and live_age(slot, twin, now) is not None:
+                continue    # a shadow written before live alerts were told apart: its going is not a removal by hand
             hand_now = [x for x in foreign if key(x) in hand_keys]
             if (key(twin) not in cur_keys and not _over(slot, twin, now) and listed(mine_row)
                     and not any(same(x, mine_row) for x in hand_now) and not is_hidden(mine_row)):
@@ -725,7 +786,8 @@ def check_file(before, after, state_before, state_after, now):
         # An older copy of one of our own rows, back in the file, is ours to replace (see apply_list).
         was_auto = owned_keys(state_before, slot) | trail_keys(state_before, slot, now)
         after_keys = {key(r) for r in after[slot]}
-        lost = [r for r in before[slot] if key(r) not in was_auto and key(r) not in after_keys]
+        lost = [r for r in before[slot] if key(r) not in was_auto and key(r) not in after_keys
+                and not stale_live(slot, r, now)]
         if lost:
             raise Bad(f"{slot}: {len(lost)} hand-made rows would be lost, e.g. {key(lost[0])[:120]}")
         now_auto = owned_keys(state_after, slot)
