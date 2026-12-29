@@ -101,8 +101,8 @@ class BodsTrams(Source):
         try:
             if key:
                 url = API_URL + "?api_key=" + urllib.parse.quote(key, safe="")
-                return _unpack(get(url, limit=MAX_XML))
-            return _unpack(get(BULK_URL, limit=MAX_ZIP))
+                return _unpack(get(url, limit=MAX_XML, tries=2))
+            return _unpack(get(BULK_URL, limit=MAX_ZIP, tries=2))
         except (OSError, core.Bad):
             raise  # base.get and _unpack only ever name the host, never the full address
         except Exception as e:

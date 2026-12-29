@@ -67,16 +67,12 @@ def host_of(url):
         return "the site"
 
 
-def get(url, headers=None, data=None, timeout=25, limit=8_000_000):
-    """Fetch a web address. Raises IOError, and only IOError, on anything but a normal reply.
-
-    The address and headers may hold a key, so neither is ever repeated in an error:
-    every failure is reported by the site's name and the kind of problem only.
-    """
+def _get_once(url, headers, data, timeout, limit):
+    """One try. Returns (body, None) or (None, problem, may_retry)."""
     h = {"User-Agent": AGENT, "Accept-Encoding": "gzip", "Accept": "*/*"}
     h.update(headers or {})
     site = host_of(url)
-    problem = None
+    problem, again = None, False
     try:
         req = urllib.request.Request(url, data=data, headers=h)
         with _OPENER.open(req, timeout=timeout) as r:
@@ -89,7 +85,7 @@ def get(url, headers=None, data=None, timeout=25, limit=8_000_000):
                     if len(body) > limit * 4:
                         problem = f"reply from {site} is too large"
                 if problem is None:
-                    return body
+                    return body, None, False
     except urllib.error.HTTPError as e:
         problem = f"HTTP {e.code} from {site}"
         try:
@@ -97,11 +93,29 @@ def get(url, headers=None, data=None, timeout=25, limit=8_000_000):
         except Exception:
             pass
     except urllib.error.URLError as e:
-        problem = f"could not reach {site}: {type(e.reason).__name__}"
+        problem, again = f"could not reach {site}: {type(e.reason).__name__}", True
     except (socket.timeout, TimeoutError):
-        problem = f"{site} took too long to answer"
+        problem, again = f"{site} took too long to answer", True
     except ValueError:
         problem = f"bad address or header for {site}"
     except Exception as e:   # reset connections, broken replies, bad gzip and the like
         problem = f"could not read {site}: {type(e).__name__}"
+    return None, problem, again
+
+
+def get(url, headers=None, data=None, timeout=25, limit=8_000_000, tries=1):
+    """Fetch a web address. Raises IOError, and only IOError, on anything but a normal reply.
+
+    The address and headers may hold a key, so neither is ever repeated in an error:
+    every failure is reported by the site's name and the kind of problem only.
+
+    tries=2 asks once more, straight away, if the site could not be reached or was too slow.
+    A site that answers with an error is never asked twice.
+    """
+    for left in range(max(1, tries) - 1, -1, -1):
+        body, problem, again = _get_once(url, headers, data, timeout, limit)
+        if problem is None:
+            return body
+        if not (again and left):
+            break
     raise IOError(problem)
