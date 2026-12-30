@@ -1,7 +1,9 @@
 {
  "notes": [
   "football_fixtures: No FOOTBALL_DATA_KEY set, so no kick-offs for Blackburn Rovers, Bolton Wanderers, Burnley, Preston North End",
-  "nh_planned: left out, not on the same road as its works scheme: A666 Southbound Jct 3 entry slip road closure"
+  "nh_planned: left out, not on the same road as its works scheme: A666 Southbound Jct 3 entry slip road closure",
+  "nh_planned: left out, wording not recognised: M60 Clockwise CD link closure",
+  "nh_planned: more than 10 planned closures this week; only the first 10 are listed"
  ],
  "sources": {
   "albert_hall": {
@@ -960,6 +962,18 @@
   "nh_planned": {
    "health": "ok",
    "hidden": {},
+   "old": {
+    "ROADS": [
+     [
+      "[\"M56 eastbound link road to A34 northbound closed overnight Mon 4 Jan, 9pm to 6am\",53.399,-2.231,3,\"2027-01-04\",\"2027-01-05\"]",
+      "2026-12-30T13:26Z"
+     ],
+     [
+      "[\"M62 eastbound J20 exit slip road closed overnight Mon 4 Jan, 9pm to 6am\",53.586,-2.162,3,\"2027-01-04\",\"2027-01-05\"]",
+      "2026-12-30T13:26Z"
+     ]
+    ]
+   },
    "rows": {
     "ROADS": [
      [
@@ -979,12 +993,20 @@
       "2027-01-05"
      ],
      [
-      "M62 eastbound J20 exit slip road closed overnight Mon 4 Jan, 9pm to 6am",
+      "M60 anticlockwise closed J25 to J24 overnight Tue 5 Jan, 9pm to 6am",
+      53.441,
+      -2.132,
+      5,
+      "2027-01-05",
+      "2027-01-06"
+     ],
+     [
+      "M62 eastbound J20 exit slip road closed each night Mon 4 to Tue 5 Jan, 9pm to 6am",
       53.586,
       -2.162,
       3,
       "2027-01-04",
-      "2027-01-05"
+      "2027-01-06"
      ],
      [
       "M602 J2 entry and exit slip roads closed eastbound and westbound overnight Mon 4 Jan, 9pm to 6am",
@@ -995,12 +1017,12 @@
       "2027-01-05"
      ],
      [
-      "M56 eastbound link road to A34 northbound closed overnight Mon 4 Jan, 9pm to 6am",
+      "M56 eastbound link road to A34 northbound closed each night Mon 4 to Tue 5 Jan, 9pm to 6am",
       53.399,
       -2.231,
       3,
       "2027-01-04",
-      "2027-01-05"
+      "2027-01-06"
      ],
      [
       "M6 J25 northbound exit and southbound entry slip roads closed overnight Mon 4 Jan, 9pm to 6am",
@@ -1017,6 +1039,14 @@
       5,
       "2027-01-04",
       "2027-01-05"
+     ],
+     [
+      "M6 northbound J23 entry slip road closed overnight Tue 5 Jan, 9pm to 5am",
+      53.474,
+      -2.636,
+      3,
+      "2027-01-05",
+      "2027-01-06"
      ]
     ]
    },
