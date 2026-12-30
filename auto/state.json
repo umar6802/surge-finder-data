@@ -364,17 +364,16 @@
   "bridgewater_hall": {
    "health": "ok",
    "hidden": {},
-   "rows": {
+   "old": {
     "FOUND": [
      [
-      "Hallé Orchestra - The Name's Bond, James Bond!, Bridgewater Hall",
-      "deansgate",
-      "2026-12-29",
-      "21:45",
-      0.45,
-      0,
-      "Bridgewater Hall, Manchester"
-     ],
+      "[\"Hallé Orchestra - The Name's Bond, James Bond!, Bridgewater Hall\",\"deansgate\",\"2026-12-29\",\"21:45\",0.45,0,\"Bridgewater Hall, Manchester\"]",
+      "2026-12-30T04:45Z"
+     ]
+    ]
+   },
+   "rows": {
+    "FOUND": [
      [
       "New Year's Eve 2026: Simply The Best, Bridgewater Hall",
       "deansgate",
@@ -776,6 +775,15 @@
       0.38,
       0,
       "King George's Hall, Blackburn"
+     ],
+     [
+      "Romesh Ranganathan, King George's Hall",
+      "bburn",
+      "2027-04-29",
+      "22:30",
+      0.38,
+      0,
+      "King George's Hall, Blackburn"
      ]
     ]
    },
@@ -846,6 +854,22 @@
       "deansgate",
       "2027-02-27",
       "18:00",
+      0.45,
+      1
+     ],
+     [
+      "A Place in the Sun Live Manchester, Manchester Central",
+      "deansgate",
+      "2027-02-28",
+      "16:00",
+      0.45,
+      1
+     ],
+     [
+      "AnimeCon Manchester, Manchester Central",
+      "deansgate",
+      "2027-02-28",
+      "17:00",
       0.45,
       1
      ]
@@ -1173,6 +1197,15 @@
       "warr",
       "2027-04-17",
       "22:05",
+      0.38,
+      0,
+      "Parr Hall, Warrington"
+     ],
+     [
+      "Murder She Didn't Write, Parr Hall",
+      "warr",
+      "2027-04-29",
+      "22:00",
       0.38,
       0,
       "Parr Hall, Warrington"
@@ -1631,6 +1664,15 @@
       "stock",
       "2027-04-28",
       "22:35",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "TWO, Stockport Plaza",
+      "stock",
+      "2027-04-29",
+      "22:05",
       0.4,
       0,
       "Mersey Square, Stockport"
