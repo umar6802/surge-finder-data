@@ -2,6 +2,7 @@
  "notes": [
   "bods_trams: left out tram notice 'Airport Line - Severe Delay': it does not plainly say trams are not running",
   "bods_trams: left out tram notice 'Bury Line - Minor delay': it does not plainly say trams are not running",
+  "bods_trams: left out tram notice 'Rochdale Line - Minor Delay': it does not plainly say trams are not running",
   "football_fixtures: No FOOTBALL_DATA_KEY set, so no kick-offs for Blackburn Rovers, Bolton Wanderers, Burnley, Preston North End",
   "nh_planned: left out, not on the same road as its works scheme: A666 Southbound Jct 3 entry slip road closure",
   "nh_planned: left out, wording not recognised: M60 Clockwise CD link closure",
