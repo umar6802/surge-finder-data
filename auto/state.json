@@ -355,9 +355,7 @@
    }
   },
   "bods_trams": {
-   "error": "Bad: BODS reply is a web page, not the feed",
-   "failing_since": "2026-12-30T07:33Z",
-   "health": "failing",
+   "health": "ok",
    "hidden": {},
    "rows": {
     "TR": []
