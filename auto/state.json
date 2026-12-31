@@ -1,6 +1,5 @@
 {
  "notes": [
-  "bods_trams: left out tram notice 'Eccles/Airport/Altrincham Lines - Minor Delay': it does not plainly say trams are not running",
   "football_fixtures: No FOOTBALL_DATA_KEY set, so no kick-offs for Blackburn Rovers, Bolton Wanderers, Burnley, Preston North End",
   "nh_planned: left out, not on the same road as its works scheme: A666 Southbound Jct 3 entry slip road closure",
   "nh_planned: left out, wording not recognised: A627M Slattocks link Eastbound Carriageway Closure",
@@ -359,7 +358,9 @@
    }
   },
   "bods_trams": {
-   "health": "ok",
+   "error": "Bad: BODS reply is a web page, not the feed",
+   "failing_since": "2026-12-31T16:25Z",
+   "health": "failing",
    "hidden": {},
    "rows": {
     "TR": []
