@@ -141,6 +141,14 @@
       "23:00",
       0.4,
       0
+     ],
+     [
+      "Rebecca Black, Albert Hall",
+      "deansgate",
+      "2027-05-01",
+      "23:00",
+      0.4,
+      0
      ]
     ]
    },
@@ -372,22 +380,13 @@
    "old": {
     "FOUND": [
      [
-      "[\"Hallé Orchestra - The Name's Bond, James Bond!, Bridgewater Hall\",\"deansgate\",\"2026-12-29\",\"21:45\",0.45,0,\"Bridgewater Hall, Manchester\"]",
-      "2026-12-30T04:45Z"
+      "[\"New Year's Eve 2026: Simply The Best, Bridgewater Hall\",\"deansgate\",\"2026-12-31\",\"22:15\",0.45,0,\"Bridgewater Hall, Manchester\"]",
+      "2027-01-01T04:50Z"
      ]
     ]
    },
    "rows": {
     "FOUND": [
-     [
-      "New Year's Eve 2026: Simply The Best, Bridgewater Hall",
-      "deansgate",
-      "2026-12-31",
-      "22:15",
-      0.45,
-      0,
-      "Bridgewater Hall, Manchester"
-     ],
      [
       "Snow White, Bridgewater Hall",
       "deansgate",
@@ -510,6 +509,15 @@
       "deansgate",
       "2027-02-02",
       "21:45",
+      0.45,
+      0,
+      "Bridgewater Hall, Manchester"
+     ],
+     [
+      "John Waters, Bridgewater Hall",
+      "deansgate",
+      "2027-02-05",
+      "21:15",
       0.45,
       0,
       "Bridgewater Hall, Manchester"
@@ -885,6 +893,14 @@
       "2027-02-28",
       "17:00",
       0.45,
+      1
+     ],
+     [
+      "Interchange 2027, Manchester Central",
+      "deansgate",
+      "2027-03-02",
+      "17:30",
+      0.35,
       1
      ]
     ]
@@ -1740,6 +1756,15 @@
       "The Northern Soul Classic Orchestra, Stockport Plaza",
       "stock",
       "2027-04-30",
+      "22:05",
+      0.4,
+      0,
+      "Mersey Square, Stockport"
+     ],
+     [
+      "Troy Hawke: Never Stop, Never Change!, Stockport Plaza",
+      "stock",
+      "2027-05-01",
       "22:05",
       0.4,
       0,
