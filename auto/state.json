@@ -1,7 +1,9 @@
 {
  "notes": [
   "football_fixtures: No FOOTBALL_DATA_KEY set, so no kick-offs for Blackburn Rovers, Bolton Wanderers, Burnley, Preston North End",
+  "nh_planned: left out, not on the same road as its works scheme: A580 Westbound to A666 Northbound link road closure",
   "nh_planned: left out, not on the same road as its works scheme: A666 Southbound Jct 3 entry slip road closure",
+  "nh_planned: left out, not on the same road as its works scheme: A666 Southbound to A580 Eastbound link road closure",
   "nh_planned: left out, wording not recognised: A627M Slattocks link Eastbound Carriageway Closure",
   "nh_planned: left out, wording not recognised: M60 Clockwise CD link closure",
   "nh_planned: more than 10 planned closures this week; only the first 10 are listed"
@@ -1076,7 +1078,7 @@
        53.401,
        -2.811,
        6,
-       "2026-01-01",
+       "2026-09-02",
        "2027-01-31"
       ],
       "twin": [
