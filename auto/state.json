@@ -368,9 +368,7 @@
    }
   },
   "bods_trams": {
-   "error": "OSError: data.bus-data.dft.gov.uk took too long to answer",
-   "failing_since": "2027-01-02T12:50Z",
-   "health": "failing",
+   "health": "ok",
    "hidden": {},
    "old": {
     "TR": [
@@ -433,19 +431,15 @@
      [
       "[\"2027-01-02 04:59\",\"2027-01-02 13:00\",\"ot tc\",0.2,\"No trams between Imperial War Museum and Trafford Centre\"]",
       "2027-01-02T12:21Z"
+     ],
+     [
+      "[\"2027-01-02 04:59\",\"2027-01-02 14:00\",\"ot tc\",0.2,\"No trams between Imperial War Museum and Trafford Centre\"]",
+      "2027-01-02T13:06Z"
      ]
     ]
    },
    "rows": {
-    "TR": [
-     [
-      "2027-01-02 04:59",
-      "2027-01-02 14:00",
-      "ot tc",
-      0.2,
-      "No trams between Imperial War Museum and Trafford Centre"
-     ]
-    ]
+    "TR": []
    }
   },
   "bridgewater_hall": {
