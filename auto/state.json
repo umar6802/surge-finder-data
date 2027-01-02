@@ -392,6 +392,10 @@
      [
       "[\"2027-01-02 05:02\",\"2027-01-02 08:00\",\"alt\",0.2,\"No trams between Timperley and Altrincham\"]",
       "2027-01-02T07:28Z"
+     ],
+     [
+      "[\"2027-01-02 05:02\",\"2027-01-02 09:00\",\"alt\",0.2,\"No trams between Timperley and Altrincham\"]",
+      "2027-01-02T07:58Z"
      ]
     ]
    },
@@ -407,9 +411,9 @@
      [
       "2027-01-02 05:02",
       "2027-01-02 09:00",
-      "alt",
+      "ot alt",
       0.2,
-      "No trams between Timperley and Altrincham"
+      "No trams between Old Trafford and Altrincham"
      ]
     ]
    }
