@@ -368,9 +368,7 @@
    }
   },
   "bods_trams": {
-   "error": "Bad: BODS reply is a web page, not the feed",
-   "failing_since": "2027-01-02T11:51Z",
-   "health": "failing",
+   "health": "ok",
    "hidden": {},
    "old": {
     "TR": [
@@ -429,6 +427,10 @@
      [
       "[\"2027-01-02 04:59\",\"2027-01-02 12:00\",\"ot tc\",0.2,\"No trams between Imperial War Museum and Trafford Centre\"]",
       "2027-01-02T11:07Z"
+     ],
+     [
+      "[\"2027-01-02 04:59\",\"2027-01-02 13:00\",\"ot tc\",0.2,\"No trams between Imperial War Museum and Trafford Centre\"]",
+      "2027-01-02T12:21Z"
      ]
     ]
    },
@@ -436,7 +438,7 @@
     "TR": [
      [
       "2027-01-02 04:59",
-      "2027-01-02 13:00",
+      "2027-01-02 14:00",
       "ot tc",
       0.2,
       "No trams between Imperial War Museum and Trafford Centre"
