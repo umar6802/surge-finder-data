@@ -379,7 +379,22 @@
     ]
    },
    "rows": {
-    "TR": []
+    "TR": [
+     [
+      "2027-01-02 04:59",
+      "2027-01-02 07:00",
+      "ot tc",
+      0.2,
+      "No trams between Imperial War Museum and Trafford Centre"
+     ],
+     [
+      "2027-01-02 05:02",
+      "2027-01-02 07:00",
+      "alt",
+      0.2,
+      "No trams between Timperley and Altrincham"
+     ]
+    ]
    }
   },
   "bridgewater_hall": {
