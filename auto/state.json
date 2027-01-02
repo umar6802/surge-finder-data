@@ -1,5 +1,6 @@
 {
  "notes": [
+  "bods_trams: left out tram notice 'Airport Line - Severe Delays': it does not plainly say trams are not running",
   "football_fixtures: No FOOTBALL_DATA_KEY set, so no kick-offs for Blackburn Rovers, Bolton Wanderers, Burnley, Preston North End",
   "nh_planned: left out, not on the same road as its works scheme: A580 Westbound to A666 Northbound link road closure",
   "nh_planned: left out, not on the same road as its works scheme: A666 Southbound Jct 3 entry slip road closure",
@@ -368,9 +369,7 @@
    }
   },
   "bods_trams": {
-   "error": "OSError: data.bus-data.dft.gov.uk took too long to answer",
-   "failing_since": "2027-01-02T07:12Z",
-   "health": "failing",
+   "health": "ok",
    "hidden": {},
    "old": {
     "TR": [
@@ -385,6 +384,14 @@
      [
       "[\"2027-01-02 05:02\",\"2027-01-02 07:00\",\"alt\",0.2,\"No trams between Timperley and Altrincham\"]",
       "2027-01-02T06:14Z"
+     ],
+     [
+      "[\"2027-01-02 04:59\",\"2027-01-02 08:00\",\"ot tc\",0.2,\"No trams between Imperial War Museum and Trafford Centre\"]",
+      "2027-01-02T07:28Z"
+     ],
+     [
+      "[\"2027-01-02 05:02\",\"2027-01-02 08:00\",\"alt\",0.2,\"No trams between Timperley and Altrincham\"]",
+      "2027-01-02T07:28Z"
      ]
     ]
    },
@@ -392,14 +399,14 @@
     "TR": [
      [
       "2027-01-02 04:59",
-      "2027-01-02 08:00",
+      "2027-01-02 09:00",
       "ot tc",
       0.2,
       "No trams between Imperial War Museum and Trafford Centre"
      ],
      [
       "2027-01-02 05:02",
-      "2027-01-02 08:00",
+      "2027-01-02 09:00",
       "alt",
       0.2,
       "No trams between Timperley and Altrincham"
