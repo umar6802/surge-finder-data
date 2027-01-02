@@ -1,6 +1,7 @@
 {
  "notes": [
-  "bods_trams: left out tram notice 'Airport Line - Severe Delays': it does not plainly say trams are not running",
+  "bods_trams: left out tram notice 'Airport Line - Minor Delays': it does not plainly say trams are not running",
+  "bods_trams: left out tram notice 'Altrincham Line - Severe Delays': it does not plainly say trams are not running",
   "football_fixtures: No FOOTBALL_DATA_KEY set, so no kick-offs for Blackburn Rovers, Bolton Wanderers, Burnley, Preston North End",
   "nh_planned: left out, not on the same road as its works scheme: A580 Westbound to A666 Northbound link road closure",
   "nh_planned: left out, not on the same road as its works scheme: A666 Southbound Jct 3 entry slip road closure",
@@ -420,6 +421,10 @@
      [
       "[\"2027-01-02 05:02\",\"2027-01-02 11:00\",\"ot alt\",0.2,\"No trams between Old Trafford and Altrincham\"]",
       "2027-01-02T10:10Z"
+     ],
+     [
+      "[\"2027-01-02 05:02\",\"2027-01-02 12:00\",\"ot alt\",0.2,\"No trams between Old Trafford and Altrincham\"]",
+      "2027-01-02T10:53Z"
      ]
     ]
    },
@@ -431,13 +436,6 @@
       "ot tc",
       0.2,
       "No trams between Imperial War Museum and Trafford Centre"
-     ],
-     [
-      "2027-01-02 05:02",
-      "2027-01-02 12:00",
-      "ot alt",
-      0.2,
-      "No trams between Old Trafford and Altrincham"
      ]
     ]
    }
