@@ -910,6 +910,14 @@
       "17:30",
       0.35,
       1
+     ],
+     [
+      "Interchange 2027, Manchester Central",
+      "deansgate",
+      "2027-03-03",
+      "16:30",
+      0.35,
+      1
      ]
     ]
    },
@@ -1935,28 +1943,6 @@
    "hidden": {},
    "rows": {
     "FOUND": []
-   },
-   "shadow": {
-    "FOUND": [
-     {
-      "row": [
-       "New Year's Eve: Defected + Glitterbox, Depot Mayfield",
-       "picc",
-       "2026-12-31",
-       "04:00",
-       0.62,
-       1
-      ],
-      "twin": [
-       "Warehouse Project New Year's Eve, Depot Mayfield",
-       "picc",
-       "2026-12-31",
-       "04:00",
-       0.62,
-       1
-      ]
-     }
-    ]
    }
   }
  },
